@@ -46,7 +46,7 @@ For help, see: https://nodejs.org/en/docs/inspector
 
 此时我们可以通过Chrome DevTools开启调试
 
-![image-20201026210355373](/Users/wgy/Documents/读书笔记/img2020/image-20201026210355373.png)
+![image-20201026210355373](/Users/wgy/Documents/read-book/img2020/image-20201026210355373.png)
 
 为什么要选择Chrome DevTools进行调试而没有用VS code js debugger，这是因为虽然VS code可以通过Attach to remote program也能建立调试环境，但我们无法直接看到远程源码，它需要本地有对应的源代码才可实现调试，而Chrome DevTools则不需要，建立调试连接后，可以直接加载远程代码，这点对于我们远程调试生产/测试环境的Node应用，非常方便。当然我这里用的vs code原生自带的javascript调试插件，路过的同学有用过更好用的调试插件也可以推荐一二。
 

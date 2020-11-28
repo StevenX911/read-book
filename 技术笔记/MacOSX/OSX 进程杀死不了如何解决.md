@@ -4,23 +4,23 @@
 问题描述与解决
 之前装了一个程序（GlobalProtect）, 这个程序的图标一直显示在状态栏（如下图）， 之后程序不需要使用就是就想把它该程序的进程kill调。
 
-￼![](/Users/wgy/Documents/读书笔记/img/SOX-Kill-P.png)
+￼![](/Users/wgy/Documents/read-book/img/SOX-Kill-P.png)
 
 于是执行以下命令。
 
-￼![](/Users/wgy/Documents/读书笔记/技术笔记/grep Global.png)
+￼![](/Users/wgy/Documents/read-book/技术笔记/grep Global.png)
 
 结果表明杀死进程后，进程又被重启了。根据PPID=1，我们知道是PID=1的进程启动了GlobalProject。
 
 然后用如下命令找到PID=1的进程的详细信息
 
-![](/Users/wgy/Documents/读书笔记/img/image-20201021213847882.png)
+![](/Users/wgy/Documents/read-book/img/image-20201021213847882.png)
 
 查看文档 man launchd ,根据文档我们知道， launchd是在boot过程中，被Kernel调用的第一个进程。launchd 等价于 Linux里的 systemd  , launchctl 等价于 Linux的 systemctl。
 
 于是根据文档操作了一波如下：
 
-￼![](/Users/wgy/Documents/读书笔记/img/Global-OSX.png)
+￼![](/Users/wgy/Documents/read-book/img/Global-OSX.png)
 
 终于状态栏的图标没有了。然后把GlobalProject卸载，舒服。
 

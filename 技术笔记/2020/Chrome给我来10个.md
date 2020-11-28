@@ -28,7 +28,7 @@ rm -rf GoogleSoftwareUpdate.bundle
 
 通过“`帮助/Help` -> `关于Google Chrome/About Google Chrome`”可以查看Chrome信息，提示更新失败！完美！
 
-![image-20201114100647595](/Users/wgy/Documents/读书笔记/img2020/image-20201114100647595.png)
+![image-20201114100647595](/Users/wgy/Documents/read-book/img2020/image-20201114100647595.png)
 
 #### 安装多版本
 
@@ -38,15 +38,15 @@ rm -rf GoogleSoftwareUpdate.bundle
 链接: https://pan.baidu.com/s/1QgU84LehXhSDj0fpnxGJDQ 提取码: 2v83
 ```
 
-![image-20201114133429225](/Users/wgy/Documents/读书笔记/img2020/image-20201114133429225.png)
+![image-20201114133429225](/Users/wgy/Documents/read-book/img2020/image-20201114133429225.png)
 
 下载后，双击dmg文件，将Chrome拖进Applications中，如果本机已有安装版本，会出现如下提示：
 
-![image-20201114113324378](/Users/wgy/Documents/读书笔记/img2020/image-20201114113324378.png)
+![image-20201114113324378](/Users/wgy/Documents/read-book/img2020/image-20201114113324378.png)
 
 选择`keep Both`，之后通过Finder打开Applications，找到`Google Chrome 2`, 将其重命名至对应的版本号，本文以`Google Chrome70`为例，将结果保存为`Google Chrome70`
 
-![image-20201114113831782](/Users/wgy/Documents/读书笔记/img2020/image-20201114113831782.png)
+![image-20201114113831782](/Users/wgy/Documents/read-book/img2020/image-20201114113831782.png)
 
 接着添加启动脚本和制作LaunchPad快捷方式，注意此时如果你双击`Google Chrome70.app`, 系统将打开默认Chrome版本，这并不是我们想要的结果。
 
@@ -56,11 +56,11 @@ rm -rf GoogleSoftwareUpdate.bundle
 do shell script "/Applications/Google\\ Chrome70.app/Contents/MacOS/Google\\ Chrome --user-data-dir=/Users/$USER/Library/Application\\ Support/Google/Chrome70 > /dev/null 2>&1 &"
 ```
 
-![image-20201114115015997](/Users/wgy/Documents/读书笔记/img2020/image-20201114115015997.png)
+![image-20201114115015997](/Users/wgy/Documents/read-book/img2020/image-20201114115015997.png)
 
 最后，我们可以在LaunchPad上可以看到我们安装的多版本Chrome了，愉快的双击吧！看到这里的你，顺手给本文点个赞呗！👍
 
-![image-20201114115345507](/Users/wgy/Documents/读书笔记/img2020/image-20201114115345507.png)
+![image-20201114115345507](/Users/wgy/Documents/read-book/img2020/image-20201114115345507.png)
 
 #### 更多
 

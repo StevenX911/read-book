@@ -12,25 +12,25 @@
 
 **函数继承**
 
-![image-20201101164334137](/Users/wgy/Documents/读书笔记/img2020/image-20201101164334137.png)
+![image-20201101164334137](/Users/wgy/Documents/read-book/img2020/image-20201101164334137.png)
 
 函数继承使用ES6语法编写比ES5要减少约`75%`左右的代码，当然如果将继承方法抽象出来复用，整体代码量在绝对值上ES5比ES6也会多几十行，实际编程中，这块会交给框架或者Babel来处理，但是我们需要了解。
 
 **对象合并**
 
-![image-20201101164603938](/Users/wgy/Documents/读书笔记/img2020/image-20201101164603938.png)
+![image-20201101164603938](/Users/wgy/Documents/read-book/img2020/image-20201101164603938.png)
 
 对象合并减少的代码行数差不多是`50%`！
 
 **this绑定**
 
-![image-20201101165633504](/Users/wgy/Documents/读书笔记/img2020/image-20201101165633504.png)
+![image-20201101165633504](/Users/wgy/Documents/read-book/img2020/image-20201101165633504.png)
 
 在JS中，this绑定的明确是一件不太容易的事情，我们经历闭包时代，bind时代(实际也是闭包)，箭头函数时代，在最新的语法中，虽然很抽象，但我的理解是箭头函数实质是对bind方法的再一次的语法简化，不过这不是本文关注的重点，我们知道函数的调用在js中是非常频繁，虽然从上述例子中只看到减少几个字节，但放在我们业务代码里，这种简化所带来的代码量减少将是非常可观的。
 
 **异步函数**
 
-![image-20201101170728382](/Users/wgy/Documents/读书笔记/img2020/image-20201101170728382.png)
+![image-20201101170728382](/Users/wgy/Documents/read-book/img2020/image-20201101170728382.png)
 
 在ES6中，async/await的出现大大简化我们异步编程的代码量，这里仅仅将其转化为Promise写法，实际使用中(部署到ES5环境)还需要加载Promise的[polyfill](https://www.npmjs.com/package/promise-polyfill)，节省的字节数量至少4KB以上。
 

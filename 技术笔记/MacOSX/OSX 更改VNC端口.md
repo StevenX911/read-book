@@ -2,7 +2,7 @@
 
 https://www.macx.cn/thread-2092160-1-1.html 
 
-![](/Users/wgy/Documents/读书笔记/img/OSXVNC.jpg)￼
+![](/Users/wgy/Documents/read-book/img/OSXVNC.jpg)￼
 
 #### 修改完成后重载配置
 sudo launchctl unload /System/Library/LaunchDaemons/com.apple.screensharing.plist

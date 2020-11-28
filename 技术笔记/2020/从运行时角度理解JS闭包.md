@@ -47,7 +47,7 @@ myFunc();
 
 我们将断点放在`console.log(stevenx911_name);`这一行，观察Chrome DevTools调试面板，结果如下：
 
-![image-20201022175713205](/Users/wgy/Documents/读书笔记/img/image-20201022175713205.png)
+![image-20201022175713205](/Users/wgy/Documents/read-book/img/image-20201022175713205.png)
 
 从调试面板中我们可以清晰的看到，在`Scope`下显示着`Closure (makeFunc)`，这就是我们的闭包(Closure)所在！同时在这个闭包中，我们也可以看到在执行内部函数`displayName`时访问到了定义在外层函数`makeFunc`中定义的变量`stevenx911_name`，换句话说，闭包`Closure(makeFunc)`在内部函数`执行时`的作用域(`Scope`)链上，所以，对比上述的两种定义，不难看出，MDN的定义更为严谨、更为靠谱！（此处没有diss大佬之意～）
 
@@ -67,7 +67,7 @@ test();
 
 我们将断点放置在`console.log(i)`这一行，观察调试面板，结果如下：
 
-![image-20201022182707235](/Users/wgy/Documents/读书笔记/img/image-20201022182707235.png)
+![image-20201022182707235](/Users/wgy/Documents/read-book/img/image-20201022182707235.png)
 
 从调试面板上我们可以看到结果都是10，这里的闭包是由`setTimeout`回调函数和外层函数组合形成的，当主线程循环结束时，闭包中的变量`i=10`，所以定时器触发的回调函数只能拿到10，因此10次EventLoop的结果是一样的。至于怎么改进就留给各位看官了。
 
@@ -90,7 +90,7 @@ Add(1)(2)(3);
 
 我们将断点放在`console.log(x + y + z);`这一行，然后运行它，打开调试面板，我们看到结果如下：
 
-![image-20201022184317355](/Users/wgy/Documents/读书笔记/img/image-20201022184317355.png)
+![image-20201022184317355](/Users/wgy/Documents/read-book/img/image-20201022184317355.png)
 
 从上图可以看到最内层的函数一直可以通过`Scope(Closure)`链访问到最外层的参数变量，并最终输出结果。除此之外，我们还发现：
 

@@ -89,7 +89,7 @@ pip install shadowsocks
 为了方便操控shadowsocks，我习惯都把这几个命令增加快捷运行的sh文件 扔到 当前用户目录下。
 本文的脚本会自动获取机器ip 填充到server内，server_port 是随机生产的，范围在10010-10050，密码（的其中3位）也是随机生成的，尽量做到全自动化。运行脚本后，如下这样的信息回显。脚本比较简单，就是几行sh 脚本，如果需要则可以修改为自己喜欢的配置。
 运行脚本后，会这样回显这样的信息：
-￼![MiL ion ca ante tro Aegintety mcdt dhn Vee NieomieL.ea](/Users/wgy/Documents/读书笔记/img/apidi.jpg)
+￼![MiL ion ca ante tro Aegintety mcdt dhn Vee NieomieL.ea](/Users/wgy/Documents/read-book/img/apidi.jpg)
 里面显示了 shadowsocks 终端所需的信息了（ip、端口、密码和加密模式）。
 
 ===============================================================
@@ -312,7 +312,7 @@ http://nginx.org/en/docs/http/websocket.html
 ### 客户端
 
 shadowsocks-windows需要安装obfs-local插件，配置如下：
-￼￼￼![ARGAD 80](/Users/wgy/Documents/读书笔记/img/ARGAD 80.png)
+￼￼￼![ARGAD 80](/Users/wgy/Documents/read-book/img/ARGAD 80.png)
 在ss的目录下，会生成gui-config.json这个文件，对应的配置如下：
 
 ```json
@@ -338,12 +338,12 @@ shadowsocks-windows需要安装obfs-local插件，配置如下：
 CloudFlare是一家CDN提供商，有提供了免费的CDN加速服务，而这个方案的思路是利用CloudFlare是国外的CDN厂家，将一个域名解析至CF，然后在CF控制后台将这个域名解析到真实的服务器上。这样就能提供服务了。
 首先在 CloudFlare，注册账号，由于CF后台是英文，同时需要将域名转入或者域名ns接入，这边使用 http://cdn.bnxb.com/index.html 这个平台来接入CF的服务，支持CNAME接入，所以这边也需要注册。
 其次，登陆之后，点击 域名接入—->添加域名，
-￼![HE DEITTH, BENGRIHIT TE5LRENARJCNAME EBBI, 2Nd](/Users/wgy/Documents/读书笔记/img/ssfdsfsd.png)
+￼![HE DEITTH, BENGRIHIT TE5LRENARJCNAME EBBI, 2Nd](/Users/wgy/Documents/read-book/img/ssfdsfsd.png)
 在主域名处填写上你自己的域名即可。提交完成之后，再点击域名列表，就能看到刚刚添加的域名。点击域名，再点击 解析设置，
-￼![CDNEZBI - #1 125(100)](/Users/wgy/Documents/读书笔记/img/CDNEZBI - #1 125(100).png)
+￼![CDNEZBI - #1 125(100)](/Users/wgy/Documents/read-book/img/CDNEZBI - #1 125(100).png)
 添加一条A记录，在回源地址(您服务器)处填写你真实服务器的IP。
 接下来登陆你原来这个域名管理平台，需要添加这个域名解析，在线路类型处，选国外，解析至CNAME，
-￼![104.27.166.177](/Users/wgy/Documents/读书笔记/img/104.27.166.177.png)
+￼![104.27.166.177](/Users/wgy/Documents/read-book/img/104.27.166.177.png)
 再加一条记录解析至一个CF的IP上，这个是根据你自己本身的网络去连接的IP地址，尽量找时延比较低的IP使用。其流量走向大致是这样的，访问google—->ss-client—->cf的IP—->ss-server—->这才真正到google服务器。绕了一大圈，可想而知，速度不会快。
 需要注意的是cloudflare 对 http 端口只支持如下几个，需要将 shadowsocks 的端口设置为其中一个80、8080、8880、2052、2082、2086、2095这几端口，所以ss-server开放的端口只能这么一些。
 

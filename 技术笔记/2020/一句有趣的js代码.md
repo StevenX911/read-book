@@ -66,9 +66,9 @@ console.log(toStr2(new Date));// "toString方法被覆盖！"
 
 ```
 
-![image-20201028233049911](/Users/wgy/Documents/读书笔记/img2020/image-20201028233049911.png)
+![image-20201028233049911](/Users/wgy/Documents/read-book/img2020/image-20201028233049911.png)
 
-![image-20201028233518306](/Users/wgy/Documents/读书笔记/img2020/image-20201028233518306.png)
+![image-20201028233518306](/Users/wgy/Documents/read-book/img2020/image-20201028233518306.png)
 
 结果很明显。第一种方法仍然能正确得到结果，而第二种则不行！那么为什么会这样呢？我们知道bind函数返回结果是一个函数，这个函数是函数内部的函数，会被延迟执行，那么很自然联想到这里可能存在闭包！`因为闭包可以保持内部函数执行时的上下文状态`。不过在现代版浏览器中call和bind都已经被js引擎内部实现了，我们没有办法调试！但是我们可以通过polly-fill提供的近似实现的源码来理解引擎内部的逻辑，下面是本文调试的demo，大家可以尝试下：
 
@@ -134,7 +134,7 @@ console.log(toStr1("abc"));   // "[object String]"
 console.log(toStr1(new Date));// "[object Date]"
 ```
 
-![image-20201028234453730](/Users/wgy/Documents/读书笔记/img2020/image-20201028234453730.png)
+![image-20201028234453730](/Users/wgy/Documents/read-book/img2020/image-20201028234453730.png)
 
 上述的实现略去一些健壮性的代码，仅保留核心逻辑，具体的实现细节这里不做解释，有兴趣的同学可以自己研究，从devtools我们看到`mybind`形成的闭包确实在函数对象toStr1的作用域上！
 
