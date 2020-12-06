@@ -16,5 +16,9 @@ React-DevTools
 
 https://juejin.im/post/6877546408925200391
 
+Redux-DevTools
+
+https://github.com/reduxjs/redux-devtools
+
 谈谈React事件机制和未来(react-events) 
 https://zhuanlan.zhihu.com/p/78669634

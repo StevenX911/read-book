@@ -3,10 +3,11 @@ Array构造方法的性能差异
 
 
 ```js
+// arguments转[] --- ES5写法
 var args = Array.prototype.slice.call(arguments);
 var args = [].slice.call(arguments);
 
-// ES2015
+// arguments转[] --- ES6写法
 const args = Array.from(arguments);
 const args = [...arguments];
 
@@ -16,10 +17,4 @@ var args = (arguments.length === 1 ? [arguments[0]] : Array.apply(null, argument
 // 参考
 // https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/arguments
 ```
-
-
-
-#### ESM 编译时加载的实现
-
-#### CJS运行时加载的实现
 
