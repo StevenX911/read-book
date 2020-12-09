@@ -1,5 +1,10 @@
 # ubuntu搭建 shadowsocks 服务
 
+```shell
+# 香港阿里云配置启动
+/usr/local/bin/ss-server -v -c /etc/shadowsocks-libev/config.json -f /var/run/shadowsocks-libev.pid
+```
+
 MAC
 http://16bing.com/2017/02/18/mac-shadowsocks/
 

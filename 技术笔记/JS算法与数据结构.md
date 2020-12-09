@@ -14,5 +14,9 @@ https://github.com/trekhleb/javascript-algorithms
 
 最好可以花一个整块的时间来学习！
 
+每一种算法和数据结构需要画出两种图：
 
+1、思维导图
+
+2、逻辑流程图
 
