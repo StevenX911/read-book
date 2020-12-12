@@ -1,6 +1,10 @@
 #### NodeJS学习
 
-- 模块加载——commonjs规范/esmodule规范
+- 调试node源代码
+- 模块规范——commonjs规范/esmodule规范
+- 模块require
+- 调试inspector
+- coredump与heapdump
 - 事件循环event loop
 - 事件events
 - 进程与线程
@@ -16,13 +20,15 @@ https://javascript.ruanyifeng.com/nodejs/module.html
 
 模块加载官方说明
 
-https://nodejs.org/dist/latest-v14.x/docs/api/modules.html
+cjs：https://nodejs.org/dist/latest-v14.x/docs/api/modules.html
 
-https://nodejs.org/dist/latest-v14.x/docs/api/esm.html
+esm：https://nodejs.org/dist/latest-v14.x/docs/api/esm.html
 
-从模块加载开始
+从模块加载开始——require
 
 https://zhuanlan.zhihu.com/p/35238127
+
+从模块加载开始——其它
 
 https://www.nodejs.red/#/nodejs/module
 
