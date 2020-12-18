@@ -14,6 +14,7 @@
   - worker_threads
 - 核心服务器接口模块，如os/fs/path/net/http/dns等
 - 各种Web框架: express/koa/egg/nextjs
+- 工具使用：babel
 - **以上皆无需深入c/c++部分，太过浪费时间**
 
 — 思维导图
