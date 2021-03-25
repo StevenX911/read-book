@@ -3,7 +3,7 @@ ETF基金常见问题汇总（四）——ETF有分红吗？是T+0还是T+1交�
 1、ETF是T+0还是T+1交易？
 在A股上市交易的ETF大部分是T+1，有少部分是T+0。具体哪些是T+1，哪些是T+0呢？这也很好懂。ETF份额代表的是一篮子股票，这一篮子股票是T+1交易，那么ETF也就是T+1交易，这一篮子股票是T+0交易，那么ETF也就是T+0交易。所以ETF包含的股票如果是在A股上市的，那么这个ETF就是T+1交易，比如沪深300ETF、创业板ETF等。如果ETF包含的股票不是在A股上市的，那么这个ETF就是T+0交易，比如H股ETF、纳指ETF等。
 
-￼![ERMA0#54 F](/Users/wgy/Documents/read-book/img/2019-06.png)
+￼![ERMA0#54 F](/Users/wgy/Documents/read-book/投资笔记/img/2019-06.png)
 
 
 2、怎样才能买ETF？

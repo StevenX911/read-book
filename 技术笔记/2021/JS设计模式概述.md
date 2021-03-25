@@ -2,7 +2,7 @@
 
 23 种设计模式分为“创建型”、“行为型”和“结构型”。具体类型如下图：
 
-![](/Users/wgy/Documents/read-book/img2020/designpatterns.jpg)
+![](/Users/wgy/Documents/read-book/技术笔记/img/designpatterns.jpg)
 
 提到设计模式，相信知道的同学都会脱口而出，五大基本原则（SOLID）和 23 种设计模式。SOLID 所指的五大基本原则分别是：单一功能原则、开放封闭原则、里式替换原则、接口隔离原则和依赖反转原则。逐字逐句诠释这五大基本原则违背了写这篇文章的初衷，引用社区大佬的理解，SOLID 可以简单概括为六个字，即“高内聚，低耦合”：
 

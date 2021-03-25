@@ -328,7 +328,7 @@ out(Object.getPrototypeOf(Function.prototype) === Object.prototype)   //true
 
 到这里所有对象之间的关系就已经清除了，相信已经有不少人已经晕乎了，没关系 我准备了图(看不太清晰是因为上传后被压缩了)：
 
-![preview](/Users/wgy/Documents/read-book/img2020/FPOP.png)
+![preview](/Users/wgy/Documents/read-book/技术笔记/img/FPOP.png)
 
 当然这里我还是省略了部分细节 譬如对应类型的 prototype 属性对象均有 constructor 属性指向该类型，以及省略部分类型。
 
@@ -369,4 +369,4 @@ out(Object.getPrototypeOf(Function.prototype) === Object.prototype)   //true
 
 终极大图解释一切：
 
-![FPOP2](/Users/wgy/Documents/read-book/img2020/FPOP2.jpg)
+![FPOP2](/Users/wgy/Documents/read-book/技术笔记/img/FPOP2.jpg)
