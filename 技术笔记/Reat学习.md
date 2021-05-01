@@ -42,3 +42,8 @@ http://www.ruanyifeng.com/blog/2016/09/react-technology-stack.html
 
 [Redux-DevTools](https://github.com/reduxjs/redux-devtools)
 
+#### React面试题
+
+[React 常用面试题目与分析](https://zhuanlan.zhihu.com/p/24856035)
+
+[React性能优化](https://zhuanlan.zhihu.com/p/365275880)
