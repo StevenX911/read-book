@@ -10,23 +10,11 @@
 
 #### 开发实战
 
-React-Component-Demo:
+React-技术栈学习：https://study.163.com/course/courseMain.htm?courseId=1210995818
 
-http://www.ruanyifeng.com/blog/2015/03/react.html
+React-hooks事件：https://study.163.com/course/courseMain.htm?courseId=1209432834
 
-React-Hooks-Demo:
-
- http://www.ruanyifeng.com/blog/2019/09/react-hooks.html
-
-https://reactjs.org/docs/hooks-intro.html
-
-React-单元测试
-
-http://www.ruanyifeng.com/blog/2016/02/react-testing-tutorial.html
-
-React系列课程
-
-http://www.ruanyifeng.com/blog/2016/09/react-technology-stack.html
+Webpack视频教程：https://study.163.com/course/courseMain.htm?courseId=1209745810
 
 #### 前人源码解读之路
 
@@ -47,3 +35,16 @@ http://www.ruanyifeng.com/blog/2016/09/react-technology-stack.html
 [React 常用面试题目与分析](https://zhuanlan.zhihu.com/p/24856035)
 
 [React性能优化](https://zhuanlan.zhihu.com/p/365275880)
+
+#### Trends
+
+https://trends.google.com/trends/explore?q=React,vue
+
+https://trends.google.com/trends/explore?q=React,vue,jquery
+
+https://trends.google.com/trends/explore?q=React,vue,jquery,angularjs
+
+#### BootCDN
+
+https://www.bootcdn.cn/
+
