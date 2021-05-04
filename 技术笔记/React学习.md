@@ -12,7 +12,7 @@
 
 React-技术栈学习：https://study.163.com/course/courseMain.htm?courseId=1210995818
 
-React-hooks事件：https://study.163.com/course/courseMain.htm?courseId=1209432834
+React-hooks实践：https://study.163.com/course/courseMain.htm?courseId=1209432834
 
 Webpack视频教程：https://study.163.com/course/courseMain.htm?courseId=1209745810
 
