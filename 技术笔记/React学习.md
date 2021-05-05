@@ -10,19 +10,11 @@
 
 #### 开发实战
 
-React-技术栈学习：https://study.163.com/course/courseMain.htm?courseId=1210995818
+React/Redux/Route学习：https://study.163.com/course/courseMain.htm?courseId=1210995818
 
 React-hooks实践：https://study.163.com/course/courseMain.htm?courseId=1209432834
 
 Webpack视频教程：https://study.163.com/course/courseMain.htm?courseId=1209745810
-
-#### 前人源码解读之路
-
-[从 13K 的前端开源项目我学到了啥？](https://juejin.cn/post/6876943860988772360)
-
-[使用这些思路与技巧，我读懂了多个优秀的开源项目](https://juejin.cn/post/6887689159918485511)
-
-[77.9K Star 的 Axios 项目有哪些值得借鉴的地方](https://juejin.cn/post/6885471967714115597)
 
 #### 调试工具
 
@@ -48,3 +40,6 @@ https://trends.google.com/trends/explore?q=React,vue,jquery,angularjs
 
 https://www.bootcdn.cn/
 
+#### Vue对比React
+
+https://cn.vuejs.org/v2/guide/comparison.html

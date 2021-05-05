@@ -34,7 +34,7 @@
     });
     ```
 
-  - 其他
+  - 视频：https://study.163.com/course/courseMain.htm?courseId=1209564910
 
 ##### MQ对比
 
