@@ -8,6 +8,12 @@
 
 打通记忆通路
 
+#### 文档
+
+React：https://react.docschina.org/
+
+Redux：https://www.redux.org.cn/
+
 #### 开发实战
 
 React/Redux/Route学习：https://study.163.com/course/courseMain.htm?courseId=1210995818
