@@ -48,4 +48,4 @@ https://www.bootcdn.cn/
 
 #### Vue对比React
 
-https://cn.vuejs.org/v2/guide/comparison.html
+https://cn.vuejs.org/v2/guide/comparison.html —— 尤大
