@@ -355,3 +355,57 @@ CloudFlare是一家CDN提供商，有提供了免费的CDN加速服务，而这�
 #### 参考链接：
 https://imgki.com/archives/28.html
 给你的 shadowsocks+obfs 套上一层 cloudflare
+
+
+
+#### 香港配置
+
+```json
+// libev
+{
+    "server":"0.0.0.0",
+    "server_port":8388,
+    "password":"www.2bsite.com",
+    "timeout":300,
+    "user":"nobody",
+    "method":"aes-256-cfb",
+    "fast_open":true,
+    "nameserver":"8.8.8.8",
+    "mode":"tcp_and_udp",
+    "plugin":"obfs-server",
+    "plugin_opts":"obfs=http"
+}
+
+```
+
+```shell
+	# nginx
+	location / {
+		# First attempt to serve request as file, then
+		# as directory, then fall back to displaying a 404.
+		#try_files $uri $uri/ =404;
+		root /var/www/html;
+		index index.html index.htm index.nginx-debian.html;
+		proxy_http_version 1.1;
+        	proxy_set_header Upgrade $http_upgrade;
+       		proxy_set_header Connection "upgrade";
+        	if ($http_upgrade = "websocket") {
+        		proxy_pass http://127.0.0.1:8388; #shadowsocks-libev配置的port
+        	}
+	}
+```
+
+```json
+// ss-local-config.json
+{
+  "password" : "www.2bsite.com",
+  "plugin" : "plugins/obfs-local",
+  "method" : "aes-256-cfb",
+  "local_address" : "127.0.0.1",
+  "plugin_opts" : "obfs=http;obfs-host=www.2bsite.com",
+  "timeout" : 60,
+  "local_port" : 1086,
+  "server_port" : 80,
+  "server" : "www.2bsite.com"
+}
+```
