@@ -6,9 +6,11 @@ ts: https://www.tslang.cn/index.html
 
 Es6+: https://study.163.com/course/courseMain.htm?courseId=1210315867
 
-promise：https://study.163.com/course/courseMain.htm?courseId=1209598956
+promise教程：https://study.163.com/course/courseMain.htm?courseId=1209598956
 
-《Javascript高级程序设计》
+ts教程: https://www.bilibili.com/video/BV1Xy4y1v7S2
+
+eslint教程：https://www.bilibili.com/video/BV14b411v7Sb/
 
 
 
