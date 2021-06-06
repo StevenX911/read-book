@@ -2,15 +2,19 @@
 
 Es6: https://es6.ruanyifeng.com/
 
-ts: https://www.tslang.cn/index.html
+ts: https://www.tslang.cn/index.html https://www.typescriptlang.org/docs/
 
-Es6+: https://study.163.com/course/courseMain.htm?courseId=1210315867
+视频： https://www.bilibili.com/video/BV14s411E7qf     es5基础与高级
 
-promise教程：https://study.163.com/course/courseMain.htm?courseId=1209598956
+视频： https://study.163.com/course/courseMain.htm?courseId=1210315867   Es6+
 
-ts教程: https://www.bilibili.com/video/BV1Xy4y1v7S2
+视频：https://study.163.com/course/courseMain.htm?courseId=1209598956  promise
 
-eslint教程：https://www.bilibili.com/video/BV14b411v7Sb/
+视频: https://www.bilibili.com/video/BV1Xy4y1v7S2   ts
+
+视频：https://www.bilibili.com/video/BV14b411v7Sb/  eslint
+
+视频：https://study.163.com/course/courseMain.htm?courseId=1209745810    webpack
 
 
 
@@ -51,3 +55,9 @@ https://github.com/jixianu/JS-design-patterns
 1、思维导图
 
 2、逻辑流程图
+
+
+
+#### js吐槽
+
+js不是一个设计很好的语言，隐藏的语言特性很少用到（Object.defineProperty、o.prototype等），但这些属性在编写js时又不得不记住，因为一不小心就操作变量覆盖或者原型污染。所以，若要将js写好，除了多写多记，别无他法。
