@@ -4,7 +4,7 @@
 
 菜鸟教程：https://www.runoob.com/css/css-tutorial.html
 
-视频： https://study.163.com/course/courseMain.htm?courseId=1003795009   入门
+视频： https://study.163.com/course/courseMain.htm?courseId=1003795009   快速入门
 
 视频： https://www.bilibili.com/video/BV1hW411T7dT  css2.1
 

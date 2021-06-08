@@ -2,23 +2,27 @@
 
 Es6: https://es6.ruanyifeng.com/
 
-ts: https://www.tslang.cn/index.html https://www.typescriptlang.org/docs/
+TS: https://www.tslang.cn/index.html
 
-视频： https://www.bilibili.com/video/BV14s411E7qf     es5基础与高级
+视频：https://www.bilibili.com/video/BV1YW411T7GX   es5基础
 
-视频： https://study.163.com/course/courseMain.htm?courseId=1210315867   Es6+
+视频：https://www.bilibili.com/video/BV14s411E7qf     es5高级
 
-视频：https://study.163.com/course/courseMain.htm?courseId=1209598956  promise
+视频： https://www.bilibili.com/video/BV1uK411H7on   Es6+
+
+视频：https://www.bilibili.com/video/BV1GA411x7z1  promise
 
 视频: https://www.bilibili.com/video/BV1Xy4y1v7S2   ts
 
 视频：https://www.bilibili.com/video/BV14b411v7Sb/  eslint
 
-视频：https://study.163.com/course/courseMain.htm?courseId=1209745810    webpack
+视频：https://www.bilibili.com/video/BV1e7411j7T5    webpack
+
+视频：https://www.bilibili.com/video/BV1wr4y1K7tq    axios
 
 
 
-#### JS算法
+#### JS算法与数据结构
 
 算法可视化：
 
