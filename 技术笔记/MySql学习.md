@@ -1,4 +1,4 @@
-#### MySQL学习
+#### MySQL
 
 \- linux下操作mysql [命令行模式]
 

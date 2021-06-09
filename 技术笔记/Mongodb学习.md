@@ -6,5 +6,5 @@ Ubuntu: https://www.cnblogs.com/shileima/p/7823434.html
 
 Mongoose  https://mongoosejs.com/
 
-视频：https://study.163.com/course/courseMain.htm?courseId=1211033
+视频：https://www.bilibili.com/video/BV18s411E78K
 
