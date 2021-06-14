@@ -10,3 +10,16 @@
 
 视频： https://www.bilibili.com/video/BV1YW411T7p3  HTML5进阶实战
 
+
+
+
+
+有意思的统计
+
+ID命名统计： https://dev.opera.com/blog/presentation-html5-and-accessibility-sitting-in-a-tree-4/idlist-url.htm
+
+CLASS命名统计： https://dev.opera.com/blog/presentation-html5-and-accessibility-sitting-in-a-tree-4/classlist-url.htm
+
+HTML语义化测试：https://gsnedders.html5.org/
+
+渲染模式：https://en.wikipedia.org/wiki/Quirks_mode
