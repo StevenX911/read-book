@@ -4,8 +4,6 @@
 
 视频： https://www.bilibili.com/video/BV1bs411E7pD
 
-
-
 - 调试node源代码
 - 模块规范——commonjs规范/esmodule规范
 - 模块加载: require

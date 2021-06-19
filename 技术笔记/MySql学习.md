@@ -6,7 +6,7 @@ https://blog.csdn.net/wjlwangluo/article/details/78165588
 
 \- 视频：https://study.163.com/course/courseMain.htm?courseId=1209537850
 
-\- Mac下MySQL默认没有root密码 https://www.cnblogs.com/lxmajs/p/10251890.html
+\- Mac下MySQL默认没有root密码，重置密码参见： https://www.cnblogs.com/lxmajs/p/10251890.html
 
 \- 命令行启动：`/usr/local/MySQL/bin/mysql -u root -p`
 
