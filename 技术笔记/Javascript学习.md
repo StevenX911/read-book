@@ -44,6 +44,12 @@ https://github.com/trekhleb/javascript-algorithms
 
 2、逻辑流程图
 
+leetcode刷题
+
+https://leetcode-cn.com/problem-list/xb9lfcwi/
+
+https://leetcode-cn.com/problem-list/xb9nqhhg/
+
 
 
 #### JS 设计模式
