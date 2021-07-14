@@ -49,3 +49,7 @@ https://www.bootcdn.cn/
 #### Vue对比React
 
 https://cn.vuejs.org/v2/guide/comparison.html —— 尤大
+
+redux-thunk vs redux-saga
+
+https://www.eternussolutions.com/2020/12/21/redux-thunk-redux-saga/
