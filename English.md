@@ -50,7 +50,7 @@ cosmopolitan（国际化的）、slumber（睡眠）、ion（离子）、whim（
 
 07-29英语（23）
 
-nocturnal（夜晚的）、barn（仓库）、dismay（失望、沮丧）、condor（神鹰）、unscrupulous （无原则地）、ensemble（合唱团）、forage（搜寻）、preside over（主持）、regimentation（纪律严格）、attire（服装）、codify（编纂）、sanitary（卫生的、清洁的）、manure（肥料）、grand（宏伟的）、elusive（难找的）、compute（计算）、descendent（后代）、odorless（没有气味的）、jumble（混杂、混乱）、metabolism（新陈代谢）、snug（温暖的）、lift（举起）、crater（弹坑）
+nocturnal（夜晚的）、barn（仓库）、dismay（失望、沮丧）、condor（神鹰）、unscrupulously （无原则地）、ensemble（合唱团）、forage（搜寻）、preside over（主持）、regimentation（纪律严格）、attire（服装）、codify（编纂）、sanitary（卫生的、清洁的）、manure（肥料）、grand（宏伟的）、elusive（难找的）、compute（计算）、descendent（后代）、odorless（没有气味的）、jumble（混杂、混乱）、metabolism（新陈代谢）、snug（温暖的）、lift（举起）、crater（弹坑）
 
 
 
