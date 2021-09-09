@@ -20,5 +20,5 @@
 
 小程序内核对App Size的增加：android aar 720K+，iOS .a大小6m
 
-框架回复：iOS jsc自带，android压缩后+3MB
+框架回复：iOS jsc自带0增加，android压缩后+3MB
 
