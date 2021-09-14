@@ -23,3 +23,27 @@
 
 1. 非全日制硕士可以申请读博士，需要SCI核心论文支撑
 2. 公务员考试须35周岁以下报考
+
+
+
+复旦大学考研
+
+考生咨询方式：非全日制专业硕士管理办公室，联系电话： 13127992826，邮箱：[fudanmezhaosheng@fudan.edu.cn](mailto:fudanmezhaosheng@fudan.edu.cn)。
+
+咨询问题：
+
+1. 初试专业课辅导材料
+2. 复试上机环境（操作系统windows/linux、编译工具、IDE等）
+3. 专业课改408后，考试大纲
+
+复旦大学软件工程报名
+
+https://yz.chsi.com.cn/zsml/querySchAction.do?ssdm=31&dwmc=%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6&mldm=zyxw&mlmc=&yjxkdm=0854&xxfs=&zymc=
+
+
+
+1、考研 软件工程专业基础综合 945不是 统考。
+
+2、只有考408-计算机学科专业基础综合才是全国统考。
+
+3、如果初试科目的代码是数字8或9开头的计算机专业课都是学校自主命题。
