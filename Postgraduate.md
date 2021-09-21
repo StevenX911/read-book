@@ -50,6 +50,8 @@ https://yz.chsi.com.cn/zsml/querySchAction.do?ssdm=31&dwmc=%E5%A4%8D%E6%97%A6%E5
 
 
 
+备注：
+
 1、考研 软件工程专业基础综合 945不是 统考。
 
 2、只有考408-计算机学科专业基础综合才是全国统考。
