@@ -19,13 +19,13 @@
 
 
 
-2022考研大纲变化：https://zhuanlan.zhihu.com/p/410609580
+2022考研大纲变化
 
+https://zhuanlan.zhihu.com/p/410609580
 
+数学二考试大纲
 
-数学二考试大纲 https://baike.baidu.com/item/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%BA%8C%E5%A4%A7%E7%BA%B2/5123962
-
-
+https://baike.baidu.com/item/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%BA%8C%E5%A4%A7%E7%BA%B2/5123962
 
 重要提醒：
 
@@ -45,8 +45,6 @@
 3. 专业课改408后，考试大纲
 
 复旦大学软件工程报名
-
-https://yz.chsi.com.cn/zsml/querySchAction.do?ssdm=31&dwmc=%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6&mldm=zyxw&mlmc=&yjxkdm=0854&xxfs=&zymc=
 
 
 
