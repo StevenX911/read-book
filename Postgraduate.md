@@ -19,13 +19,13 @@
 
 
 
-2022考研大纲变化
+**数学二考试大纲**
 
-https://zhuanlan.zhihu.com/p/410609580
+https://zhuanlan.zhihu.com/p/401307669
 
-数学二考试大纲
+**408计算机考研大纲**
 
-https://baike.baidu.com/item/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%BA%8C%E5%A4%A7%E7%BA%B2/5123962
+https://www.zhihu.com/question/486872497
 
 重要提醒：
 
