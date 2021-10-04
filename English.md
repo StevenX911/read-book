@@ -1,3 +1,7 @@
+托福英语/考研英语
+
+
+
 07-21英语（31）
 
 invertebrate（无脊柱的）、incapacitate（使瘫痪）、designate（提名）、impetus（推动力）、subsidy（补助金）、subsidize（给补助）、reinforce（加固）、chronology（按年月次序的排列）、sumptuous（丰盛的）、clan（家族领袖）、paucity（小量、缺乏）、acumen（敏锐）、adjunct（辅助的）、erratic（反复无常的）、sovereign（自主权的）、ineligible（不合格）、epidermis（表皮）、colossal（巨大的）、zenith（顶点）、bonanza（走运）、citadel（堡垒）、foremost（首先）、cumbersome（笨重的）、facelift（整容手术）、conglomerate（联合大企业）、tender（温柔的）、enzyme（酶）、chisel（刻、凿）、chaste（朴素的）、proliferation（增殖）、residue（残渣）
