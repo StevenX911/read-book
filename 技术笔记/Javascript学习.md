@@ -50,6 +50,10 @@ https://leetcode-cn.com/problem-list/xb9lfcwi/
 
 https://leetcode-cn.com/problem-list/xb9nqhhg/
 
+备用blog
+
+https://www.jianshu.com/p/38853c044156
+
 
 
 #### JS 设计模式
