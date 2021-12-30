@@ -92,4 +92,4 @@ https://www.zhihu.com/question/486872497
 
 == 知识掌握关键秘诀 ==
 
-背 与 墨
+诵 & 墨
