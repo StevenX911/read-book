@@ -1,0 +1,38 @@
+1. 模拟实现**apply**： Function.prototype.myapply = function (context, arr) {}
+2. 模拟实现**call**:    Function.prototype.mycall = function mycall(context) {}
+3. 模拟实现**bind**:   Function.prototype.mybind = function (context) {}
+4. 实现**ES5**继承:     function inherit(SubType, SupType){}
+5. 模拟实现**new**:   function mynew() {}
+6. 模拟实现**create**: Object.myCreate = function(proto) {}
+7. 模拟实现**instanceof**: function myInstanceof(target, origin) {}
+8. 函数**currying**:   function currying(fn, length) {}
+9. 防抖**debounce**:  function debounce(fn, wait = 50) {}
+10. 节流**throttle**:    function throttle(fn, wait = 50) {}
+11. 对象**浅copy**:    function shallowCopy(source) {}
+12. 对象**深copy**:    function deepCopy(source) {}
+13. 实现**延时sleep**: function sleep(){}
+14. Promise之**all**:   Promise.all = function(ps) {}
+15. Promise之**race**: Promise.race = function(ps) {}
+16. Promise之**any**:  Promise.any = function(ps){}
+17. Array之**flat**:    Array.prototype.myflat = function(){}
+18. Array之**map**:   Array.prototype.mymap = function(callbackfn, thisArg){}
+19. Array之**filter**:   Array.prototype.myfilter = function(callbackfn, thisArg){}
+20. Array之**reduce**: Array.prototype.reduce = function(callbackfn, initialValue){}
+21. String之**trim**:   String.prototype.trim = function(){}
+22. Number之**千分位**: function thousandth(str){}
+23. 实现dom**事件委托**: function delegate(element, eventType, selector, fn) {}
+24. 实现div**元素拖拽**:  (function drag() {})()
+25. 实现**发布-订阅**模型：EventEmitter/Event
+26. **排序**算法：    (1) 插入｜(2)希尔｜(3)冒泡｜(4)快速｜(5)选择｜(6)堆排序｜(7)归并
+27. 树/图**bfs**:     function bfs(){}
+28. 树/图**dfs**:     function dfs(){}
+29. 基于**promise**封装**ajax**: function myajax(){}
+30. 手动实现**jsonp**: window.$jsonp = function(){}
+
+
+
+> 参考1: http://www.conardli.top/docs/JavaScript/
+>
+> 参考2: https://www.muyiy.cn/
+>
+> 参考3: https://juejin.cn/post/6855129007852093453
