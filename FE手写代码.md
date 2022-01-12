@@ -35,4 +35,12 @@
 >
 > 参考2: https://www.muyiy.cn/
 >
-> 参考3: https://juejin.cn/post/6855129007852093453
+> 参考3: https://juejin.cn/post/6855129007852093453    21题
+>
+> 参考4: https://juejin.cn/post/6861376131615227912   dfs/bfs应用
+>
+> 参考5: https://juejin.cn/post/6844903599768600589    前端dfs/bfs应用
+>
+> 参考6: https://juejin.cn/post/6844903894288433159    前端dfs/bfs应用
+>
+> 参考7: https://www.jianshu.com/p/b4d8085e84bd     前端dfs/bfs应用
