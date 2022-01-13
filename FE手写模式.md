@@ -1,29 +1,53 @@
 设计模式重塑计划（23种）（目标：手写）❗️
 
 - 创建型：单例模式
+
 - 创建型：原型模式
+
 - 创建型：工厂方法模式
+
 - 创建型：抽象工厂模式
+
 - 创建型：建造者模式
 
+  
+
 - 结构型：装饰器模式
+
 - 结构型：适配器模式
+
 - 结构型：代理模式
+
 - 结构型：桥接模式
+
 - 结构型：外观模式
+
 - 结构型：组合模式
+
 - 结构型：享元模式
 
+  
+
 - 行为型：策略模式
+
 - 行为型：观察者模式
+
 - 行为型：迭代器模式
+
 - 行为型：状态模式
+
 - 行为型：解释器模式
+
 - 行为型：中介模式
+
 - 行为型：备忘录模式
+
 - 行为型：访问者模式
+
 - 行为型：模版模式
+
 - 行为型：职责链模式
+
 - 行为型：命令模式
 
 
@@ -33,8 +57,7 @@
 // 参考3: https://www.bilibili.com/video/BV1WK411G7QH
 // 参考4: https://www.bilibili.com/video/BV1LW411y7DT
 // 参考5: http://www.alloyteam.com/2012/10/common-javascript-design-patterns/
-// 参考6: https://github.com/jixianu/JS-design-patterns
-
+// 参考6: https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html
 
 
 
