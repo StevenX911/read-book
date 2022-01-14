@@ -68,3 +68,9 @@
 - L： 里氏代换原则
 - I：接口隔离原则
 - D：依赖倒置原则
+
+
+
+设计模式考察方式
+
+// 参考1: https://www.cxybb.com/article/aha_jasper/108702022
