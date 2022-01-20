@@ -8,8 +8,8 @@
 8. 函数**currying**:   function currying(fn, length) {}
 9. 防抖**debounce**:  function debounce(fn, wait = 50) {}
 10. 节流**throttle**:    function throttle(fn, wait = 50) {}
-11. 对象**浅copy**:    function shallowCopy(source) {}
-12. 对象**深copy**:    function deepCopy(source) {}
+11. 对象**深浅copy**:    function shallowCopy(source) {}  function deepCopy(source) {}
+12. 数组转**Tree**: function arrayToTree(items) {}
 13. 实现**延时sleep**: function sleep(){}
 14. Promise之**all**:   Promise.all = function(ps) {}
 15. Promise之**race**: Promise.race = function(ps) {}

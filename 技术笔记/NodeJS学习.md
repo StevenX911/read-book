@@ -20,11 +20,7 @@
 - 各种Web框架: express/koa/egg/nextjs
 - 工具使用：babel、webpack、eslint
 - 自定开发cli
-- **以上皆无需深入c/c++部分，太过浪费时间**
-
-— 思维导图
-
-— 核心模块逻辑流程图
+- 深入c/c++
 
 ####  模块与规范
 - [CommonJS规范](https://javascript.ruanyifeng.com/nodejs/module.html)

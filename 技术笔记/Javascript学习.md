@@ -1,5 +1,11 @@
 ## Javascript
 
+《js高级程序设计》（红宝书）
+
+《你不知道的js》（黄皮书）
+
+
+
 Es6: https://es6.ruanyifeng.com/
 
 TS: https://www.tslang.cn/index.html
@@ -58,17 +64,17 @@ https://www.jianshu.com/p/38853c044156
 
 #### JS 设计模式
 
-https://www.cnblogs.com/TomXu/tag/JavaScript/default.html?page=1
+\-  参考1: https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html  TOM大叔  ES5
 
-https://github.com/jixianu/JS-design-patterns
+\-  参考2: https://github.com/tcorral/Design-Patterns-in-Javascript   对照英文原版  ES6
 
-最好花一整块时间来攻克～～～
+\-  参考3: https://juejin.cn/post/6844904032826294286  ES6
 
-每一种设计模式需要两张图：
+\-  访问者模式：https://juejin.cn/post/6844903582056054791
 
-1、思维导图
+\-  备忘录模式：https://mp.weixin.qq.com/s/r0klG48WkHuzLDQJIQa84Q
 
-2、逻辑流程图
+\-  解释器模式：https://mp.weixin.qq.com/s/72TrKjQvCO_aQKwEptIdbA
 
 
 
