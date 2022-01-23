@@ -44,3 +44,7 @@
 > 参考6: https://juejin.cn/post/6844903894288433159    前端dfs/bfs应用
 >
 > 参考7: https://www.jianshu.com/p/b4d8085e84bd     前端dfs/bfs应用
+>
+> 参考8:https://juejin.cn/post/6945319439772434469   Promise A+规范手写
+>
+> 参考9:https://www.bilibili.com/video/BV1ar4y1D71o  Promise A+规范手写
