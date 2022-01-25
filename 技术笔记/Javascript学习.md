@@ -78,6 +78,12 @@ https://www.jianshu.com/p/38853c044156
 
 
 
+JS杂项
+
+js数组性能：https://www.voidcanvas.com/javascript-array-evolution-performance/
+
+
+
 #### js吐槽
 
 js不是一个设计很好的语言，隐藏的语言特性很少用到（Object.defineProperty、o.prototype等），但这些属性在编写js时又不得不记住，因为一不小心就操作变量覆盖或者原型污染。所以，若要将js写好，除了多写多记，别无他法。
