@@ -52,6 +52,8 @@
 
 
 
+基础教程
+
 // 参考1：http://c.biancheng.net/design_pattern/
 // 参考2: https://www.bilibili.com/video/BV11K4y1H79F
 // 参考3: https://www.bilibili.com/video/BV1WK411G7QH
@@ -68,3 +70,13 @@
 - L： 里氏代换原则 —— 子类可以扩展父类的功能，但不能改变父类原有的功能
 - I： 接口隔离原则 —— 一个类对另一个类的依赖应该建立在最小的接口上
 - D：依赖倒置原则 —— 高层模块不应该依赖低层模块，两者都应该依赖其抽象；抽象不应该依赖细节，细节应该依赖抽象
+
+
+
+参考文档
+-  参考1: https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html  TOM大叔  ES5
+-  参考2: https://github.com/tcorral/Design-Patterns-in-Javascript   对照英文原版  ES6
+-  参考3: https://juejin.cn/post/6844904032826294286  ES6
+-  访问者模式：https://juejin.cn/post/6844903582056054791
+-  备忘录模式：https://mp.weixin.qq.com/s/r0klG48WkHuzLDQJIQa84Q
+-  解释器模式：https://mp.weixin.qq.com/s/72TrKjQvCO_aQKwEptIdbA

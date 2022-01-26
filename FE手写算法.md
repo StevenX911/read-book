@@ -1,4 +1,6 @@
-刷题前看，他山之石：https://segmentfault.com/a/1190000020122791
+他山之石1：https://segmentfault.com/a/1190000020122791
+
+他山之石2：https://programmercarl.com/
 
 剑指offer （75题）：https://leetcode-cn.com/study-plan/lcof/?progress=2v215ct
 
@@ -7,6 +9,8 @@
 Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 程序员面试经典100:https://leetcode-cn.com/problem-list/xb9lfcwi/
+
+
 
 
 

@@ -28,7 +28,7 @@ TS: https://www.tslang.cn/index.html
 
 
 
-#### JS算法与数据结构
+JS算法与数据结构
 
 算法可视化：
 
@@ -62,19 +62,19 @@ https://www.jianshu.com/p/38853c044156
 
 
 
-#### JS 设计模式
+JS 设计模式
 
-\-  参考1: https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html  TOM大叔  ES5
+-  参考1: https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html  TOM大叔  ES5
 
-\-  参考2: https://github.com/tcorral/Design-Patterns-in-Javascript   对照英文原版  ES6
+-  参考2: https://github.com/tcorral/Design-Patterns-in-Javascript   对照英文原版  ES6
 
-\-  参考3: https://juejin.cn/post/6844904032826294286  ES6
+-  参考3: https://juejin.cn/post/6844904032826294286  ES6
 
-\-  访问者模式：https://juejin.cn/post/6844903582056054791
+-  访问者模式：https://juejin.cn/post/6844903582056054791
 
-\-  备忘录模式：https://mp.weixin.qq.com/s/r0klG48WkHuzLDQJIQa84Q
+-  备忘录模式：https://mp.weixin.qq.com/s/r0klG48WkHuzLDQJIQa84Q
 
-\-  解释器模式：https://mp.weixin.qq.com/s/72TrKjQvCO_aQKwEptIdbA
+-  解释器模式：https://mp.weixin.qq.com/s/72TrKjQvCO_aQKwEptIdbA
 
 
 

@@ -48,3 +48,5 @@
 > 参考8:https://juejin.cn/post/6945319439772434469   Promise A+规范手写
 >
 > 参考9:https://www.bilibili.com/video/BV1ar4y1D71o  Promise A+规范手写
+>
+> 参考10: https://www.bilibili.com/video/BV1GA411x7z1 Promise A+规范手写
