@@ -10,9 +10,7 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 程序员面试经典100:https://leetcode-cn.com/problem-list/xb9lfcwi/
 
-
-
-
+三大算法总结：https://www.cnblogs.com/codeskiller/p/6477181.html （分治、动归、贪心）
 
 每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**实现
 
