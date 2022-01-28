@@ -2,9 +2,11 @@
 
 他山之石2：https://programmercarl.com/
 
-剑指offer （75题）：https://leetcode-cn.com/study-plan/lcof/?progress=2v215ct
+剑指offer：https://leetcode-cn.com/study-plan/lcof/?progress=2v215ct
 
 数据结构专项：https://leetcode-cn.com/study-plan/data-structures/
+
+算法专项：https://leetcode-cn.com/study-plan/algorithms/
 
 Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
