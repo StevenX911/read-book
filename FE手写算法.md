@@ -16,3 +16,9 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**实现
 
+
+
+
+
+数据结构——树——层序遍历——c语言代码分析
+
