@@ -32,7 +32,7 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 字符串遍历
 
--- 滑动窗口——无重复的最长子串
+-- 滑动窗口——无重复的最长子串（滑动窗口的定义是关键）
 
 -- 滑动窗口——字符串的排列之一是另一个字符串的子串
 
