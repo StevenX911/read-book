@@ -10,8 +10,8 @@
 
 #### ℹ️IT Skills
 
-- Master the syntax of programming languages such as C/C++ and Javascript, and be proficient in using common class libraries for daily development
-- Master the basic knowledge of front-end HTML, CSS, Javascript, etc., can restore 100% UI design draft and handle browser compatibility
+- Master the syntax of programming languages such as C/C++ and Javascript, and be proficient in using common libraries for daily development
+- Master the basic knowledge of HTML, CSS, Javascript, etc., can restore 100% UI design draft and handle browser compatibility
 - Master the use of engineering tools based on the Nodejs technology stack, including but not limited to npm, yarn, webpack, babel, eslint, mocha, jest, husky, sass/less, etc.
 - Master the skills related to web performance optimization, and have relevant practical experience, such as image compression and lazy loading, file merging and on-demand loading, splitting files according to the update frequency to improve CDN cache hit rate, etc.
 - Master the development of front-end projects based on the React framework and its surrounding libraries (react-router/redux), and be familiar with the writing of React class-based components and functional components
