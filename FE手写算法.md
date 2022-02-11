@@ -18,7 +18,9 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 
 
+数据结构——队列&栈——用c实现（难点）
 
+数据结构——hash表——用c实现（难点）
 
 数据结构——树——c语言代码分析
 
@@ -35,4 +37,14 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 -- 滑动窗口——无重复的最长子串（滑动窗口的定义是关键）
 
 -- 滑动窗口——字符串的排列之一是另一个字符串的子串
+
+
+
+C语言函数指针练习
+
+
+
+JS正则表达式练习
+
+参考MDN: https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_Expressions
 
