@@ -18,9 +18,13 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 
 
-数据结构——队列&栈——用c实现（难点）
+数据结构——队列——用c实现（难点）https://zhuanlan.zhihu.com/p/26987970
 
-数据结构——hash表——用c实现（难点）
+数据结构——栈——用c实现（难点）https://zhuanlan.zhihu.com/p/26944032
+
+数据结构——hash表——用c实现（难点）https://zhuanlan.zhihu.com/p/54017133
+
+
 
 数据结构——树——c语言代码分析
 
@@ -40,7 +44,9 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 
 
-C语言函数指针练习
+C语言**函数指针**练习
+
+https://www.jianshu.com/p/a63b9575c86a
 
 
 
