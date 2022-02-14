@@ -44,13 +44,7 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 
 
-C语言**函数指针**练习
+C语言**函数指针**练习 https://www.jianshu.com/p/a63b9575c86a
 
-https://www.jianshu.com/p/a63b9575c86a
-
-
-
-JS正则表达式练习
-
-参考MDN: https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_Expressions
+JS正则表达式练习 : https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_Expressions
 
