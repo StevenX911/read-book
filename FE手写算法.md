@@ -26,21 +26,25 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 
 
-数据结构——树——c语言代码分析
+算法难点——分类刷题：
 
--- 层序遍历（代码已经理解）（需要默写出）（关键点的是用数组模拟队列）
+动态规划： https://leetcode-cn.com/tag/dynamic-programming/problemset/
 
--- 二叉树的最大深度
+回溯：https://leetcode-cn.com/tag/backtracking/problemset/
 
--- 对称二叉树的判断
+贪心：https://leetcode-cn.com/tag/greedy/problemset/
 
+分治：https://leetcode-cn.com/tag/divide-and-conquer/problemset/
 
+bfs：https://leetcode-cn.com/tag/breadth-first-search/problemset/
 
-字符串遍历
+dfs：https://leetcode-cn.com/tag/depth-first-search/problemset/
 
--- 滑动窗口——无重复的最长子串（滑动窗口的定义是关键）
+哈希表：https://leetcode-cn.com/tag/hash-table/problemset/
 
--- 滑动窗口——字符串的排列之一是另一个字符串的子串
+滑动窗口：https://leetcode-cn.com/tag/sliding-window/problemset/
+
+排序：https://leetcode-cn.com/tag/sorting/problemset/
 
 
 
@@ -50,4 +54,4 @@ JS正则表达式练习 : https://developer.mozilla.org/zh-CN/docs/Web/JavaScrip
 
 JS原型与原型链需时常复习：https://www.muyiy.cn/blog/5/5.1.html
 
-css矩形旋转：https://blog.csdn.net/xm_w_xm/article/details/119774303
+css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
