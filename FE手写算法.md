@@ -18,9 +18,20 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 
 
-数据结构——队列——用c实现（难点）https://zhuanlan.zhihu.com/p/26987970
+数据结构——用js实现
 
-数据结构——栈——用c实现（难点）https://zhuanlan.zhihu.com/p/26944032
+- https://github.com/datastructures-js
+
+数据结构——队列——用c和js实现（难点）
+
+- https://zhuanlan.zhihu.com/p/26987970
+
+- https://github.com/datastructures-js/priority-queue
+- https://github.com/datastructures-js/queue
+
+数据结构——栈——用c实现（难点）
+
+- https://zhuanlan.zhihu.com/p/26944032
 
 数据结构——hash表——用c实现（难点）https://zhuanlan.zhihu.com/p/54017133
 
