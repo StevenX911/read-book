@@ -18,23 +18,26 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 
 
-数据结构——用js实现
+数据结构——用js实现——all in one
 
 - https://github.com/datastructures-js
 
-数据结构——队列——用c和js实现（难点）
+数据结构——链表
 
+- https://leetcode-cn.com/leetbook/detail/linked-list/
+
+数据结构——栈与队列——用c和js实现（难点）
+
+- https://leetcode-cn.com/leetbook/detail/queue-stack/
 - https://zhuanlan.zhihu.com/p/26987970
-
 - https://github.com/datastructures-js/priority-queue
 - https://github.com/datastructures-js/queue
-
-数据结构——栈——用c实现（难点）
 
 - https://zhuanlan.zhihu.com/p/26944032
 
 数据结构——hash表——用c实现（难点）
 
+- https://leetcode-cn.com/leetbook/detail/hash-table/
 - https://zhuanlan.zhihu.com/p/54017133
 
 
