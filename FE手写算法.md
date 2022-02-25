@@ -44,6 +44,8 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 算法难点——分类刷题：
 
+双指针：https://leetcode-cn.com/tag/two-pointers/problemset/
+
 动态规划： https://leetcode-cn.com/tag/dynamic-programming/problemset/
 
 回溯：https://leetcode-cn.com/tag/backtracking/problemset/
@@ -52,15 +54,13 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 分治：https://leetcode-cn.com/tag/divide-and-conquer/problemset/
 
+滑动窗口：https://leetcode-cn.com/tag/sliding-window/problemset/
+
 bfs：https://leetcode-cn.com/tag/breadth-first-search/problemset/
 
 dfs：https://leetcode-cn.com/tag/depth-first-search/problemset/
 
-哈希表：https://leetcode-cn.com/tag/hash-table/problemset/
 
-滑动窗口：https://leetcode-cn.com/tag/sliding-window/problemset/
-
-排序：https://leetcode-cn.com/tag/sorting/problemset/
 
 
 
@@ -79,3 +79,12 @@ uthash.h的使用
 - https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
 - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
 - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
+
+
+
+在线刷题工具：
+
+- https://leetcode-cn.com/
+- https://www.nowcoder.com/
+- http://poj.org/
+- https://zoj.pintia.cn/home/news
