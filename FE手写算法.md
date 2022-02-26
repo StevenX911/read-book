@@ -77,6 +77,8 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 uthash.h的使用
 
 - https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
+- https://www.cnblogs.com/dongxb/p/14212531.html 
+- https://www.cnblogs.com/pam-sh/p/12827658.html
 - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
 - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
 
@@ -87,4 +89,3 @@ uthash.h的使用
 - https://leetcode-cn.com/
 - https://www.nowcoder.com/
 - http://poj.org/
-- https://zoj.pintia.cn/home/news
