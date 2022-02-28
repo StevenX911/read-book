@@ -39,6 +39,13 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 - https://leetcode-cn.com/leetbook/detail/hash-table/
 - https://zhuanlan.zhihu.com/p/54017133
+- uthash.h的使用
+
+  - https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
+  - https://www.cnblogs.com/dongxb/p/14212531.html 
+  - https://www.cnblogs.com/pam-sh/p/12827658.html
+  - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
+  - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
 
 
 
@@ -71,16 +78,6 @@ JS正则表达式练习 : https://developer.mozilla.org/zh-CN/docs/Web/JavaScrip
 JS原型与原型链需时常复习：https://www.muyiy.cn/blog/5/5.1.html
 
 css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
-
-
-
-uthash.h的使用
-
-- https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
-- https://www.cnblogs.com/dongxb/p/14212531.html 
-- https://www.cnblogs.com/pam-sh/p/12827658.html
-- https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
-- https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
 
 
 
