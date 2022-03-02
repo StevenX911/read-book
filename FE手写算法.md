@@ -73,6 +73,8 @@ dfs：https://leetcode-cn.com/tag/depth-first-search/problemset/
 
 C语言**函数指针**练习 https://www.jianshu.com/p/a63b9575c86a
 
+C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
+
 JS正则表达式练习 : https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_Expressions
 
 JS原型与原型链需时常复习：https://www.muyiy.cn/blog/5/5.1.html
