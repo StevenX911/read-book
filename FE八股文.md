@@ -21,6 +21,7 @@
 - https://juejin.cn/post/7069566144750813197
 - https://qiankun.umijs.org/zh/guide
 - https://gitee.com/ggpan/qiankun-base
+- https://www.zhihu.com/zvideo/1406977488342429696
 
 低代码——low-code
 
@@ -28,6 +29,7 @@
 - https://developer.aliyun.com/article/855787
 - https://segmentfault.com/u/alibabawenyujishu
 - https://www.processon.com/view/link/6214ae3d0e3e74097fe31e51
+- https://www.zhihu.com/people/song-ling-92-97 快搭科技
 
 组件配置化平台——comp-config
 
