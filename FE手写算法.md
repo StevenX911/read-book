@@ -51,23 +51,21 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 算法难点——分类刷题：
 
-双指针：https://leetcode-cn.com/tag/two-pointers/problemset/
-
-动态规划： https://leetcode-cn.com/tag/dynamic-programming/problemset/
-
 回溯：https://leetcode-cn.com/tag/backtracking/problemset/
 
 贪心：https://leetcode-cn.com/tag/greedy/problemset/
 
+动态规划： https://leetcode-cn.com/tag/dynamic-programming/problemset/
+
 分治：https://leetcode-cn.com/tag/divide-and-conquer/problemset/
+
+双指针：https://leetcode-cn.com/tag/two-pointers/problemset/
 
 滑动窗口：https://leetcode-cn.com/tag/sliding-window/problemset/
 
 bfs：https://leetcode-cn.com/tag/breadth-first-search/problemset/
 
 dfs：https://leetcode-cn.com/tag/depth-first-search/problemset/
-
-
 
 
 
@@ -88,3 +86,13 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 - https://leetcode-cn.com/
 - https://www.nowcoder.com/
 - http://poj.org/
+
+
+
+
+
+Ares 发布加入新人培训
+
+Captain使用
+
+新人培训——成长学院课程过旧
