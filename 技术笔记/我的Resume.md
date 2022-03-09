@@ -2,7 +2,7 @@
 
 #### ℹ️Basic Information
 
-- Desired Position：Senior front-end engineer
+- Desired Position：Front end R & D Manager
 - Desired location：Shanghai
 - Tel：18651627590
 - Email：1048628685@qq.com
