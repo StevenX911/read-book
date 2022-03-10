@@ -13,25 +13,34 @@
 
 
 
-简历相关的八股文——前端三大提效解决方案：
+简历相关的八股文——前端三大**提效**解决方案：
 
-微前端——qiankun 
+**功能开发** ==> **工程化** (脚手架/代码规范/单元测试/自动化测试/集成部署) ==> **平台化**（低代码引擎与低代码平台 / 组件配置平台）
+
+微前端——qiankun （**小而美**）
 
 - 背景：拆解巨石应用(子业务较为独立)，解决代码耦合、冲突等问题，提高迭代效率
+- 沙箱：css沙箱 + js沙箱
 - https://juejin.cn/post/7069566144750813197
 - https://qiankun.umijs.org/zh/guide
 - https://gitee.com/ggpan/qiankun-base
 - https://www.zhihu.com/zvideo/1406977488342429696
 
-低代码——low-code
+低代码——low-code （**大而全**）
 
-- 背景：解决offline开发中的重复CRUD劳动，提供基于数据模型驱动的低代码解决方案
+- 背景：解决offline开发中的重复CRUD劳动，提供基于**数据模型**驱动的低代码解决方案
+- 核心价值：降本增效 + 角色赋能
+- 设计原则：协议先行 + 最小内核 + 最强生态
+- 自下而上：协议 - 引擎 - 生态 -  平台
+- 引擎生态 = 物料 + 设计器 + 插件（看着很美，实际无法应对技术框架的升级/业务的快速迭代）
+- UIPaaS：低代码平台孵化器
+- 阿里这套过于臃肿，我们需要模块化各个部分（组合出低代码引擎，同时支持**独立升级**）
 - https://developer.aliyun.com/article/855787
 - https://segmentfault.com/u/alibabawenyujishu
 - https://www.processon.com/view/link/6214ae3d0e3e74097fe31e51
 - https://www.zhihu.com/people/song-ling-92-97 快搭科技
 
-组件配置化平台——comp-config
+组件配置化平台——comp-config   （**小而美**）
 
 - 背景：同一个组件被不同的页面接入，基于业务场景展示不同的交互，同时需要收集使用数据以及支持AB测试
 - 前端组件模块 vs 后端中间件
