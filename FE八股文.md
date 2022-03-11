@@ -11,15 +11,13 @@
 
 
 
-
-
 简历相关的八股文——前端三大**提效**解决方案：
 
 **功能开发** ==> **工程化** (脚手架/代码规范/单元测试/自动化测试/集成部署) ==> **平台化**（低代码引擎与低代码平台 / 组件配置平台）
 
 微前端——qiankun （**小而美**）
 
-- 背景：拆解巨石应用(子业务较为独立)，解决代码耦合、冲突等问题，提高迭代效率
+- 背景：拆解巨石应用(子业务较为独立)，解决代码耦合、发布冲突等问题，提高迭代效率
 - 沙箱：css沙箱 + js沙箱
 - https://juejin.cn/post/7069566144750813197
 - https://qiankun.umijs.org/zh/guide
@@ -46,6 +44,10 @@
 - 前端组件模块 vs 后端中间件
 - https://www.tripfe.cn/basic-components-and-business-components/
 - https://www.pipipi.net/12575.html
+
+架构设计图
+
+- https://www.processon.com/diagrams
 
 
 
