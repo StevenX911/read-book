@@ -47,6 +47,11 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
   - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
   - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
 
+算法弱项——堆排序
+
+- c语言实现
+- js语言实现
+
 
 
 算法难点——分类刷题：
