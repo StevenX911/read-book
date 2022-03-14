@@ -46,6 +46,7 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
   - https://www.cnblogs.com/pam-sh/p/12827658.html
   - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
   - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
+  - https://www.nowcoder.com/discuss/678800   比较详细
 
 算法弱项——堆排序
 
