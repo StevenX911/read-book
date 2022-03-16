@@ -48,6 +48,10 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
   - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
   - https://www.nowcoder.com/discuss/678800   比较详细
 
+数据结构——图
+
+- 并查集：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
+
 算法弱项——堆排序
 
 - c语言实现

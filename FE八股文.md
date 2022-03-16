@@ -24,7 +24,7 @@
 - https://gitee.com/ggpan/qiankun-base
 - https://www.zhihu.com/zvideo/1406977488342429696
 
-低代码——low-code （**大而全**）
+低代码——low-code/no-code （**大而全**）
 
 - 背景：解决offline开发中的重复CRUD劳动，提供基于**数据模型**驱动的低代码解决方案
 - 核心价值：降本增效 + 角色赋能
@@ -45,9 +45,9 @@
 - https://www.tripfe.cn/basic-components-and-business-components/
 - https://www.pipipi.net/12575.html
 
-架构设计图
+字节：WebRTC
 
-- https://www.processon.com/diagrams
+- https://www.bilibili.com/video/BV1bJ411Q78c
 
 
 

@@ -57,3 +57,9 @@ ssh -p 5387 wgy@10.32.115.139
 公司科学上网
 
 http://pac.cn1.global.ctrip.com/proxy.pac
+
+
+
+公司DNS
+
+192.168.102.24 192.168.102.25
