@@ -45,11 +45,21 @@
 - https://www.tripfe.cn/basic-components-and-business-components/
 - https://www.pipipi.net/12575.html
 
-字节：WebRTC
+WebRTC
 
 - https://www.bilibili.com/video/BV1bJ411Q78c
 
+WebSocket
 
+- https://www.bilibili.com/video/BV1uP4y1b7Tn
+
+WebAssembly
+
+- https://www.bilibili.com/video/BV13i4y1n74s
+
+WebWorker
+
+- https://www.bilibili.com/video/BV1LK4y1V7LS
 
 
 
