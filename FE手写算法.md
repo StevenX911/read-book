@@ -52,7 +52,7 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 - 并查集：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
 
-算法弱项——堆排序
+算法弱项——堆排序 + 快速排序
 
 - c语言实现
 - js语言实现
