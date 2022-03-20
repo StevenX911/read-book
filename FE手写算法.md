@@ -2,19 +2,7 @@
 
 他山之石2：https://programmercarl.com/
 
-剑指offer：https://leetcode-cn.com/study-plan/lcof/?progress=2v215ct
-
-数据结构专项：https://leetcode-cn.com/study-plan/data-structures/
-
-算法专项：https://leetcode-cn.com/study-plan/algorithms/
-
-Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
-
-程序员面试经典100:https://leetcode-cn.com/problem-list/xb9lfcwi/
-
-三大算法总结：https://www.cnblogs.com/codeskiller/p/6477181.html （分治、动归、贪心）
-
-每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**实现
+他山之石3：https://www.cnblogs.com/codeskiller/p/6477181.html （分治、动归、贪心）
 
 
 
@@ -50,14 +38,19 @@ Leetcode-hot100: https://leetcode-cn.com/problem-list/2cktkvj/
 
 数据结构——图
 
-- 并查集：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
-
-算法弱项——堆排序 + 快速排序
-
-- c语言实现
-- js语言实现
+- **并查集**：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
 
 
+
+**算法弱项** (每日一练，重复练习，知道完全熟练)
+
+- 堆排序（优先队列的建设）
+- 快速排序（快速选择）
+- 并查集
+
+
+
+每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**实现
 
 算法难点——分类刷题：
 

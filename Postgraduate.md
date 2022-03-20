@@ -76,7 +76,7 @@
 
 2022数二真题解析：https://zhuanlan.zhihu.com/p/449400430
 
-2022数二真题解析：https://www.bilibili.com/video/BV1eT4y1D7Nx
+2022数二真题解析：https://www.bilibili.com/video/BV1eT4y1D7Nx         李艳芳
 
 
 
