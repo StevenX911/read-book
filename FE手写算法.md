@@ -8,7 +8,7 @@
 
 数据结构——用js实现——all in one
 
-- https://github.com/datastructures-js
+- **https://github.com/datastructures-js**
 
 数据结构——链表
 
@@ -47,6 +47,7 @@
 - 堆排序（优先队列的建设）
 - 快速排序（快速选择）
 - 并查集
+- 动态规划
 
 
 
