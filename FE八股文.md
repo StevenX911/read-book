@@ -7,6 +7,8 @@
 - REACT(下): https://juejin.cn/post/6940942549305524238
 - 浏览器原理: https://juejin.cn/post/6916157109906341902/
 - 前端性能篇: https://juejin.cn/post/6941278592215515143
+  - [requestIdleCallback用法及其副作用](https://zhuanlan.zhihu.com/p/60189423)
+  - [requestAnimationFrame用法](https://zhuanlan.zhihu.com/p/135937034)
 - 网络通信篇: https://juejin.cn/post/6908327746473033741
 
 

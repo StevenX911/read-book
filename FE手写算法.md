@@ -2,7 +2,7 @@
 
 他山之石2：https://programmercarl.com/
 
-他山之石3：https://www.cnblogs.com/codeskiller/p/6477181.html （分治、动归、贪心）
+他山之石3：https://www.cnblogs.com/codeskiller/p/6477181.html （分治、动态规划、贪心）
 
 
 
@@ -17,7 +17,6 @@
 数据结构——栈与队列——用c和js实现（难点）
 
 - https://leetcode-cn.com/leetbook/detail/queue-stack/
-- https://zhuanlan.zhihu.com/p/26987970
 - https://github.com/datastructures-js/priority-queue
 - https://github.com/datastructures-js/queue
 
@@ -26,12 +25,10 @@
 数据结构——hash表——用c实现（难点）
 
 - https://leetcode-cn.com/leetbook/detail/hash-table/
-- https://zhuanlan.zhihu.com/p/54017133
+- https://zhuanlan.zhihu.com/p/54017133    C语言实现HashMap
 - uthash.h的使用
 
   - https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
-  - https://www.cnblogs.com/dongxb/p/14212531.html 
-  - https://www.cnblogs.com/pam-sh/p/12827658.html
   - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
   - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
   - https://www.nowcoder.com/discuss/678800   比较详细
@@ -44,10 +41,9 @@
 
 **算法弱项** (每日一练，重复练习，知道完全熟练)
 
-- 堆排序（优先队列的建设）
-- 快速排序（快速选择）
-- 并查集
-- 动态规划
+- 堆排序（优先队列的建设）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)
+- 快速排序（快速选择）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)  [题集](https://leetcode-cn.com/tag/quickselect/problemset/)
+- 并查集  [题集](https://leetcode-cn.com/tag/union-find/problemset/)
 
 
 
@@ -61,11 +57,9 @@
 
 动态规划： https://leetcode-cn.com/tag/dynamic-programming/problemset/
 
-分治：https://leetcode-cn.com/tag/divide-and-conquer/problemset/
+滑动窗口：https://leetcode-cn.com/tag/sliding-window/problemset/
 
 双指针：https://leetcode-cn.com/tag/two-pointers/problemset/
-
-滑动窗口：https://leetcode-cn.com/tag/sliding-window/problemset/
 
 bfs：https://leetcode-cn.com/tag/breadth-first-search/problemset/
 
@@ -87,6 +81,9 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
 在线刷题工具：
 
-- https://leetcode-cn.com/
+- https://leetcode-cn.com/        竞赛统计 https://clist.by/account/stevenx911/resource/leetcode.com/
+- https://codeforces.com/
+- https://atcoder.jp/
 - https://www.nowcoder.com/
 - http://poj.org/
+
