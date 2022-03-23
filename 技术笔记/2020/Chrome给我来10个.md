@@ -16,6 +16,7 @@
 
 ```shell
 cd /Library/Google/GoogleSoftwareUpdate
+cd ~/Library/Google/GoogleSoftwareUpdate  #这里也可能有
 ```
 
 删除该目录下文件`GoogleSoftwareUpdate.bundle`

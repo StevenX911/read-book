@@ -87,3 +87,27 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 - https://www.nowcoder.com/
 - http://poj.org/
 
+
+
+
+
+经过这个月的图和并查集魔鬼训练，做完下面的题，这道题就不难了。 本月图相关的题目：
+
+并查集
+
+1. [547. 省份数量](https://leetcode-cn.com/problems/number-of-provinces/)
+2. [1202. 交换字符串中的元素](https://leetcode-cn.com/problems/smallest-string-with-swaps/)
+3. [684. 冗余连接](https://leetcode-cn.com/problems/redundant-connection/)
+4. [947. 移除最多的同行或同列石头](https://leetcode-cn.com/problems/most-stones-removed-with-same-row-or-column/)
+5. [803. 打砖块](https://leetcode-cn.com/problems/bricks-falling-when-hit/)
+6. [721. 账户合并](https://leetcode-cn.com/problems/accounts-merge/)
+7. [1319. 连通网络的操作次数](https://leetcode-cn.com/problems/number-of-operations-to-make-network-connected/)
+
+双层拓扑
+
+1. [1203. 项目管理](https://leetcode-cn.com/problems/sort-items-by-groups-respecting-dependencies/)
+
+最小生成树
+
+1. [1584. 连接所有点的最小费用](https://leetcode-cn.com/problems/min-cost-to-connect-all-points/)
+2. [1489. 找到最小生成树里的关键边和伪关键边](https://leetcode-cn.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/)
