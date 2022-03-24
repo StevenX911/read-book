@@ -41,9 +41,10 @@
 
 **算法弱项** (每日一练，重复练习，知道完全熟练)
 
-- 堆排序（优先队列的建设）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)
+- 堆排序（优先队列的建设）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/) [总结1](https://x-wei.github.io/heap-summary.html)
 - 快速排序（快速选择）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)  [题集](https://leetcode-cn.com/tag/quickselect/problemset/)
 - 并查集  [题集](https://leetcode-cn.com/tag/union-find/problemset/)
+- 哈希表
 
 
 
@@ -81,17 +82,14 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
 在线刷题工具：
 
-- https://leetcode-cn.com/        竞赛统计 https://clist.by/account/stevenx911/resource/leetcode.com/
+- 力扣刷题 https://leetcode-cn.com/        
+- 竞赛统计 https://clist.by/account/stevenx911/resource/leetcode.com/
 - https://codeforces.com/
 - https://atcoder.jp/
 - https://www.nowcoder.com/
 - http://poj.org/
 
 
-
-
-
-经过这个月的图和并查集魔鬼训练，做完下面的题，这道题就不难了。 本月图相关的题目：
 
 并查集
 
