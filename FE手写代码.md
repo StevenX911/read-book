@@ -50,3 +50,11 @@
 > 参考9:https://www.bilibili.com/video/BV1ar4y1D71o  Promise A+规范手写
 >
 > 参考10: https://www.bilibili.com/video/BV1GA411x7z1 Promise A+规范手写
+
+
+
+专题：Promise的应用
+
+1. 基本API的掌握
+2. 封装AJAX
+3. 封装异步定长任务队列
