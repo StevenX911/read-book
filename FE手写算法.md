@@ -41,10 +41,27 @@
 
 **算法弱项** (每日一练，重复练习，知道完全熟练)
 
-- 堆排序（优先队列的建设）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/) [总结1](https://x-wei.github.io/heap-summary.html)
-- 快速排序（快速选择）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)  [题集](https://leetcode-cn.com/tag/quickselect/problemset/)
+- 堆（优先队列）[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/) [总结1](https://x-wei.github.io/heap-summary.html)
+- 单调栈
+- 单调队列
+- 快速选择 (基于快速排序) [练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)  [题集](https://leetcode-cn.com/tag/quickselect/problemset/)
 - 并查集  [题集](https://leetcode-cn.com/tag/union-find/problemset/)
 - 哈希表
+- 前缀表
+- 动态规划
+- 贪心
+- 滑动窗口
+- 拓扑排序
+
+
+
+常用数据结构
+
+- 数组
+- 链表
+- 栈
+- 队列
+- 优先队列 (大顶推/小顶堆) 
 
 
 
