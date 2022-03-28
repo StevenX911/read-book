@@ -52,6 +52,8 @@
 - 贪心
 - 滑动窗口
 - 拓扑排序
+- 图相关
+- 最小生成树
 
 
 
@@ -86,6 +88,8 @@ dfs：https://leetcode-cn.com/tag/depth-first-search/problemset/
 
 
 C语言**函数指针**练习 https://www.jianshu.com/p/a63b9575c86a
+
+C语言多线程编程：
 
 C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
 
