@@ -13,9 +13,15 @@
 
 
 
-简历相关的八股文——前端三大**提效**解决方案：
+简历相关的八股文——前端三大**递进提效**解决方案：
 
-**功能开发** ==> **工程化** (脚手架/代码规范/单元测试/自动化测试/集成部署) ==> **平台化**（低代码引擎与低代码平台 / 组件配置平台）
+==> **功能开发** (页面制作/前端交互/  **HTML**&**CSS**&**JS**)
+
+==> **工程化** (脚手架/代码规范/单元测试/自动化测试/集成部署/ **TS**&**Nodejs**&**React**&Webpack&Babel&ESLint) 
+
+==> **平台化**（低代码引擎与低代码平台 / 组件配置平台/  **规范**&**协议**&**架构**&**生态**）
+
+
 
 微前端——qiankun （**小而美**）
 
@@ -47,21 +53,39 @@
 - https://www.tripfe.cn/basic-components-and-business-components/
 - https://www.pipipi.net/12575.html
 
+
+
+以下知识点需要重复学习（每周一个）
+
+Web Storage
+
+- https://developer.mozilla.org/zh-CN/docs/Web/API/Storage_API
+- https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API
+
+requestAnimationFrame
+
+- https://developer.mozilla.org/zh-CN/docs/Web/API/Window/requestAnimationFrame
+
+requestIdleCallback
+
+- https://developer.mozilla.org/zh-CN/docs/Web/API/Window/requestIdleCallback
+
+Web Worker
+
+- https://www.bilibili.com/video/BV1LK4y1V7LS
+- https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API
+
 WebRTC
 
 - https://www.bilibili.com/video/BV1bJ411Q78c
+- https://developer.mozilla.org/zh-CN/docs/Web/API/WebRTC_API
 
 WebSocket
 
 - https://www.bilibili.com/video/BV1uP4y1b7Tn
+- https://developer.mozilla.org/zh-CN/docs/Web/API/WebSocket
 
 WebAssembly
 
 - https://www.bilibili.com/video/BV13i4y1n74s
-
-WebWorker
-
-- https://www.bilibili.com/video/BV1LK4y1V7LS
-
-
-
+- https://developer.mozilla.org/zh-CN/docs/WebAssembly
