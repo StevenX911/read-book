@@ -6,7 +6,11 @@
 
 
 
-**算法弱项** (每日一练，重复练习，直到完全熟练)
+**现阶段每日一题：优先队列、并查集、动态规划**
+
+
+
+**算法弱项** (重复练习，直到完全熟练)
 
 - **堆（优先队列）**[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/) [总结1](https://x-wei.github.io/heap-summary.html)
 - 单调栈
@@ -25,7 +29,7 @@
 
 
 
-常用数据结构
+常用数据结构（重复应用，直到完全熟练）
 
 - 数组
 - 链表
@@ -64,25 +68,15 @@ C++基础学习：https://study.163.com/course/courseMain.htm?courseId=100298102
 
 C语言**函数指针**练习 https://www.jianshu.com/p/a63b9575c86a
 
-C语言多线程编程：https://study.163.com/course/courseMain.htm?courseId=1004653005
+C语言基础编程：https://study.163.com/course/courseMain.htm?courseId=1004571031
+
+C语言系统编程：https://study.163.com/course/courseMain.htm?courseId=1004653005
 
 C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
-
-JS正则表达式练习 : https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide/Regular_Expressions
 
 JS原型与原型链需时常复习：https://www.muyiy.cn/blog/5/5.1.html
 
 css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
-
-
-
-在线刷题工具：
-
-- 力扣刷题 https://leetcode-cn.com/        
-- 竞赛统计 https://clist.by/account/stevenx911/resource/leetcode.com/
-- https://codeforces.com/
-- https://atcoder.jp/
-- http://poj.org/
 
 
 
@@ -115,12 +109,12 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
 数据结构——图
 
-- **并查集**
-- [概念](https://leetcode-cn.com/leetbook/read/graph/r3sizg/)
 - 并查集
-
+  - 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
+  - 知识博客：https://zhuanlan.zhihu.com/p/98406740
+  - 知识博客：https://zhuanlan.zhihu.com/p/98409057
+  - 关于并查集的问题：https://www.zhihu.com/question/25257633/answer/2298724917
   - [547. 省份数量](https://leetcode-cn.com/problems/number-of-provinces/)
-
   - [1202. 交换字符串中的元素](https://leetcode-cn.com/problems/smallest-string-with-swaps/)
   - [684. 冗余连接](https://leetcode-cn.com/problems/redundant-connection/)
   - [947. 移除最多的同行或同列石头](https://leetcode-cn.com/problems/most-stones-removed-with-same-row-or-column/)
@@ -131,8 +125,28 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
   - [1203. 项目管理](https://leetcode-cn.com/problems/sort-items-by-groups-respecting-dependencies/)
 - 最小生成树
-
+- 基础：https://leetcode-cn.com/circle/article/XBMjkD/
   - [1584. 连接所有点的最小费用](https://leetcode-cn.com/problems/min-cost-to-connect-all-points/)
 
   - [1489. 找到最小生成树里的关键边和伪关键边](https://leetcode-cn.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/)
 
+
+
+在线刷题工具：
+
+- https://leetcode-cn.com/        
+- https://clist.by/account/stevenx911/resource/leetcode.com/
+- https://codeforces.com/
+- https://atcoder.jp/
+
+
+
+力扣JS刷题指南：js远行时以及默认可以使用的库
+
+版本：`Node.js 16.13.2`
+
+您的代码在执行时将带上 `--harmony` 标记来开启 [新版ES6特性](http://node.green/)。
+
+[lodash.js](https://lodash.com/) 库已经默认被包含。[docs](https://lodash.com/docs/)
+
+如需使用队列/优先队列，您可使用 [datastructures-js/priority-queue](https://github.com/datastructures-js/priority-queue) 和 [datastructures-js/queue](https://github.com/datastructures-js/queue)。
