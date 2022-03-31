@@ -37,7 +37,7 @@
 - 队列
 - 串（字符串）
 - 二叉树/m叉树
-- 图 (并查集)
+- 图（邻接矩阵）
 - 哈希表
 
 
@@ -96,7 +96,7 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
 - https://zhuanlan.zhihu.com/p/26944032
 
-数据结构——hash表——用c实现（难点）
+数据结构——哈希表——用c实现（难点）
 
 - https://leetcode-cn.com/leetbook/detail/hash-table/
 - https://zhuanlan.zhihu.com/p/54017133    C语言实现HashMap
@@ -109,7 +109,7 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
 数据结构——图
 
-- 并查集
+- 并查集   并查集算法，主要是解决图论中「动态连通性」问题的。
   - 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
   - 知识博客：https://zhuanlan.zhihu.com/p/98406740
   - 知识博客：https://zhuanlan.zhihu.com/p/98409057
