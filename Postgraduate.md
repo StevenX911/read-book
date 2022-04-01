@@ -52,6 +52,8 @@
 
 华东师范大学考研 https://yjszs.ecnu.edu.cn/system/zsdwlxr_list.asp
 
+华东师范大学复试须知 https://yjszs.ecnu.edu.cn/system/ssfsfa_detail_new.asp?id=160&zsnf=2022
+
 华东师范大学2022分数线 https://yjszs.ecnu.edu.cn/system/ssfsfsx_list_yxs_detail_global.asp?zsnf=2022
 
 

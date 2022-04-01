@@ -12,11 +12,11 @@
 
 **算法弱项** (重复练习，直到完全熟练)
 
-- **堆（优先队列）**[练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/) [总结1](https://x-wei.github.io/heap-summary.html)
+- **堆（优先队列）** [总结1](https://x-wei.github.io/heap-summary.html)
 - 单调栈
 - 单调队列
-- **并查集**  [题集](https://leetcode-cn.com/tag/union-find/problemset/)
-- 快速选择 (基于快速排序) [练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)  [题集](https://leetcode-cn.com/tag/quickselect/problemset/)
+- 并查集
+- 快速选择 (基于快速排序) [练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)
 - [**前缀树**](https://leetcode-cn.com/leetbook/detail/trie/)（字典树，属于N叉树）
 - 动态规划
 - 贪心
@@ -76,8 +76,6 @@ C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/245501
 
 JS原型与原型链需时常复习：https://www.muyiy.cn/blog/5/5.1.html
 
-css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
-
 
 
 数据结构——用js实现——all in one
@@ -113,7 +111,6 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
   - 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
   - 知识博客：https://zhuanlan.zhihu.com/p/98406740
   - 知识博客：https://zhuanlan.zhihu.com/p/98409057
-  - 关于并查集的问题：https://www.zhihu.com/question/25257633/answer/2298724917
   - [547. 省份数量](https://leetcode-cn.com/problems/number-of-provinces/)
   - [1202. 交换字符串中的元素](https://leetcode-cn.com/problems/smallest-string-with-swaps/)
   - [684. 冗余连接](https://leetcode-cn.com/problems/redundant-connection/)
@@ -125,7 +122,7 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
   - [1203. 项目管理](https://leetcode-cn.com/problems/sort-items-by-groups-respecting-dependencies/)
 - 最小生成树
-- 基础：https://leetcode-cn.com/circle/article/XBMjkD/
+  - 基础：https://leetcode-cn.com/circle/article/XBMjkD/
   - [1584. 连接所有点的最小费用](https://leetcode-cn.com/problems/min-cost-to-connect-all-points/)
 
   - [1489. 找到最小生成树里的关键边和伪关键边](https://leetcode-cn.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/)
@@ -134,8 +131,8 @@ css矩形旋转实现：https://blog.csdn.net/xm_w_xm/article/details/119774303
 
 在线刷题工具：
 
-- https://leetcode-cn.com/        
-- https://clist.by/account/stevenx911/resource/leetcode.com/
+- https://leetcode-cn.com/       
+- [竞赛报表](https://clist.by/account/stevenx911/resource/leetcode.com/)
 - https://codeforces.com/
 - https://atcoder.jp/
 
