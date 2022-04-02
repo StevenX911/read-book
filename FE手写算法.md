@@ -6,7 +6,7 @@
 
 
 
-**现阶段每日一题：优先队列、并查集、动态规划**
+现阶段每日一题：优先队列、并查集、动态规划
 
 
 
@@ -74,7 +74,19 @@ C语言系统编程：https://study.163.com/course/courseMain.htm?courseId=10046
 
 C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
 
-JS原型与原型链需时常复习：https://www.muyiy.cn/blog/5/5.1.html
+C语言项目1——tinyhttp: https://github.com/tinyhttp/tinyhttp
+
+C语言项目2——sqlite:  https://www.zhihu.com/question/22819578  https://www.sqlite.org/index.html
+
+C语言项目3——Webbench
+
+C语言项目4——Memcached
+
+C语言项目5——Unix V6
+
+C语言项目6——Linux 0.01 https://zhuanlan.zhihu.com/p/457747100
+
+C语言项目7——uthash.h https://github.com/troydhanson/uthash
 
 
 
@@ -111,13 +123,6 @@ JS原型与原型链需时常复习：https://www.muyiy.cn/blog/5/5.1.html
   - 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
   - 知识博客：https://zhuanlan.zhihu.com/p/98406740
   - 知识博客：https://zhuanlan.zhihu.com/p/98409057
-  - [547. 省份数量](https://leetcode-cn.com/problems/number-of-provinces/)
-  - [1202. 交换字符串中的元素](https://leetcode-cn.com/problems/smallest-string-with-swaps/)
-  - [684. 冗余连接](https://leetcode-cn.com/problems/redundant-connection/)
-  - [947. 移除最多的同行或同列石头](https://leetcode-cn.com/problems/most-stones-removed-with-same-row-or-column/)
-  - [803. 打砖块](https://leetcode-cn.com/problems/bricks-falling-when-hit/)
-  - [721. 账户合并](https://leetcode-cn.com/problems/accounts-merge/)
-  - [1319. 连通网络的操作次数](https://leetcode-cn.com/problems/number-of-operations-to-make-network-connected/)
 - 双层拓扑
 
   - [1203. 项目管理](https://leetcode-cn.com/problems/sort-items-by-groups-respecting-dependencies/)
