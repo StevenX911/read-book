@@ -12,20 +12,20 @@
 
 **算法弱项** (重复练习，直到完全熟练)
 
-- **堆（优先队列）** [总结1](https://x-wei.github.io/heap-summary.html)
-- 单调栈
-- 单调队列
-- 并查集
-- 快速选择 (基于快速排序) [练习1](https://leetcode-cn.com/problems/kth-largest-element-in-an-array/)
+- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
+- [深度优先搜索](https://leetcode-cn.com/tag/depth-first-search/problemset/)
+- [广度优先搜索](https://leetcode-cn.com/tag/breadth-first-search/problemset/)
+- [优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/)  [总结1](https://x-wei.github.io/heap-summary.html)
+- [贪心](https://leetcode-cn.com/tag/greedy/problemset/)
+- [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)
+- [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/)
+- [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/)
+- [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)
+- [并查集](https://leetcode-cn.com/tag/union-find/problemset/)
+- [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/)
 - [**前缀树**](https://leetcode-cn.com/leetbook/detail/trie/)（字典树，属于N叉树）
-- 动态规划
-- 贪心
-- 滑动窗口
-- 图相关
-  - 最小生成树（带权&连通&无向 - 图）
-  - 最短路径（带权&连通&无向 - 图）
-  - 拓扑排序 （无权&有向&无环 - 图 AOV）
-  - 关键路径 （带权&有向&无环 - 图 AOE）
+- [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/)
+- [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/)
 
 
 
@@ -33,12 +33,25 @@
 
 - 数组
 - 链表
+  - 单链表
+  - 双链表
+  - 循环链表
 - 栈
+  - 单调栈
 - 队列
+  - 优先队列
+  - 双端队列
+  - 循环队列 *
 - 串（字符串）
 - 二叉树/m叉树
 - 图（邻接矩阵）
+  - 最小生成树（带权&连通&无向 - 图）
+  - 最短路径（带权&连通&无向 - 图）
+  - 拓扑排序 （无权&有向&无环 - 图 AOV）
+  - 关键路径 （带权&有向&无环 - 图 AOE）
 - 哈希表
+  - Set
+  - Map
 
 
 
