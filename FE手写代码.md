@@ -20,15 +20,31 @@
 22. Number之**千分位**: function thousandth(str){}
 23. 实现dom**事件委托**: function delegate(element, eventType, selector, fn) {} ♥️♥️
 24. 实现div**元素拖拽**:  (function drag() {})()
-25. 实现**发布-订阅**模型：EventEmitter/Event ♥️♥️  【高级人才要求】
+25. 实现**发布-订阅**模型：EventEmitter/Event ♥️♥️  【**高级人才要求**】
 26. **排序**算法：    (1) 插入｜(2)希尔｜(3)冒泡｜(4)快速｜(5)选择｜(6)堆排序｜(7)归并 ♥️♥️♥️
 27. DOM树操作：Tree转数组**bfs**:     function bfs(){} ♥️♥️♥️
 28. DOM树操作：Tree转数组**dfs**:     function dfs(){} ♥️♥️♥️
 27. DOM树操作：数组转**Tree**: function arrayToTree(items) {} ♥️♥️
 28. **Promise**应用：实现**延时sleep**: function sleep(){} ♥️♥️
 29. **Promise**应用:  封装**ajax**: function myajax(){} ♥️♥️♥️
-30. **Promise**应用:  实现异步并发任务队列♥️♥️ 【高级人才要求】
+30. **Promise**应用:  实现异步并发任务队列♥️♥️ 【**高级人才要求**】
 31. 手动实现**jsonp**: window.$jsonp = function(){}♥️♥️
+
+
+
+专题1: 闭包的应用              ♥️♥️♥️
+
+专题2: this绑定与作用域    ♥️
+
+专题3: Promise的应用       ♥️♥️
+
+专题4: DOM树操作算法             ♥️♥️♥️
+
+专题5: CSS布局                    ♥️♥️♥️
+
+专题6: CSS定位                    ♥️♥️
+
+专题7: CSS动画                    ♥️
 
 
 
@@ -53,11 +69,3 @@
 > 参考10: https://www.bilibili.com/video/BV1GA411x7z1 Promise A+规范手写
 >
 > 参考11: https://www.ruanyifeng.com/blog/2018/06/javascript-this.html  JS中的this
-
-
-
-专题：Promise的应用
-
-1. 基本API的掌握
-2. 封装AJAX
-3. 封装异步并发任务队列

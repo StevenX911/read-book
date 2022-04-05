@@ -52,7 +52,11 @@
 
 华东师范大学考研 https://yjszs.ecnu.edu.cn/system/zsdwlxr_list.asp
 
-华东师范大学复试须知 https://yjszs.ecnu.edu.cn/system/ssfsfa_detail_new.asp?id=160&zsnf=2022
+华东师范大学复试 https://yjszs.ecnu.edu.cn/system/ssfsfsx_list.asp
+
+华东师范大学计算机科学复试须知 https://yjszs.ecnu.edu.cn/system/ssfsfa_detail_new.asp?id=135&zsnf=2022
+
+华东师范大学软件工程复试须知 https://yjszs.ecnu.edu.cn/system/ssfsfa_detail_new.asp?id=160&zsnf=2022
 
 华东师范大学调剂复试 https://yjszs.ecnu.edu.cn/system/yjszsxx_detail.asp?id=202204012018018909180110968
 
@@ -115,3 +119,12 @@
 == 知识掌握关键秘诀 ==
 
 诵 & 墨  repeat & repeat
+
+
+
+== 考研复试 ==
+
+- 自我简介 PPT 8分钟
+- 专业课问答（读研的目的：开阔视野、训练研究的能力、？？？）
+- 英文自我介绍3分钟
+- 英文Q&A
