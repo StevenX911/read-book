@@ -56,7 +56,11 @@
 
 华东师范大学计算机科学复试须知 https://yjszs.ecnu.edu.cn/system/ssfsfa_detail_new.asp?id=135&zsnf=2022
 
+华东师范大学计算机科学复试名单 https://yjszs.ecnu.edu.cn/system/ssfsmd_list.asp?yxid=135
+
 华东师范大学软件工程复试须知 https://yjszs.ecnu.edu.cn/system/ssfsfa_detail_new.asp?id=160&zsnf=2022
+
+华东师范大学软件工程复试名单 https://yjszs.ecnu.edu.cn/system/ssfsmd_list.asp?yxid=160
 
 华东师范大学调剂复试 https://yjszs.ecnu.edu.cn/system/yjszsxx_detail.asp?id=202204012018018909180110968
 

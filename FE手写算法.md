@@ -23,8 +23,8 @@
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/)
 - [**前缀树**](https://leetcode-cn.com/leetbook/detail/trie/)（字典树，属于N叉树）
-- [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【高级】
+- [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/)
 
@@ -91,16 +91,6 @@ C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/245501
 C语言项目1——tinyhttp: https://github.com/tinyhttp/tinyhttp
 
 C语言项目2——sqlite:  https://www.zhihu.com/question/22819578  https://www.sqlite.org/index.html
-
-C语言项目3——Webbench
-
-C语言项目4——Memcached
-
-C语言项目5——Unix V6
-
-C语言项目6——Linux 0.01 https://zhuanlan.zhihu.com/p/457747100
-
-C语言项目7——uthash.h https://github.com/troydhanson/uthash
 
 
 
