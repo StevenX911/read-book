@@ -12,21 +12,22 @@
 
 **算法与数据结构弱项** (重复练习，直到完全熟练)
 
-- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)  【高级】
+- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)
 - [深度优先搜索](https://leetcode-cn.com/tag/depth-first-search/problemset/)
 - [广度优先搜索](https://leetcode-cn.com/tag/breadth-first-search/problemset/)
 - [优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/)  [总结1](https://x-wei.github.io/heap-summary.html)
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/)
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)
-- [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/)
-- [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/)
+- [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/)
 - [**前缀树**](https://leetcode-cn.com/leetbook/detail/trie/)（字典树，属于N叉树）
+- [后缀数组](https://leetcode-cn.com/tag/suffix-array/problemset/)
+- [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【高级】
+- [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【高级】
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【高级】
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
-- [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/)
 
 
 
@@ -142,6 +143,8 @@ C语言项目2——sqlite:  https://www.zhihu.com/question/22819578  https://ww
 
 - https://leetcode-cn.com/       
 - [竞赛报表](https://clist.by/account/stevenx911/resource/leetcode.com/)
+- https://www.acwing.com/
+- https://www.luogu.com.cn/
 
 
 
