@@ -132,3 +132,31 @@
 - 专业课问答（读研的目的？？？：喜欢用计算机技术解决问题，希望接受系统的训练，提升个人竞争力）
 - 英文自我介绍3分钟
 - 英文Q&A
+
+
+
+自我介绍：Self-introduction
+
+各位老师好，以下我的自我介绍，我于2010年毕业于南通大学自动化专业，并获得学士学位，之后一直从事互联网相关的开发工作，擅长使用HTML/CSS/JS等技术，目前就职于上海携程集团，负责国际站点的前端开发，带领一个20多人团队。在职期间，完成多个中大型技术项目，帮助业务完成产品迭代，提高各部门的协作效率，实现了业务的大幅增长。
+
+Dear, teachers. The following is my self introduction. I graduated from Nantong University in 2010 with a bachelor's degree in automation. After that, I have been engaged in the Web development and am good at using HTML / CSS / JS technology. At present, I am working at Ctrip group, responsible for the front-end development of international sites and leading a team of more than 20 people. In the past work, I have released a number of medium and large-scale technical projects, helped our business complete product iterations, improved the cooperation efficiency of various departments, and achieved  substantial business growth. （That‘s all.）
+
+
+
+兴趣爱好：Hobby
+
+In my spare time, I am interested in traveling. In the past ten years, I have traveled to many domestic provinces , such as Tibet, Xinjiang, Qinghai and Inner Mongolia and I also have traveled abroad , such as America, Japan and Singapore. Except traveling, I also like doing sports with my friends, such as playing badminton, cycling and going camping. （That‘s all.）
+
+
+
+Korea，Japan，America，Nepal，Thailand(Bankok)，Cambodia，Indonesia， Singapore
+
+职业规划：Research plan
+
+Every week, I spend some time training my professional skills, such as participating in the leet code algorithm contest and insisting on solving an algorithm problem per day.  I also spend time getting familiar with the interfaces of the operating system and the APIs of the browser, so that I can skillfully use them in my work. （That‘s all.）
+
+
+
+读研原因 the reason to study for graduate school
+
+Because I like to solve problems with computer technology. I hope to receive systematic training and improve my personal competitiveness in the work. （That‘s all.）
