@@ -78,6 +78,7 @@
 
 #### ℹ️Education
 
+- Master of East China Normal University  2022.9~2025.6
 - Bachelor of Nantong University  2006.9~2010.6
 
 #### ℹ️Awards
