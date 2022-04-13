@@ -91,7 +91,7 @@ C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/245501
 
 C语言项目1——tinyhttp: https://github.com/tinyhttp/tinyhttp
 
-C语言项目2——sqlite:  https://www.zhihu.com/question/22819578  https://www.sqlite.org/index.html
+C语言项目2——sqlite:  https://www.sqlite.org/index.html
 
 
 
