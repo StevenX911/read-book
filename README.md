@@ -41,3 +41,9 @@ http://pac.cn1.global.ctrip.com/proxy.pac
 **公司DNS**
 
 192.168.102.24 192.168.102.25
+
+**前端发展状态**
+
+https://2021.stateofjs.com/en-us/
+
+https://2020.stateofjs.com/en-us/
