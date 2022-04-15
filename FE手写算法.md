@@ -21,15 +21,16 @@
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/)
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/)
-- [**前缀树**](https://leetcode-cn.com/leetbook/detail/trie/)（字典树，属于N叉树）
-- [后缀数组](https://leetcode-cn.com/tag/suffix-array/problemset/)
-- [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【高级】
-- [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【高级】
+- [前缀树](https://leetcode-cn.com/tag/prefix-sum/problemset/)（[字典树](https://leetcode-cn.com/leetbook/detail/trie/)，属于N叉树）
+- [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/)
+- [后缀数组](https://leetcode-cn.com/tag/suffix-array/problemset/)【中级】
+- [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】
+- [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【高级】
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
-- 单调栈
-- 单调队列
+- [扫描线](https://leetcode-cn.com/tag/line-sweep/problemset/)【高级】
+- 不要贪多(后续高级算法暂不研究)
 
 
 
@@ -47,7 +48,10 @@
   - 双端队列
   - 循环队列 *
 - 串（字符串）
+  - KMP
 - 二叉树/m叉树
+  - [AVL](https://leetcode-cn.com/circle/article/1fnaqr/)
+  - [红黑树](https://leetcode-cn.com/circle/article/nsG69E/)
 - 图（邻接矩阵）
   - 最小生成树（带权&连通&无向 - 图）
   - 最短路径（带权&连通&无向 - 图）
@@ -159,3 +163,7 @@ C语言项目2——sqlite:  https://www.sqlite.org/index.html
 [lodash.js](https://lodash.com/) 库已经默认被包含。[docs](https://lodash.com/docs/)
 
 如需使用队列/优先队列，您可使用 [datastructures-js/priority-queue](https://github.com/datastructures-js/priority-queue) 和 [datastructures-js/queue](https://github.com/datastructures-js/queue)。
+
+
+
+C++中的坑: this指针/隐式构造/11的巨变
