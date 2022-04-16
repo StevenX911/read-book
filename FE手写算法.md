@@ -4,6 +4,8 @@
 
 他山之石3：https://www.cnblogs.com/codeskiller/p/6477181.html （分治、动态规划、贪心）
 
+他山之石4:   https://oi-wiki.org/ds/
+
 
 
 现阶段每日一题：优先队列、并查集、动态规划
