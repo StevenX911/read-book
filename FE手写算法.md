@@ -2,9 +2,7 @@
 
 他山之石2：https://programmercarl.com/
 
-他山之石3：https://www.cnblogs.com/codeskiller/p/6477181.html （分治、动态规划、贪心）
-
-他山之石4:   https://oi-wiki.org/ds/
+他山之石3:   https://oi-wiki.org/ds/
 
 
 
@@ -91,15 +89,13 @@ C++基础学习：https://study.163.com/course/courseMain.htm?courseId=100298102
 
 C语言**函数指针**练习 https://www.jianshu.com/p/a63b9575c86a
 
-C语言基础编程：https://study.163.com/course/courseMain.htm?courseId=1004571031
-
-C语言系统编程：https://study.163.com/course/courseMain.htm?courseId=1004653005
-
 C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
 
-C语言项目1——tinyhttp: https://github.com/tinyhttp/tinyhttp
+C语言项目(练手)——学生管理系统：https://www.bilibili.com/video/BV1uW411Q7Cf
 
-C语言项目2——sqlite:  https://www.sqlite.org/index.html
+操作系统-基础编程：https://study.163.com/course/courseMain.htm?courseId=1004571031
+
+操作系统-系统编程：https://study.163.com/course/courseMain.htm?courseId=1004653005
 
 
 
