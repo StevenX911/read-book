@@ -53,6 +53,8 @@
   - [AVL](https://leetcode-cn.com/circle/article/1fnaqr/)
   - [红黑树](https://leetcode-cn.com/circle/article/nsG69E/)
 - 图（邻接矩阵）
+  - [图](https://leetcode-cn.com/tag/graph/problemset/)
+  - [矩阵](https://leetcode-cn.com/tag/matrix/problemset/)
   - 最小生成树（带权&连通&无向 - 图）
   - 最短路径（带权&连通&无向 - 图）
   - 拓扑排序 （无权&有向&无环 - 图 AOV）
@@ -89,6 +91,8 @@ C++基础学习：https://study.163.com/course/courseMain.htm?courseId=100298102
 
 C语言**函数指针**练习 https://www.jianshu.com/p/a63b9575c86a
 
+C语言数字转字符串练习(弱项)：
+
 C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
 
 C语言项目(练手)——学生管理系统：https://www.bilibili.com/video/BV1uW411Q7Cf
@@ -107,7 +111,7 @@ C语言项目(练手)——学生管理系统：https://www.bilibili.com/video/B
 
 - https://leetcode-cn.com/leetbook/detail/linked-list/
 
-数据结构——栈与队列——用c和js实现（难点）
+数据结构——栈与队列——用c和js实现
 
 - https://leetcode-cn.com/leetbook/detail/queue-stack/
 - https://github.com/datastructures-js/priority-queue
