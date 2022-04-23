@@ -29,7 +29,7 @@
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【高级】
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
-- [扫描线](https://leetcode-cn.com/tag/line-sweep/problemset/)【高级】
+- ~~[扫描线](https://leetcode-cn.com/tag/line-sweep/problemset/)【高级】~~
 - 不要贪多(后续高级算法暂不研究)
 
 
