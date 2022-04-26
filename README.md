@@ -47,3 +47,13 @@ http://pac.cn1.global.ctrip.com/proxy.pac
 https://2021.stateofjs.com/en-us/
 
 https://2020.stateofjs.com/en-us/
+
+
+
+字节（税前）
+
+83k * 15  1245k
+
+1500股 * $195 * 6.5 (¥1901250) 分4年   15 25 25 35   回购7折  55%
+
+总包 171k

@@ -37,6 +37,11 @@ tools：vs code / node.js / chrome
 
 - Github
     - https://www.bilibili.com/video/BV15J411973T
-
 - Webpack
     - https://www.bilibili.com/video/BV1e7411j7T5
+- npm/yarn
+- Babel
+- Eslint
+- Sass/less
+- Mocha/jest
+- husky
