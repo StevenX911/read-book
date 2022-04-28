@@ -52,8 +52,12 @@ https://2020.stateofjs.com/en-us/
 
 字节（税前）
 
-83k * 15  1245k
+83k * 15  1245k      85K*15 1275k
 
 1500股 * $195 * 6.5 (¥1901250) 分4年   15% 25% 25% 35%   回购7折  55%
 
-总包 171k
+总包 171w      174w
+
+https://www.csdn.net/tags/MtTaEgysODM2NTMzLWJsb2cO0O0O.html
+
+https://www.csdn.net/tags/MtTaEgysODQ5OTQ5LWJsb2cO0O0O.html
