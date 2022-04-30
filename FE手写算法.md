@@ -4,9 +4,7 @@
 
 他山之石3:   https://oi-wiki.org/ds/
 
-
-
-现阶段每日一题：优先队列、并查集、动态规划
+JS数据结构：https://github.com/datastructures-js
 
 
 
@@ -87,10 +85,6 @@ dfs：https://leetcode-cn.com/tag/depth-first-search/problemset/
 
 C语言基础学习：https://study.163.com/course/courseMain.htm?courseId=1003030021
 
-C++基础学习：https://study.163.com/course/courseMain.htm?courseId=1002981021
-
-C语言**函数指针**练习 https://www.jianshu.com/p/a63b9575c86a
-
 C语言数字转字符串练习(弱项)：
 
 C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
@@ -101,56 +95,31 @@ C语言项目(练手)——学生管理系统：https://www.bilibili.com/video/B
 
 操作系统-系统编程：https://study.163.com/course/courseMain.htm?courseId=1004653005
 
+操作系统-网络编程：https://study.163.com/course/courseMain.htm?courseId=1004576042
 
 
-数据结构——用js实现——all in one
 
-- **https://github.com/datastructures-js**
+**并查集**   并查集算法，主要是解决图论中「动态连通性」问题的。
 
-数据结构——链表
+- 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
+- 知识博客：https://zhuanlan.zhihu.com/p/98406740
+- 知识博客：https://zhuanlan.zhihu.com/p/98409057
 
-- https://leetcode-cn.com/leetbook/detail/linked-list/
 
-数据结构——栈与队列——用c和js实现
 
-- https://leetcode-cn.com/leetbook/detail/queue-stack/
-- https://github.com/datastructures-js/priority-queue
-- https://github.com/datastructures-js/queue
+**uthash.h**的使用
 
-- https://zhuanlan.zhihu.com/p/26944032
-
-数据结构——哈希表——用c实现（难点）
-
-- https://leetcode-cn.com/leetbook/detail/hash-table/
-- https://zhuanlan.zhihu.com/p/54017133    C语言实现HashMap
-- uthash.h的使用
-
-  - https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
-  - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
-  - https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
-  - https://www.nowcoder.com/discuss/678800   比较详细
-
-数据结构——图
-
-- 并查集   并查集算法，主要是解决图论中「动态连通性」问题的。
-  - 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
-  - 知识博客：https://zhuanlan.zhihu.com/p/98406740
-  - 知识博客：https://zhuanlan.zhihu.com/p/98409057
-- 双层拓扑
-
-  - [1203. 项目管理](https://leetcode-cn.com/problems/sort-items-by-groups-respecting-dependencies/)
-- 最小生成树
-  - 基础：https://leetcode-cn.com/circle/article/XBMjkD/
-  - [1584. 连接所有点的最小费用](https://leetcode-cn.com/problems/min-cost-to-connect-all-points/)
-
-  - [1489. 找到最小生成树里的关键边和伪关键边](https://leetcode-cn.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/)
+- https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
+- https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解
+- https://leetcode-cn.com/circle/article/z5s9vU/    leetcode uthash使用方法
+- https://www.nowcoder.com/discuss/678800   比较详细
 
 
 
 在线刷题工具：
 
 - https://leetcode-cn.com/       
-- [竞赛报表](https://clist.by/account/stevenx911/resource/leetcode.com/)
+- https://clist.by/account/stevenx911/resource/leetcode.com/
 - https://www.acwing.com/
 - https://www.luogu.com.cn/
 
