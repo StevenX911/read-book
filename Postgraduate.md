@@ -160,3 +160,11 @@ Every week, I spend some time training my professional skills, such as participa
 读研原因 the reason to study for graduate school
 
 Because I like to solve problems with computer technology. I hope to receive systematic training and improve my personal competitiveness in the work. （That‘s all.）
+
+
+
+华东师范大学 计算机科学与技术学院 电子信息专业 简介
+
+https://yjszs.ecnu.edu.cn/system/sszszy_detail.asp?zydm=085400&zsnd=2022&yxdm=135
+
+贺樑 全红艳  徐飞 张伟 石亮 谢源 李洋
