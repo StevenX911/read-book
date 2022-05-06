@@ -167,4 +167,11 @@ Because I like to solve problems with computer technology. I hope to receive sys
 
 https://yjszs.ecnu.edu.cn/system/sszszy_detail.asp?zydm=085400&zsnd=2022&yxdm=135
 
-贺樑 全红艳  徐飞 张伟 石亮 谢源 李洋
+[贺樑](https://faculty.ecnu.edu.cn/_s16/hl2/main.psp) [全红艳](https://faculty.ecnu.edu.cn/_s16/qhy/main.psp)  [徐飞](https://faculty.ecnu.edu.cn/_s16/xf2/main.psp) [张伟](https://faculty.ecnu.edu.cn/_s16/zw2_6443/main.psp) [石亮](https://faculty.ecnu.edu.cn/_s16/sl2_13905/main.psp) [谢源](https://faculty.ecnu.edu.cn/_s16/xy2_11342/main.psp) [李洋](https://faculty.ecnu.edu.cn/_s16/ly2_19214/main.psp)
+
+
+
+读研目标：硕士学位学历
+
+读研技能训练：研究论文阅读训练、研究论文编写训练、专利申请训练
+
