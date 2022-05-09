@@ -75,3 +75,35 @@ https://mp.weixin.qq.com/s/J36lVnW-9ystgr8N6zVbUQ
 字节 - Node.js RPC
 
 https://mp.weixin.qq.com/s/1GBK1q_X9vF_bnDBL0qfog
+
+
+
+
+
+rsync -avz --progress /Users/wgy/Documents/read-book wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup   👌
+
+rsync -avz --progress /Users/wgy/Documents/training wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
+rsync -avz --progress /Users/wgy/Documents/baidu wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
+rsync -avz --progress /Users/wgy/Documents/keynote wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
+
+rsync -avz --progress /Users/wgy/Documents/gliffy wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
+
+rsync -avz --progress /Users/wgy/Documents/github wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
+
+rsync -avz --progress /Users/wgy/Documents/git-cargo wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
+rsync -avz --progress /Users/wgy/Documents/git-comp wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
+rsync -avz --progress /Users/wgy/Documents/git-node wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 
+
+rsync -avz --progress /Users/wgy/Documents/git-react wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
+
+rsync -avz --progress /Users/wgy/Documents/git-shark wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
+rsync -avz --progress /Users/wgy/Documents/tech-talk wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
+rsync -avz --progress /Users/wgy/Documents/thunder wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
+rsync -avz --progress /Users/wgy/Documents/software wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
