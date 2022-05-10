@@ -94,16 +94,16 @@ rsync -avz --progress /Users/wgy/Documents/github wgy@192.168.0.110:/Users/wgy/D
 
 rsync -avz --progress /Users/wgy/Documents/git-cargo wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
 
+rsync -avz --progress /Users/wgy/Documents/git-shark wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+
 rsync -avz --progress /Users/wgy/Documents/git-comp wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
 
 rsync -avz --progress /Users/wgy/Documents/git-node wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 
 
 rsync -avz --progress /Users/wgy/Documents/git-react wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
 
-rsync -avz --progress /Users/wgy/Documents/git-shark wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+rsync -avz --progress /Users/wgy/Documents/tech-talk wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
 
-rsync -avz --progress /Users/wgy/Documents/tech-talk wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+rsync -avz --progress /Users/wgy/Documents/thunder wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup👌
 
-rsync -avz --progress /Users/wgy/Documents/thunder wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
-
-rsync -avz --progress /Users/wgy/Documents/software wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
+rsync -avz --progress /Users/wgy/Documents/software wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup👌
