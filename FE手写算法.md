@@ -8,13 +8,13 @@ JS数据结构：https://github.com/datastructures-js
 
 
 
-**算法与数据结构弱项** (重复练习，直到完全熟练)
+**算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
-- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)
-- [深度优先搜索](https://leetcode-cn.com/tag/depth-first-search/problemset/)
-- [广度优先搜索](https://leetcode-cn.com/tag/breadth-first-search/problemset/)
-- [优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/)  [总结1](https://x-wei.github.io/heap-summary.html)
+- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +1 
+- [深度优先搜索](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
+- [广度优先搜索](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
+- [优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/)
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/)
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/)
@@ -53,6 +53,7 @@ JS数据结构：https://github.com/datastructures-js
 - 图（邻接矩阵）
   - [图](https://leetcode-cn.com/tag/graph/problemset/)
   - [矩阵](https://leetcode-cn.com/tag/matrix/problemset/)
+  - 并查集
   - 最小生成树（带权&连通&无向 - 图）
   - 最短路径（带权&连通&无向 - 图）
   - 拓扑排序 （无权&有向&无环 - 图 AOV）

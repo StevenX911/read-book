@@ -8,7 +8,7 @@
 
 - 创建型：抽象工厂模式 1⃣️ ❤️❤️
 
-- 创建型：建造者模式 1⃣️
+- 创建型：建造者模式 1⃣️❤️❤️❤️
 
   
 
@@ -72,11 +72,13 @@
 
 // 参考1：http://c.biancheng.net/design_pattern/      ❤️❤️❤️
 // 参考2: https://www.bilibili.com/video/BV11K4y1H79F     2022-web前端-js设计模式  <全部>
-// 参考3: https://www.bilibili.com/video/BV1WK411G7QH   JS设计模式   <行为型>
-// 参考4: https://www.bilibili.com/video/BV1LW411y7DT  JavaScript设计模式   <创建型>
-// 参考5: http://www.alloyteam.com/2012/10/common-javascript-design-patterns/
+// 参考3: https://www.bilibili.com/video/BV1WK411G7QH   JS设计模式ES5   <行为型>
+// 参考4: https://www.bilibili.com/video/BV1LW411y7DT  JavaScript设计模式ES5   <创建型>
+// 参考5: http://www.alloyteam.com/2012/10/common-javascript-design-patterns/  腾讯团队ES5
 // 参考6: https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html    TOM大叔  ES5 <质量一般>
 // 参考7: https://juejin.cn/post/6844904032826294286  ES6 ❤️❤️❤️
+// 参考8: https://juejin.cn/post/7072175210874535967  ES6 ❤️❤️❤️
+
 
 
 
