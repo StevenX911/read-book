@@ -10,24 +10,28 @@ JS数据结构：https://github.com/datastructures-js
 
 **算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
-- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +1 
-- [深度优先搜索](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
-- [广度优先搜索](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
-- [优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/)
-- [贪心](https://leetcode-cn.com/tag/greedy/problemset/)
+- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +1
+- [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
+- [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
+- [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +1
+- [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/)
+- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/)
+- [KMP](https://leetcode.cn/tag/string-matching/problemset/)
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)
+- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
+- [贪心](https://leetcode-cn.com/tag/greedy/problemset/)
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/)
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/)
-- [前缀树](https://leetcode-cn.com/tag/prefix-sum/problemset/)（[字典树](https://leetcode-cn.com/leetbook/detail/trie/)，属于N叉树）
-- [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/)
+- [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】
 - [后缀数组](https://leetcode-cn.com/tag/suffix-array/problemset/)【中级】
 - [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】
-- [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【高级】
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
 - ~~[扫描线](https://leetcode-cn.com/tag/line-sweep/problemset/)【高级】~~
+- AVL
+- 红黑树
 - 不要贪多(后续高级算法暂不研究)
 
 
@@ -46,7 +50,7 @@ JS数据结构：https://github.com/datastructures-js
   - 双端队列
   - 循环队列 *
 - 串（字符串）
-  - KMP
+  - [KMP](https://leetcode.cn/tag/string-matching/problemset/)
 - 二叉树/m叉树
   - [AVL](https://leetcode-cn.com/circle/article/1fnaqr/)
   - [红黑树](https://leetcode-cn.com/circle/article/nsG69E/)
