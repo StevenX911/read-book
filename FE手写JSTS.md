@@ -28,33 +28,23 @@ https://www.tslang.cn/index.html
 
 JS基础
 
-- undefined
-- null
-- Boolean
-- Number
-- String
-- Date
+- 基本类型（undefined/null/boolean/number/string）
 - Object
-
+- Function
 - Symbol
-
+- Date
 - Array
-
 - Map & Set
-
 - Promise
-
 - Iterator
-
 - Generator
-
-- Module
 
 JS高级
 
-- Object
 - Proxy
 - Reflect
+- class
+- Module
 - 原型链
 - 作用域
 - 闭包
@@ -70,7 +60,7 @@ JS进阶
 
 TS进阶
 
-- 类型定义
-- 编译配置
-- 面向对象
-- 声明文件
+- 类型定义    +2
+- 编译配置    +1
+- 面向对象    +1
+- 声明文件    +1

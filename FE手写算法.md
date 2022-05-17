@@ -15,8 +15,8 @@ JS数据结构：https://github.com/datastructures-js
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +1
-- [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/)
-- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/)
+- [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
+- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +1
 - [KMP](https://leetcode.cn/tag/string-matching/problemset/)
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
