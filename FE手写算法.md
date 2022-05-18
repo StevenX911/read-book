@@ -11,12 +11,12 @@ JS数据结构：https://github.com/datastructures-js
 **算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +1 
-- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +1
+- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +2
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +1
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
-- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +1
+- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
 - [KMP](https://leetcode.cn/tag/string-matching/problemset/)
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
