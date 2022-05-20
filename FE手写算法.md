@@ -6,7 +6,7 @@
 
 JS数据结构：https://github.com/datastructures-js
 
-
+每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**实现
 
 **算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
@@ -17,7 +17,7 @@ JS数据结构：https://github.com/datastructures-js
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +1
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
-- [KMP](https://leetcode.cn/tag/string-matching/problemset/)
+- [KMP](https://leetcode.cn/tag/string-matching/problemset/) +1
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +1
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +1
@@ -68,29 +68,7 @@ JS数据结构：https://github.com/datastructures-js
 
 
 
-每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**实现
-
-算法难点——分类刷题：
-
-回溯：https://leetcode-cn.com/tag/backtracking/problemset/
-
-贪心：https://leetcode-cn.com/tag/greedy/problemset/
-
-动态规划： https://leetcode-cn.com/tag/dynamic-programming/problemset/
-
-滑动窗口：https://leetcode-cn.com/tag/sliding-window/problemset/
-
-双指针：https://leetcode-cn.com/tag/two-pointers/problemset/
-
-bfs：https://leetcode-cn.com/tag/breadth-first-search/problemset/
-
-dfs：https://leetcode-cn.com/tag/depth-first-search/problemset/
-
-
-
 C语言基础学习：https://study.163.com/course/courseMain.htm?courseId=1003030021
-
-C语言数字转字符串练习(弱项)：
 
 C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
 
@@ -110,8 +88,6 @@ C语言项目(练手)——学生管理系统：https://www.bilibili.com/video/B
 - 知识博客：https://zhuanlan.zhihu.com/p/98406740
 - 知识博客：https://zhuanlan.zhihu.com/p/98409057
 
-
-
 **uthash.h**的使用
 
 - https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
@@ -120,26 +96,3 @@ C语言项目(练手)——学生管理系统：https://www.bilibili.com/video/B
 - https://www.nowcoder.com/discuss/678800   比较详细
 
 
-
-在线刷题工具：
-
-- https://leetcode-cn.com/       
-- https://clist.by/account/stevenx911/resource/leetcode.com/
-- https://www.acwing.com/
-- https://www.luogu.com.cn/
-
-
-
-力扣JS刷题指南：js远行时以及默认可以使用的库
-
-版本：`Node.js 16.13.2`
-
-您的代码在执行时将带上 `--harmony` 标记来开启 [新版ES6特性](http://node.green/)。
-
-[lodash.js](https://lodash.com/) 库已经默认被包含。[docs](https://lodash.com/docs/)
-
-如需使用队列/优先队列，您可使用 [datastructures-js/priority-queue](https://github.com/datastructures-js/priority-queue) 和 [datastructures-js/queue](https://github.com/datastructures-js/queue)。
-
-
-
-C++中的坑: this指针/隐式构造/11的巨变

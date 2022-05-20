@@ -10,7 +10,7 @@
    - http://git.dev.sh.ctripcorp.com/nebula
 2. 文档库 http://conf.ctripcorp.com/pages/viewpage.action?pageId=172791259
 3. 当前项目
-   1. App Growth Center
+   1. [App Growth Center](conf.ctripcorp.com/pages/viewpage.action?pageId=1014275480)
    2. Nebula offline低代码平台
    3. 组件使用率平台
    4. SEO上云项目
@@ -20,10 +20,10 @@
    2. 朱俊：offline前端开发leader
    3. 郭瑜瑛：seo/ppc前端开发leader
    4. 肖达荣：前端工具foxpage开发leader
-   5. 王剑/张致远：独立负责活动开发
+   5. 王剑/张致远：虚拟团队，负责活动开发
 5. 对接产品
    1. 公共产品 黄炜婷
-   2. 活动产品 张可心
+   2. 活动产品 张可馨
    3. SEO/PPC产品 Eddy
 
 
@@ -55,6 +55,8 @@ https://www.csdn.net/tags/MtTaEgysODQ5OTQ5LWJsb2cO0O0O.html
 
 https://zhuanlan.zhihu.com/p/493773566
 
+https://www.zhihu.com/question/292695435
+
 88k*15    ¥1320k  
 
  1550股   ¥1964625   总包 182w
@@ -66,6 +68,12 @@ https://mp.weixin.qq.com/s/J36lVnW-9ystgr8N6zVbUQ
 字节 - Node.js RPC
 
 https://mp.weixin.qq.com/s/1GBK1q_X9vF_bnDBL0qfog
+
+我从来不用抖音，现在要去那里？我能做什么？我该为之奋斗终身吗？
+
+https://www.zhihu.com/question/533604964
+
+
 
 
 
@@ -80,6 +88,10 @@ rsync -avz --progress /Users/wgy/Documents/keynote wgy@192.168.0.110:/Users/wgy/
 rsync -avz --progress /Users/wgy/Documents/gliffy wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
 
 rsync -avz --progress /Users/wgy/Documents/github wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup 👌
+
+github-project
+
+github-demo
 
 rsync -avz --progress /Users/wgy/Documents/git-cargo wgy@192.168.0.110:/Users/wgy/Documents/mpb_backup
 
