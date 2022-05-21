@@ -28,11 +28,12 @@ https://www.tslang.cn/index.html
 
 JS基础
 
-- 基本类型（undefined/null/boolean/number/string）
+- 简单类型（undefined/null/boolean/number）
 - Object
 - Function
 - Symbol
 - Date
+- String
 - Array
 - Map & Set
 - Promise

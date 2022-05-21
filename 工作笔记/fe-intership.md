@@ -4,7 +4,11 @@
 
 OS： Mac or Windows
 
-Tools：VS code / node.js / chrome     (安装长期维护稳定版本)
+Tools1：VS Code / node.js / chrome     (安装长期维护稳定版本) ---------- 本地开发
+
+Tools2:  Charles(Mac用户) / Fiddler(Windows用户) --------- 本地抓包
+
+Tools3:  Nginx   ------------- 本地代理
 
 #### 语言基础
 
@@ -34,10 +38,11 @@ Tools：VS code / node.js / chrome     (安装长期维护稳定版本)
 
 #### 工程化工具（会用即可）
 
-- Github
-  - https://www.bilibili.com/video/BV15J411973T
-- Webpack
-  - https://www.bilibili.com/video/BV1e7411j7T5
+- Github https://www.bilibili.com/video/BV15J411973T
+- Webpack https://www.bilibili.com/video/BV1e7411j7T5
+- Charles https://www.bilibili.com/video/BV1mQ4y1N7dn
+- Fiddler https://www.bilibili.com/video/BV1c4411c7zH
+- Nginx https://www.bilibili.com/video/BV1yS4y1N76R
 - npm/yarn
 - Babel
 - Eslint
