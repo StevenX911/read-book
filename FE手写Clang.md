@@ -6,7 +6,7 @@ C语言 (重复练习) （极其重要）+2
 
 https://study.163.com/course/courseMain.htm?courseId=1003030021
 
-系统基础 (重复练习) （极其重要）+1
+系统基础 (重复练习) （极其重要）+2
 
 https://study.163.com/course/introduction.htm?courseId=1004571031
 

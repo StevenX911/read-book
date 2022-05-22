@@ -19,7 +19,7 @@ JS数据结构：https://github.com/datastructures-js
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
 - [字符串](https://leetcode.cn/tag/string/problemset/) +1
 - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +2
-- [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +1
+- [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +2
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/)
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +1
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/)
