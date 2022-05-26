@@ -81,13 +81,3 @@
 > 参考11: https://www.ruanyifeng.com/blog/2018/06/javascript-this.html  JS中的this
 >
 > 参考12: https://www.cnblogs.com/wumengcheng/p/14919570.html html/css面试
-
-
-
-项目套件：
-
-- React+TS项目实践练习，掌握模板+工程配置
-
-- Node+HTTP项目实践练习，掌握模板+工程配置
-- Node+CMD项目实践练习，掌握模板+工程配置
-- Chrome扩展开发项目实践，掌握模板+工程配置

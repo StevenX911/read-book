@@ -1,6 +1,6 @@
 JS与TS(每日一练)
 
-**ES5语法**： (重复练习) （极其重要）
+**ES5核心**： (重复练习) （极其重要）+1
 
 https://www.muyiy.cn/blog/
 
@@ -18,32 +18,14 @@ https://www.tslang.cn/index.html
 
 
 
-JS基础
+JS核心
 
-- 简单类型（undefined/null/boolean/number）
-- Object
-- Function
-- Symbol
-- Date
-- String
-- Array
-- Map & Set
-- Promise
-- Iterator
-- Generator
-
-JS高级
-
-- Proxy
-- Reflect
-- class
-- Module
-- 原型链
 - 作用域
 - 闭包
 - this指向
+- 原型链
 
-JS进阶
+JS应用
 
 - DOM
 - BOM

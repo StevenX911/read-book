@@ -69,20 +69,6 @@ JS数据结构：https://github.com/datastructures-js
 
 
 
-C语言基础学习：https://study.163.com/course/courseMain.htm?courseId=1003030021
-
-C语言qsort的使用：https://www.cnblogs.com/sooner/archive/2012/04/18/2455011.html
-
-C语言项目(练手)——学生管理系统：https://www.bilibili.com/video/BV1uW411Q7Cf
-
-操作系统-基础编程：https://study.163.com/course/courseMain.htm?courseId=1004571031
-
-操作系统-系统编程：https://study.163.com/course/courseMain.htm?courseId=1004653005
-
-操作系统-网络编程：https://study.163.com/course/courseMain.htm?courseId=1004576042
-
-
-
 **并查集**   并查集算法，主要是解决图论中「动态连通性」问题的。
 
 - 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/

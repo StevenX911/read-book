@@ -20,7 +20,7 @@ CSS 布局/选择器/定位/动画 (每周一练)
 
 https://www.bilibili.com/video/BV1XJ411X7Ud?p=30
 
-https://flukeout.github.io/  选择器训练
+https://flukeout.github.io/  选择器`训练`
 
 **CSS 定位** +2
 
