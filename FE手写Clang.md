@@ -16,7 +16,7 @@ https://study.163.com/course/courseMain.htm?courseId=1004653005
 
 网络编程 （重复练习）（极其重要）+1
 
-https://study.163.com/course/courseMain.htm?courseId=1004576042
+https://www.bilibili.com/video/BV1iJ411S7UA
 
  
 
@@ -24,7 +24,7 @@ C++ (每周一练) +1
 
 https://study.163.com/course/courseMain.htm?courseId=1002981021
 
-STL (每周一练) +1
+STL (突击训练) +1
 
 https://study.163.com/course/courseMain.htm?courseId=1003205055
 
