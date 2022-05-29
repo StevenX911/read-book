@@ -4,6 +4,8 @@ JS与TS(每日一练)
 
 https://www.muyiy.cn/blog/
 
+https://www.bilibili.com/video/BV14s411E7qf
+
 **ES6新语法** (重复练习) （极其重要）+1
 
 https://study.163.com/course/courseMain.htm?courseId=1210315867
@@ -16,7 +18,15 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2
 
 https://www.tslang.cn/index.html
 
+JS关键内置对象
 
+- [Object](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object)
+- [Function](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Function)
+- [String](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String)
+- [Array](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array)
+- [Map](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Map)/[Set](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Set)
+- [Proxy](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Proxy)/[Reflect](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Reflect)
+- [Math](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Math)
 
 JS核心
 

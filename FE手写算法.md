@@ -23,7 +23,7 @@ JS数据结构：https://github.com/datastructures-js
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +3
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +3
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/) +2
-- [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/)
+- [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/) +2
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】
 - [后缀数组](https://leetcode-cn.com/tag/suffix-array/problemset/)【中级】
 - [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】
