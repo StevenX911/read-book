@@ -6,7 +6,21 @@
 
 JS数据结构：https://github.com/datastructures-js
 
-每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**实现
+
+
+数据结构与算法（每日一练）
+
+算法基础
+
+https://www.bilibili.com/video/BV1b7411N798
+
+算法进阶
+
+https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
+
+
+
+每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**(好像也没有库可用😭)实现
 
 **算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
