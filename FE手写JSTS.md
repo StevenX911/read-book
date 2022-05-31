@@ -6,7 +6,7 @@ https://www.muyiy.cn/blog/
 
 https://www.bilibili.com/video/BV14s411E7qf
 
-**ES6新语法** (重复练习) （极其重要）+1
+**ES6新语法** (重复练习) （极其重要）+1.1
 
 https://study.163.com/course/courseMain.htm?courseId=1210315867
 
