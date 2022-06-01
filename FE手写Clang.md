@@ -10,7 +10,7 @@ C语言深度解析（极其重要）
 
 https://www.bilibili.com/video/BV1UZ4y1o7Nm
 
-系统基础 (重复练习) （极其重要）+1.2
+系统基础 (重复练习) （极其重要）+1.3
 
 https://study.163.com/course/introduction.htm?courseId=1004571031
 
