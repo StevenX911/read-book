@@ -46,6 +46,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
 - AVL
 - 红黑树
+- 扫描线
 - (后续高级算法暂不研究)
 
 
