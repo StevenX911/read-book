@@ -33,3 +33,7 @@ https://www.bilibili.com/video/BV1XJ411X7Ud?p=136
 **CSS 动画 (过渡/动画/变形/旋转/缩放) ** + 1
 
 https://www.bilibili.com/video/BV1XJ411X7Ud?p=115
+
+项目练习
+
+https://github.com/bradtraversy/50projects50days

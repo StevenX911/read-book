@@ -40,13 +40,14 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/) +2
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】
 - [后缀数组](https://leetcode-cn.com/tag/suffix-array/problemset/)【中级】
-- [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】+2
+- [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】+5
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】+2
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
-- AVL
-- 红黑树
-- 扫描线
+- [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【二叉搜索树】
+  - AVL
+  - 红黑树
+- [扫描线](https://leetcode.cn/tag/line-sweep/problemset/)
 - (后续高级算法暂不研究)
 
 
