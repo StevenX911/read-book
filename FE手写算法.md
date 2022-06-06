@@ -6,6 +6,8 @@
 
 JS数据结构：https://github.com/datastructures-js
 
+JS库lodash: https://github.com/lodash/lodash
+
 
 
 数据结构与算法（每日一练）
@@ -44,7 +46,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】+2
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
-- [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【二叉搜索树】
+- [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【二叉搜索树】+2
   - AVL
   - 红黑树
 - [扫描线](https://leetcode.cn/tag/line-sweep/problemset/)

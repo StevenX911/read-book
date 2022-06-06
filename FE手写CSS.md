@@ -14,7 +14,7 @@ CSS **布局**/**选择器**/**定位**/**动画** (每周一练)
 
 **- Flex：**https://www.bilibili.com/video/BV1N54y1i7dG      (1h)   +2  
 
-**- Grid:** https://www.bilibili.com/video/BV134411m7dJ                 +1
+**- Grid:** https://www.bilibili.com/video/BV134411m7dJ       (1h)   +2
 
 **CSS** **选择器 ** +2
 
@@ -34,6 +34,6 @@ https://www.bilibili.com/video/BV1XJ411X7Ud?p=136
 
 https://www.bilibili.com/video/BV1XJ411X7Ud?p=115
 
-项目练习
+综合项目练习
 
 https://github.com/bradtraversy/50projects50days
