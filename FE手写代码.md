@@ -1,3 +1,17 @@
+面试手写代码题
+
+
+
+学习方法：按标记学习，每次学完一个标记，重复10+次
+
+标记进度(看懂)：all
+
+标记进度(手写)：1、2、3、11、24、25、26、28
+
+标记进度(速写)：
+
+
+
 1. 模拟实现**apply**： Function.prototype.myapply = function (context, arr) {} ♥️♥️ ➕
 2. 模拟实现**call**:    Function.prototype.mycall = function mycall(context) {} ♥️♥️ ➕
 3. 模拟实现**bind**:   Function.prototype.mybind = function (context) {} ➕
@@ -30,16 +44,6 @@
 30. **Promise**应用:  封装**ajax**: function myajax(){} ♥️♥️♥️
 31. **Promise**应用:  实现异步并发任务队列  ♥️♥️ 【**高级人才要求**】
 32. 手动实现**jsonp**: window.$jsonp = function(){}♥️♥️
-
-
-
-学习方法：按标记学习，每次学完一个标记，重复10+次
-
-标记进度(看懂)：all
-
-标记进度(手写)：1、2、3、11、24、25、26、28
-
-标记进度(速写)：
 
 
 
