@@ -31,6 +31,9 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +1
+- [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+5
+  - AVL
+  - 红黑树
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
 - [字符串](https://leetcode.cn/tag/string/problemset/) +4
@@ -45,10 +48,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】+2
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】+1
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
-- [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【二叉搜索树】+5
-  - AVL
-  - 红黑树
-- [扫描线](https://leetcode.cn/tag/line-sweep/problemset/)
+- [扫描线](https://leetcode.cn/tag/line-sweep/problemset/)  【高级】 +1
 - (后续高级算法暂不研究)
 
 
