@@ -43,9 +43,9 @@ Tools3:  Nginx   ------------- 本地代理
 - Charles https://www.bilibili.com/video/BV1mQ4y1N7dn
 - Fiddler https://www.bilibili.com/video/BV1c4411c7zH
 - Nginx https://www.bilibili.com/video/BV1yS4y1N76R
-- npm/yarn
+- npm/yarn/pnpm
 - Babel
 - Eslint
-- Sass/less
+- Sass/less/stylus
 - Mocha/jest
 - husky

@@ -37,7 +37,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
 - [字符串](https://leetcode.cn/tag/string/problemset/) +4
-- [KMP](https://leetcode.cn/tag/string-matching/problemset/) +2
+  - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +2
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +4
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +3
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +3

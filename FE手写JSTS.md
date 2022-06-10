@@ -1,22 +1,22 @@
 JS与TS(每日一练)
 
-**ES5核心**： (重复练习) （极其重要）+1
+**ES5核心**： (重复练习) （极其重要）
 
 https://www.muyiy.cn/blog/
 
-https://www.bilibili.com/video/BV14s411E7qf
+https://www.bilibili.com/video/BV14s411E7qf      + 1.25
 
-**ES6新语法** (重复练习) （极其重要）+1.1
-
-https://study.163.com/course/courseMain.htm?courseId=1210315867
+**ES6新语法** (重复练习) （极其重要）
 
 https://es6.ruanyifeng.com/
 
-**TS**语法(每周一练)  +1
+https://study.163.com/course/courseMain.htm?courseId=1210315867  +1.47
 
-https://www.bilibili.com/video/BV1Xy4y1v7S2
+**TS**语法(每周一练)  
 
 https://www.tslang.cn/index.html
+
+https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.6
 
 JS关键内置对象
 
@@ -45,7 +45,7 @@ JS应用
 
 TS进阶
 
-- 类型定义    +2
-- 编译配置    +1
-- 面向对象    +1
-- 声明文件    +1
+- 类型定义
+- 编译配置
+- 面向对象
+- 声明文件
