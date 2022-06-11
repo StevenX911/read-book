@@ -26,6 +26,8 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 
 **算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
+- [栈](https://leetcode.cn/tag/stack/problemset/)    +2
+- [队列](https://leetcode.cn/tag/queue/problemset/)   +3
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +1 
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +2
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
@@ -47,7 +49,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】+5
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】+2
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】+1
-- [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】
+- [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】+1
 - [扫描线](https://leetcode.cn/tag/line-sweep/problemset/)  【高级】 +1
 - (后续高级算法暂不研究)
 
