@@ -16,23 +16,23 @@ CSS **布局**/**选择器**/**定位**/**动画** (每周一练)
 
 **- Grid:** https://www.bilibili.com/video/BV134411m7dJ       (1h)   +2
 
-**CSS** **选择器 ** +2
+**CSS** **选择器 **
 
-https://www.bilibili.com/video/BV1XJ411X7Ud?p=30
+https://www.bilibili.com/video/BV1XJ411X7Ud?p=30  +2
 
 https://flukeout.github.io/  选择器`训练`
 
-**CSS 定位** +2
+**CSS 定位**
 
-https://www.bilibili.com/video/BV1XJ411X7Ud?p=69
+https://www.bilibili.com/video/BV1XJ411X7Ud?p=69  +2
 
-**CSS 单位** +1
-https://www.bilibili.com/video/BV1XJ411X7Ud?p=40
-https://www.bilibili.com/video/BV1XJ411X7Ud?p=136
+**CSS 单位**
+https://www.bilibili.com/video/BV1XJ411X7Ud?p=40 +1
+https://www.bilibili.com/video/BV1XJ411X7Ud?p=136 +1
 
-**CSS 动画 (过渡/动画/变形/旋转/缩放) ** + 1
+**CSS 动画 (过渡/动画/变形/旋转/缩放) **
 
-https://www.bilibili.com/video/BV1XJ411X7Ud?p=115
+https://www.bilibili.com/video/BV1XJ411X7Ud?p=115 +1
 
 综合项目练习
 

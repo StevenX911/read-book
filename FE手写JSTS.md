@@ -16,7 +16,7 @@ https://study.163.com/course/courseMain.htm?courseId=1210315867  +1.47
 
 https://www.tslang.cn/index.html
 
-https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.6
+https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
 JS关键内置对象
 
