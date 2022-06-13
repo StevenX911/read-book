@@ -8,7 +8,7 @@ CSS **布局**/**选择器**/**定位**/**动画** (每周一练)
 
 \- 参考：https://www.cnblogs.com/wfblog/p/11479255.html     +1
 
-**-盒模型** https://www.bilibili.com/video/BV1XJ411X7Ud?p=44     +1
+**-盒模型** https://www.bilibili.com/video/BV1XJ411X7Ud?p=44     +2
 
 **- BFC：**https://www.bilibili.com/video/BV1XJ411X7Ud?p=64      +1
 
