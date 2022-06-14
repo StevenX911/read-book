@@ -27,7 +27,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 **算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
 - [栈](https://leetcode.cn/tag/stack/problemset/)    +4
-- [队列](https://leetcode.cn/tag/queue/problemset/)   +3
+- [队列](https://leetcode.cn/tag/queue/problemset/)   +5
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +1 
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +3
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
