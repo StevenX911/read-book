@@ -40,13 +40,13 @@
 22. 实现div**元素拖拽**:  (function drag() {})()
 23. 实现Event-BUS事件模型：Event-BUS ♥️♥️  【**高级人才要求**】
 24. 实现**发布-订阅**模型：EventEmitter/Event ♥️♥️  【**高级人才要求**】
-25. **排序**算法：    (1) 插入｜(2)希尔｜(3)冒泡｜(4)快速｜(5)选择｜(6)堆排序｜(7)归并 ♥️♥️♥️  ➕
-26. DOM树操作：Tree转数组**bfs**:     function bfs(){} ♥️♥️♥️   ➕
-27. DOM树操作：Tree转数组**dfs**:     function dfs(){} ♥️♥️♥️   ➕
+25. **排序**算法：    (1) 插入｜(2)希尔｜(3)冒泡｜(4)快速｜(5)选择｜(6)堆排序｜(7)归并 ♥️♥️♥️  +1
+26. DOM树操作：Tree转数组**bfs**:     function bfs(){} ♥️♥️♥️   +1
+27. DOM树操作：Tree转数组**dfs**:     function dfs(){} ♥️♥️♥️   +1
 28. DOM树操作：数组转**Tree**: function arrayToTree(items) {} ♥️♥️
 29. **Promise**应用：实现**延时sleep**: function sleep(){} ♥️♥️
 30. **Promise**应用:  封装**ajax**: function myajax(){} ♥️♥️♥️
-31. **Promise**应用:  实现异步并发任务队列  ♥️♥️ 【**高级人才要求**】
+31. **Promise**应用:  实现异步并发任务队列  ♥️♥️ 【**高级人才要求**】+1
 32. 手动实现**jsonp**: window.$jsonp = function(){}♥️♥️
 
 

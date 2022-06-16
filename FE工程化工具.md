@@ -10,3 +10,7 @@ Wireshark
 
 https://www.bilibili.com/video/BV1YW411y7nr  +1
 
+Python
+
+https://www.bilibili.com/video/BV1hW41197sB
+

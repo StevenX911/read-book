@@ -28,7 +28,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 
 - [栈](https://leetcode.cn/tag/stack/problemset/)    +4
 - [队列](https://leetcode.cn/tag/queue/problemset/)   +5
-- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +3 
+- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +5
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +3
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
