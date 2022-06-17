@@ -47,3 +47,9 @@ http://pac.cn1.global.ctrip.com/proxy.pac
 https://2021.stateofjs.com/en-us/
 
 https://2020.stateofjs.com/en-us/
+
+
+
+mac-windows最快传送文件
+
+https://www.zhihu.com/question/383408918

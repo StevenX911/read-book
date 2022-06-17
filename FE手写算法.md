@@ -10,15 +10,13 @@ JS库lodash: https://github.com/lodash/lodash
 
 
 
-数据结构与算法（每日一练）
+数据结构与算法（每日练习）
 
-算法基础
+基础 https://www.bilibili.com/video/BV1b7411N798
 
-https://www.bilibili.com/video/BV1b7411N798
+进阶 https://space.bilibili.com/420364285/favlist
 
-算法进阶
-
-https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
+红黑树 https://www.bilibili.com/video/BV1r7411n7Pw?p=103
 
 
 
@@ -29,7 +27,7 @@ https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 - [栈](https://leetcode.cn/tag/stack/problemset/)    +4
 - [队列](https://leetcode.cn/tag/queue/problemset/)   +5
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +5
-- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +3
+- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +5
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +2
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +2
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +1
