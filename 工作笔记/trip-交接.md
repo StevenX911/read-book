@@ -14,22 +14,28 @@
    2. [Nebula offline低代码平台](http://pages.release.ctripcorp.com/nebula/nebula-platform-docs/#/)
    3. [组件使用率平台](http://components.ibu.ctripcorp.com/projects)
    5. [Web流畅度优化项目](http://conf.ctripcorp.com/pages/viewpage.action?pageId=1063000920)
-4. 前端网页监控
+4. 前端网页监控（UBT）
    1. 流量：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu-bi-ubt-pageview-output-detail.ck
    2. js报错：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu-bi-edw-web-performance-js-error.ck
    3. 性能：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu.bi.edw.web.performance.usermetric.general.ck
    4. ajax：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu-bi-edw-usr-ubt-metric-ajax-perf.ck
    5. 静态资源：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu.bi.edw.web.usermetric.static.source.ck
-5. 团队
+5. 服务网页流量（SLB）
+   1. 流量：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu-trip-com-traffic.ck
+6. 团队
    1. 韦国桉：online前端开发leader
    2. 朱俊：offline前端开发leader
    3. 郭瑜瑛：seo/ppc前端开发leader
    4. 肖达荣：前端工具foxpage开发leader
-   5. 王剑/张致远：虚拟团队，负责活动开发
-6. 对接产品
+   5. 王剑+张致远：虚拟活动团队，负责活动页面及组件开发
+7. 对接产品
    1. 公共产品 黄炜婷
    2. 活动产品 张可馨
    3. SEO/PPC产品 Eddy
+8. Tech-Talk
+   1. 前端每周二晚上7:00～8:00大家轮流进行技术分享
+   2. 会买一些零食和饮料（经费来自每个Q的聚餐）
+   3. 当前由李新宇负责组织（安排schedule以及为大家购买饮品）
 
 
 
