@@ -18,6 +18,12 @@ https://www.tslang.cn/index.html
 
 https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
+**React**剖析（每月练习）
+
+https://github.com/7kms/react-illustration-series
+
+https://study.163.com/course/courseMain.htm?courseId=1210995818
+
 JS关键内置对象
 
 - [Object](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object)

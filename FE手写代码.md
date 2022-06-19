@@ -65,6 +65,8 @@
 
 专题7: CSS动画                    ♥️♥️
 
+专题8: 常用[正则表达式](https://www.jianshu.com/p/e29be84211e6)（用途：有效I/O提取文本）
+
 
 
 > 参考1: http://www.conardli.top/docs/JavaScript/
