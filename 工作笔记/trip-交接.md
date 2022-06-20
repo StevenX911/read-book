@@ -1,9 +1,9 @@
 离职准备：
 
 1. 代码库
-   - http://git.dev.sh.ctripcorp.com/ibu-plt-fe     node应用
+   - http://git.dev.sh.ctripcorp.com/ibu-plt-fe     node应用(首页/公共页/SEO等)
    - http://git.dev.sh.ctripcorp.com/ibu-framework  node中间件
-   - http://git.dev.sh.ctripcorp.com/trip-component  前端组件
+   - http://git.dev.sh.ctripcorp.com/trip-component  前端组件库
    - http://git.dev.sh.ctripcorp.com/shark
    - http://git.dev.sh.ctripcorp.com/cargo
    - http://git.dev.sh.ctripcorp.com/naga

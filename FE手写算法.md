@@ -29,7 +29,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +5
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +5
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +5
-- [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +3
+- [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +4
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +1
 - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+5
   - AVL
