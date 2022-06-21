@@ -1,4 +1,4 @@
-离职准备：
+交接文档：
 
 1. 代码库
    - http://git.dev.sh.ctripcorp.com/ibu-plt-fe     node应用(首页/公共页/SEO等)
@@ -14,6 +14,13 @@
    2. [Nebula offline低代码平台](http://pages.release.ctripcorp.com/nebula/nebula-platform-docs/#/)
    3. [组件使用率平台](http://components.ibu.ctripcorp.com/projects)
    5. [Web流畅度优化项目](http://conf.ctripcorp.com/pages/viewpage.action?pageId=1063000920)
+   5. 常规迭代参见各小组IDEV
+      1. [Online/H5 前端迭代](http://idev.ctripcorp.com/prod/10000687/outline/pond?selectedcard=1615830&order=desc&orderby=cardid&pagesize=50&page=1)
+      2. [SEO平台迭代](http://idev.ctripcorp.com/prod/10000680/outline/pond?selectedcard=1610536&order=desc&orderby=cardid&pagesize=50&page=1)
+      3. [SEO组件页面迭代](http://idev.ctripcorp.com/prod/10000607/outline/pond?selectedcard=1613349&order=desc&orderby=cardid&pagesize=50&page=1)
+      4. [Offline迭代](http://idev.ctripcorp.com/prod/10000605/outline/pond?selectedcard=1615247&order=desc&orderby=cardid&pagesize=50&page=1)
+      5. [活动迭代](http://idev.ctripcorp.com/prod/10000449/outline/pond?selectedcard=1609999&order=desc&orderby=cardid&pagesize=50&page=1)
+      6. [foxpage迭代](http://idev.ctripcorp.com/prod/10000629/outline/pond?selectedcard=1615217&order=desc&orderby=cardid&pagesize=50&page=1)
 4. 前端网页监控（UBT）
    1. 流量：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu-bi-ubt-pageview-output-detail.ck
    2. js报错：http://es.ops.ctripcorp.com/#/dashboard/elasticsearch/ibu-bi-edw-web-performance-js-error.ck
