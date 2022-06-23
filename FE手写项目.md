@@ -6,7 +6,7 @@
    2. https://blog.csdn.net/qq_43660337/article/details/123432713
    3. https://study.163.com/course/courseMain.htm?courseId=1003282003
 5. mini-react （简易版react）`已完成`
-6. react-stl（后台管理项目模板）`正在做`
+6. react-stl（后台管理项目模板）`已完成`
 8. node-cmd（node命令行工具）
 
 
