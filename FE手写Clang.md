@@ -6,7 +6,7 @@ C语言 (重复练习) （极其重要）+ 1.2
 
 https://study.163.com/course/courseMain.htm?courseId=1003030021
 
-C语言深度解析（极其重要）+ 0.1
+C语言深度解析（极其重要）+ 0.14
 
 https://www.bilibili.com/video/BV1UZ4y1o7Nm
 
@@ -14,7 +14,7 @@ https://www.bilibili.com/video/BV1UZ4y1o7Nm
 
 https://study.163.com/course/introduction.htm?courseId=1004571031
 
-系统编程 (重复练习) （极其重要）+ 1.86
+系统编程 (重复练习) （极其重要）+ 2
 
 https://study.163.com/course/courseMain.htm?courseId=1004653005
 
