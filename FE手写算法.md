@@ -31,7 +31,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +5
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +7
   - 层序遍历
-- [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +2
+- [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +4
 - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+6
   - AVL
   - 红黑树
