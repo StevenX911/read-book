@@ -4,7 +4,7 @@ JS与TS(每日一练)
 
 https://www.muyiy.cn/blog/
 
-https://www.bilibili.com/video/BV14s411E7qf      + 1.25
+https://www.bilibili.com/video/BV14s411E7qf      + 1.35
 
 **ES6新语法** (重复练习) （极其重要）
 
@@ -29,7 +29,7 @@ JS关键内置对象
 - [Object](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object)
 - [Function](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Function)
 - [String](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String)
-- [Array](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array)
+- [Array](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array)/ArrayLike
 - [Map](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Map)/[Set](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Set)
 - [Proxy](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Proxy)/[Reflect](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Reflect)
 - [Math](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Math)
@@ -55,3 +55,10 @@ TS进阶
 - 编译配置
 - 面向对象
 - 声明文件
+
+Node进阶
+
+- process
+- thread
+- fs
+- net
