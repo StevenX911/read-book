@@ -35,7 +35,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
   - AVL
   - 红黑树
-- [数学](https://leetcode.cn/tag/math/problemset/)
+- [数学](https://leetcode.cn/tag/math/problemset/) +3
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
 - [字符串](https://leetcode.cn/tag/string/problemset/) +4

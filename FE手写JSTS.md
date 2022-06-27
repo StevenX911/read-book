@@ -18,7 +18,13 @@ https://www.tslang.cn/index.html
 
 https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
-**React**剖析（每月练习）
+**Node**核心 (每周一练)
+
+http://nodejs.cn/api/documentation.html
+
+https://www.bilibili.com/video/BV1bs411E7pD  +1.13
+
+**React**剖析（每月一练）
 
 https://github.com/7kms/react-illustration-series
 
