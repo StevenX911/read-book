@@ -1,5 +1,9 @@
 1. xTrace（浏览器插件）`已完成`
-2. xhttpd （简易版HTTP服务器） `已完成`
+2. xhttpd （简易版HTTP服务器）
+   1. epoll版     `已完成`
+   2. kqueue版
+   3. libevent版
+   4. libuv版
 3. ts-snake （网页版贪吃蛇）`已完成`
 4. c-snake （C语言控制台贪吃蛇）`已完成`
    1. https://blog.csdn.net/tudou2013goodluck/article/details/83303411
@@ -7,11 +11,11 @@
    3. https://study.163.com/course/courseMain.htm?courseId=1003282003
 5. mini-react （简易版react）`已完成`
 6. react-stl（后台管理项目模板）`已完成`
-8. node-cmd（node命令行工具）
+7. node-cmd（node命令行工具）
 
 
 
-> 以上项目重复训练
+> 项目需要重复训练，增强熟练度
 
 > 每个项目制作的过程或者步骤细化，重复训练，直到熟能生巧。
 >

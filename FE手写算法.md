@@ -35,7 +35,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
   - AVL
   - 红黑树
-- [数学](https://leetcode.cn/tag/math/problemset/) +3
+- [数学](https://leetcode.cn/tag/math/problemset/) +5
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
 - [字符串](https://leetcode.cn/tag/string/problemset/) +4
@@ -45,7 +45,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +3
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/) +2
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/) +2
-- [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】
+- [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】+1
 - [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】+5
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】+2
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】+1

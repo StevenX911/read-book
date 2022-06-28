@@ -22,7 +22,7 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
 http://nodejs.cn/api/documentation.html
 
-https://www.bilibili.com/video/BV1bs411E7pD  +1.13
+https://www.bilibili.com/video/BV1bs411E7pD  +2
 
 **React**剖析（每月一练）
 
