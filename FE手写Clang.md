@@ -24,7 +24,7 @@ C++ (每周一练) +1    (0.09, 0.36)
 
 https://study.163.com/course/courseMain.htm?courseId=1002981021
 
-STL (每日刷题) +1
+STL (每周一练) +1
 
 https://study.163.com/course/courseMain.htm?courseId=1003205055
 

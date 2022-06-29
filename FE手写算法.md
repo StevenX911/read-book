@@ -16,7 +16,7 @@ JS库lodash: https://github.com/lodash/lodash
 
 进阶 https://space.bilibili.com/420364285/favlist
 
-红黑树 https://www.bilibili.com/video/BV1r7411n7Pw?p=103
+红黑树 https://www.bilibili.com/video/BV1r7411n7Pw?p=103 +1
 
 
 
@@ -35,8 +35,8 @@ JS库lodash: https://github.com/lodash/lodash
 - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
   - AVL
   - 红黑树
-- [数学](https://leetcode.cn/tag/math/problemset/) +5
-- [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +2
+- [数学](https://leetcode.cn/tag/math/problemset/) +6
+- [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +6
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
 - [字符串](https://leetcode.cn/tag/string/problemset/) +4
   - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +2
