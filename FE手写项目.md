@@ -21,3 +21,6 @@
 >
 > 项目后期功能（TODO部分）逐步实现，记录细节
 
+
+
+代码读写公平性（https://www.zhihu.com/question/25535134/answer/2432768973）
