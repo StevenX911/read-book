@@ -34,6 +34,6 @@ https://www.bilibili.com/video/BV1XJ411X7Ud?p=136 +1
 
 https://www.bilibili.com/video/BV1XJ411X7Ud?p=115 +1
 
-综合项目练习
+**综合项目**练习
 
 https://github.com/bradtraversy/50projects50days

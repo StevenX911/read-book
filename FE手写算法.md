@@ -37,7 +37,7 @@ JS库lodash: https://github.com/lodash/lodash
   - 红黑树
 - [数学](https://leetcode.cn/tag/math/problemset/) +6
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +6
-- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +3
+- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +6
 - [字符串](https://leetcode.cn/tag/string/problemset/) +4
   - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +2
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +4
