@@ -4,7 +4,7 @@ JS与TS(每日一练)
 
 https://www.muyiy.cn/blog/
 
-https://www.bilibili.com/video/BV14s411E7qf      + 1.35
+https://www.bilibili.com/video/BV14s411E7qf （高级）     + 2
 
 **ES6新语法** (重复练习) （极其重要）
 
@@ -42,10 +42,10 @@ JS关键内置对象
 
 JS核心
 
-- 作用域
+- 原型与原型链
+- 执行上下文及其栈
+- 作用域与作用域链
 - 闭包
-- this指向
-- 原型链
 
 JS应用
 

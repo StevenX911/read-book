@@ -14,9 +14,7 @@ JS库lodash: https://github.com/lodash/lodash
 
 基础 https://www.bilibili.com/video/BV1b7411N798
 
-进阶 https://space.bilibili.com/420364285/favlist
-
-红黑树 https://www.bilibili.com/video/BV1r7411n7Pw?p=103 +1
+进阶 https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 
 
 
@@ -34,12 +32,12 @@ JS库lodash: https://github.com/lodash/lodash
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +4
 - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
   - AVL
-  - 红黑树
+  - [红黑树](红黑树 https://www.bilibili.com/video/BV1r7411n7Pw?p=103)
 - [数学](https://leetcode.cn/tag/math/problemset/) +6
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +6
-- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +6
-- [字符串](https://leetcode.cn/tag/string/problemset/) +4
-  - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +2
+- [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +8
+- [字符串](https://leetcode.cn/tag/string/problemset/) +7
+  - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +3
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +4
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +3
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +3
