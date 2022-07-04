@@ -18,7 +18,9 @@ JS库lodash: https://github.com/lodash/lodash
 
 
 
-每个专题刷两遍，一遍c语言，一遍js+c语言，其中**js尽量用库函数**实现，**c尽量不用库**(好像也没有库可用😭)实现
+每个专题刷两遍，一遍c语言，一遍js+c语言
+
+其中**js尽量用库函数**实现，**c尽量不用库**(好像也没有库可用😭)实现
 
 **算法与数据结构弱项** (每日练习2专题4～6道题，直到完全熟练)
 
@@ -37,7 +39,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +6
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +8
 - [字符串](https://leetcode.cn/tag/string/problemset/) +7
-  - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +3
+  - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +6
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +4
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +3
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +3

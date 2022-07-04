@@ -6,6 +6,8 @@ https://www.muyiy.cn/blog/
 
 https://www.bilibili.com/video/BV14s411E7qf （高级）     + 2
 
+https://www.bilibili.com/video/BV1GA411x7z1 (Promise)  +1
+
 **ES6新语法** (重复练习) （极其重要）
 
 https://es6.ruanyifeng.com/
@@ -22,7 +24,7 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
 http://nodejs.cn/api/documentation.html
 
-https://www.bilibili.com/video/BV1bs411E7pD  +2
+https://www.bilibili.com/video/BV1bs411E7pD (基础) +2
 
 **React**剖析（每月一练）
 
