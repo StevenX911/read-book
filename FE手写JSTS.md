@@ -67,7 +67,7 @@ TS进阶
 Node进阶
 
 - process
-- thread
+- worker-threads
 - IPC
 - I/O-fs
 - I/O-net
