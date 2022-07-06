@@ -34,7 +34,7 @@
 20. Number之**千分位**: function thousandth(str){}
 21. 实现dom**事件委托**: function delegate(element, eventType, selector, fn) {} ♥️♥️
 22. 实现div**元素拖拽**:  (function drag() {})()
-23. 实现Event-BUS事件模型：event-bus ♥️♥️  【**高级人才要求**】
+23. 实现**Event-BUS**事件模型：event-bus ♥️♥️  【**高级人才要求**】
 24. 实现**发布-订阅**模型：EventEmitter/Event ♥️♥️  【**高级人才要求**】
 25. **排序**算法：    (1) 插入｜(2)希尔｜(3)冒泡｜(4)快速｜(5)选择｜(6)堆排序｜(7)归并 ♥️♥️♥️  +1
 26. DOM树操作：Tree转数组**bfs**:     function bfs(){} ♥️♥️♥️   +1

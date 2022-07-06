@@ -26,6 +26,8 @@ http://nodejs.cn/api/documentation.html
 
 https://www.bilibili.com/video/BV1bs411E7pD (基础) +2
 
+Node b站离线基础课程 +0.34
+
 **React**剖析（每月一练）
 
 https://github.com/7kms/react-illustration-series
