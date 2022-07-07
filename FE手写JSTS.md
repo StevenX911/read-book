@@ -24,15 +24,17 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
 http://nodejs.cn/api/documentation.html
 
-https://www.bilibili.com/video/BV1bs411E7pD (基础) +2
+https://www.bilibili.com/video/BV1bs411E7pD  +2
 
-Node b站离线基础课程 +0.34
+node.js b站离线基础课程 (极其重要)  + 0.41
 
-**React**剖析（每月一练）
+**React**进阶（每月一练）
 
 https://github.com/7kms/react-illustration-series
 
 https://study.163.com/course/courseMain.htm?courseId=1210995818 +1
+
+https://www.bilibili.com/video/BV1e5411L7VV (RN实战) +0.005
 
 JS关键内置对象
 

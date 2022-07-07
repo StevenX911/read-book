@@ -40,8 +40,8 @@ JS库lodash: https://github.com/lodash/lodash
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +8
 - [字符串](https://leetcode.cn/tag/string/problemset/) +7
   - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +6
-- [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +7
-- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +3
+- [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +11
+- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +6
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +3
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/) +2
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/) +2
