@@ -24,9 +24,9 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
 http://nodejs.cn/api/documentation.html
 
-https://www.bilibili.com/video/BV1bs411E7pD  +2
+node.js b站离线基础课程 (极其重要)  + 0.56
 
-node.js b站离线基础课程 (极其重要)  + 0.41
+~~https://www.bilibili.com/video/BV1bs411E7pD  +2~~
 
 **React**进阶（每月一练）
 
