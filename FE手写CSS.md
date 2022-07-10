@@ -32,7 +32,7 @@ https://www.bilibili.com/video/BV1XJ411X7Ud?p=136 （H5） +2
 
 **CSS 动画 (过渡/动画/变形/旋转/缩放) **
 
-https://www.bilibili.com/video/BV1XJ411X7Ud?p=115 +1
+https://www.bilibili.com/video/BV1XJ411X7Ud?p=115 +1.2
 
 **综合项目**练习
 
