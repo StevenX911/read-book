@@ -27,7 +27,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [栈](https://leetcode.cn/tag/stack/problemset/)    +4
 - [队列](https://leetcode.cn/tag/queue/problemset/)   +5
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +5
-- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +5
+- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +6
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +5
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +7
   - 层序遍历
@@ -41,8 +41,8 @@ JS库lodash: https://github.com/lodash/lodash
 - [字符串](https://leetcode.cn/tag/string/problemset/) +7
   - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +6
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +11
-- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +6
-- [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +3
+- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +7
+- [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +6
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/) +2
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/) +2
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】+1

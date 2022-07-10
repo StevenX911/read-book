@@ -12,7 +12,9 @@ https://www.bilibili.com/video/BV1GA411x7z1 (Promise)  +1
 
 https://es6.ruanyifeng.com/
 
-https://study.163.com/course/courseMain.htm?courseId=1210315867  +1.47
+https://study.163.com/course/courseMain.htm?courseId=1210315867  +2
+
+https://www.bilibili.com/video/BV12J41147fC  正则表达式  + 0.1
 
 **TS**语法(每周一练)  
 
@@ -24,11 +26,11 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
 http://nodejs.cn/api/documentation.html
 
-node.js b站离线基础课程 (极其重要)  + 0.56
+node.js b站离线基础课程 (极其重要)  + 1
 
 ~~https://www.bilibili.com/video/BV1bs411E7pD  +2~~
 
-**React**进阶（每月一练）
+**React**进阶（每周一练）
 
 https://github.com/7kms/react-illustration-series
 

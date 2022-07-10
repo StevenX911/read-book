@@ -1,4 +1,10 @@
-设计模式重塑计划（23种，终身学习）
+设计模式重塑计划（23种，每周一练）
+
+
+
+https://www.bilibili.com/video/BV1WK411G7QH +2
+
+https://www.bilibili.com/video/BV11K4y1H79F   +0
 
 
 
@@ -70,4 +76,3 @@
 // 参考3: https://www.bilibili.com/video/BV1WK411G7QH   JS设计模式ES5   <行为型>
 // 参考4: https://www.bilibili.com/video/BV1LW411y7DT  JavaScript设计模式ES5   <创建型>
 // 参考5: http://www.alloyteam.com/2012/10/common-javascript-design-patterns/  腾讯团队ES5
-// 参考6: https://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html    TOM大叔  ES5 <质量一般>
