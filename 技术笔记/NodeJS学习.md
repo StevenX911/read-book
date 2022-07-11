@@ -74,3 +74,17 @@
 egg.js mvc
 
 https://blog.csdn.net/Tyro_java/article/details/105220858
+
+#### Node源码安装步骤
+
+```sh
+1. 下载指定版本源代码
+2. 编译
+3. 安装 (需要sudo)
+4. 修改npm registry (指定国内安装源)
+5. 修改npm prefix (~/.npm-global)
+6. 添加PATH (将~/.npm-global/bin添加至PATH )
+
+# 重新安装时，重复1/2/3步骤，删除~/.npm-global后并重新添加文件夹，检查4/5/6是否正确
+```
+

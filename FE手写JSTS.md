@@ -6,7 +6,7 @@ https://www.muyiy.cn/blog/
 
 https://www.bilibili.com/video/BV14s411E7qf （高级）     +2
 
-https://www.bilibili.com/video/BV1GA411x7z1 (Promise)  +1
+https://www.bilibili.com/video/BV1GA411x7z1  (Promise)  +1
 
 **ES6新语法** (重复练习) （极其重要）
 
@@ -34,9 +34,13 @@ node.js b站离线基础课程 (极其重要)  + 1
 
 https://github.com/7kms/react-illustration-series
 
-https://study.163.com/course/courseMain.htm?courseId=1210995818 +1
+https://www.bilibili.com/video/BV1wy4y1D7JT +1
 
 https://www.bilibili.com/video/BV1e5411L7VV (RN实战) +0.005
+
+**Webpack**打包
+
+https://www.bilibili.com/video/BV1e7411j7T5 +0
 
 JS关键内置对象
 
