@@ -4,7 +4,7 @@ JS与TS(每日一练)
 
 https://www.muyiy.cn/blog/
 
-https://www.bilibili.com/video/BV14s411E7qf （高级）     + 2
+https://www.bilibili.com/video/BV14s411E7qf （高级）     +2
 
 https://www.bilibili.com/video/BV1GA411x7z1 (Promise)  +1
 
@@ -14,7 +14,7 @@ https://es6.ruanyifeng.com/
 
 https://study.163.com/course/courseMain.htm?courseId=1210315867  +2
 
-https://www.bilibili.com/video/BV12J41147fC  正则表达式  + 0.1
+https://www.bilibili.com/video/BV12J41147fC  正则表达式  +0.1
 
 **TS**语法(每周一练)  
 
