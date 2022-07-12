@@ -38,9 +38,9 @@ https://www.bilibili.com/video/BV1wy4y1D7JT +1
 
 https://www.bilibili.com/video/BV1e5411L7VV (RN实战) +0.005
 
-**Webpack**打包
+**Webpack**打包（每月一练）
 
-https://www.bilibili.com/video/BV1e7411j7T5 +0
+https://www.bilibili.com/video/BV1e7411j7T5 +1
 
 JS关键内置对象
 

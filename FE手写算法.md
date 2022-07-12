@@ -43,8 +43,8 @@ JS库lodash: https://github.com/lodash/lodash
 - [字符串](https://leetcode.cn/tag/string/problemset/) +7
   - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +6
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +11
-- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +11
-- [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +6
+- [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +11  
+- [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +9
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/) +2
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/) +2
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】+1
@@ -53,6 +53,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [树状数组](https://leetcode-cn.com/tag/binary-indexed-tree/problemset/) 【高级】+1
 - [线段树](https://leetcode-cn.com/tag/segment-tree/problemset/) 【高级】+1
 - [扫描线](https://leetcode.cn/tag/line-sweep/problemset/)  【高级】 +1
+- [状态压缩](https://leetcode.cn/tag/bitmask/problemset/) 【高级】
 - (后续高级算法暂不研究)
 
 
