@@ -28,20 +28,22 @@ JS库lodash: https://github.com/lodash/lodash
 
 - [栈](https://leetcode.cn/tag/stack/problemset/)    +4
 - [队列](https://leetcode.cn/tag/queue/problemset/)   +5
+- [链表](https://leetcode.cn/tag/linked-list/problemset/) +3
+- [字符串](https://leetcode.cn/tag/string/problemset/) +7
+- [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +4
+- [二叉树](https://leetcode.cn/tag/binary-tree/problemset/) +3
+  - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
+  - AVL
+  - RBTree
 - [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/)  +5
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +6
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +5
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +7
-  - 层序遍历
-- [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +4
-- [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
-  - AVL
-  - [红黑树](红黑树 https://www.bilibili.com/video/BV1r7411n7Pw?p=103)
+- [字典树](https://leetcode.cn/tag/trie/problemset/) N叉树
 - [数学](https://leetcode.cn/tag/math/problemset/) +6
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +6
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +8
-- [字符串](https://leetcode.cn/tag/string/problemset/) +7
-  - [KMP](https://leetcode.cn/tag/string-matching/problemset/) +6
+- [KMP](https://leetcode.cn/tag/string-matching/problemset/) +6
 - [回溯](https://leetcode-cn.com/tag/backtracking/problemset/)  +11
 - [动态规划](https://leetcode-cn.com/tag/dynamic-programming/problemset/) +11  
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +9
