@@ -12,7 +12,7 @@ https://www.bilibili.com/video/BV1GA411x7z1  (Promise)  +1
 
 https://es6.ruanyifeng.com/
 
-https://study.163.com/course/courseMain.htm?courseId=1210315867  +2
+https://www.bilibili.com/video/BV1uK411H7on  +2
 
 https://www.bilibili.com/video/BV12J41147fC  正则表达式  +0.1
 
@@ -22,11 +22,11 @@ https://www.tslang.cn/index.html
 
 https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
-**Node**核心 (每周一练)
+**Node**核心 (重复练习) (极其重要)
 
 http://nodejs.cn/api/documentation.html
 
-node.js b站离线基础课程 (极其重要)  + 1
+node.js b站离线基础课程 (极其重要)  + 1.2.01
 
 ~~https://www.bilibili.com/video/BV1bs411E7pD  +2~~
 
