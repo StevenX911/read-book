@@ -39,7 +39,6 @@ JS库lodash: https://github.com/lodash/lodash
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +6
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +5
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +7
-- [字典树](https://leetcode.cn/tag/trie/problemset/) N叉树
 - [数学](https://leetcode.cn/tag/math/problemset/) +6
 - [前缀和](https://leetcode-cn.com/tag/prefix-sum/problemset/) +6
 - [位运算](https://leetcode.cn/tag/bit-manipulation/problemset/) +8
@@ -49,6 +48,7 @@ JS库lodash: https://github.com/lodash/lodash
 - [贪心](https://leetcode-cn.com/tag/greedy/problemset/) +9
 - [快速选择](https://leetcode-cn.com/tag/quickselect/problemset/) +2
 - [滑动窗口](https://leetcode-cn.com/tag/sliding-window/problemset/) +2
+- [字典树](https://leetcode.cn/tag/trie/problemset/) +1
 - [并查集](https://leetcode-cn.com/tag/union-find/problemset/) 【中级】+1
 - [单调栈](https://leetcode-cn.com/tag/monotonic-stack/problemset/) 【中级】+5
 - [单调队列](https://leetcode-cn.com/tag/monotonic-queue/problemset/)【中级】+2
