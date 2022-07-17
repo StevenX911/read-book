@@ -28,7 +28,7 @@ JS库lodash: https://github.com/lodash/lodash
 
 - [栈](https://leetcode.cn/tag/stack/problemset/)    +4
 - [队列](https://leetcode.cn/tag/queue/problemset/)   +5
-- [链表](https://leetcode.cn/tag/linked-list/problemset/) +3
+- [链表](https://leetcode.cn/tag/linked-list/problemset/) +4
 - [字符串](https://leetcode.cn/tag/string/problemset/) +7
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +4
 - [二叉树](https://leetcode.cn/tag/binary-tree/problemset/) +3
