@@ -6,9 +6,9 @@ CSS **布局**/**选择器**/**定位**/**动画** (每周一练)
 
 \- 文档流(普通流｜ 浮动流 ｜ 定位流）**三大流**
 
-\- 参考：https://www.cnblogs.com/wfblog/p/11479255.html     +2
+\- 参考：https://www.cnblogs.com/wfblog/p/11479255.html     +3
 
-**-盒模型** https://www.bilibili.com/video/BV1XJ411X7Ud?p=44     +2
+**-盒模型** https://www.bilibili.com/video/BV1XJ411X7Ud?p=44  (2h)   +3
 
 **- BFC：**https://www.bilibili.com/video/BV1XJ411X7Ud?p=64   (1h)   +2
 
