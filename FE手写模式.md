@@ -69,10 +69,10 @@ https://www.bilibili.com/video/BV11K4y1H79F   +0
 
 基础教程
 
-// 参考1: http://c.biancheng.net/design_pattern/      ❤️❤️❤️
-// 参考1: https://juejin.cn/post/6844904032826294286  ES6 ❤️❤️❤️
-// 参考1: https://juejin.cn/post/7072175210874535967  ES6 ❤️❤️❤️
-// 参考2: https://www.bilibili.com/video/BV11K4y1H79F     2022-web前端-js设计模式  <全部>
-// 参考3: https://www.bilibili.com/video/BV1WK411G7QH   JS设计模式ES5   <行为型>
-// 参考4: https://www.bilibili.com/video/BV1LW411y7DT  JavaScript设计模式ES5   <创建型>
-// 参考5: http://www.alloyteam.com/2012/10/common-javascript-design-patterns/  腾讯团队ES5
+- 参考1: http://c.biancheng.net/design_pattern/      ❤️❤️❤️
+- 参考1: https://juejin.cn/post/6844904032826294286  ES6 ❤️❤️❤️
+- 参考1: https://juejin.cn/post/7072175210874535967  ES6 ❤️❤️❤️
+- 参考2: https://www.bilibili.com/video/BV11K4y1H79F     2022-web前端-js设计模式  <全部>
+- 参考3: https://www.bilibili.com/video/BV1WK411G7QH   JS设计模式ES5   <行为型>
+- 参考4: https://www.bilibili.com/video/BV1LW411y7DT  JavaScript设计模式ES5   <创建型>
+- 参考5: http://www.alloyteam.com/2012/10/common-javascript-design-patterns/  腾讯团队ES5
