@@ -6,9 +6,6 @@
 
 JS数据结构：https://github.com/datastructures-js
 
-JS库lodash: https://github.com/lodash/lodash
-
-
 
 数据结构与算法（每日练习）
 
