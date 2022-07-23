@@ -47,7 +47,7 @@ https://www.bilibili.com/video/BV1e7411j7T5 +1
 
 https://www.bilibili.com/video/BV1bJ411Q78c
 
-**Web GL**知识储备(突击练习)
+**WebGL**知识储备(突击练习)
 
 canvas https://www.bilibili.com/video/BV1zv411J7pf
 
