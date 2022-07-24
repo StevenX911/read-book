@@ -26,7 +26,7 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2   +1.11
 
 http://nodejs.cn/api/documentation.html
 
-node.js b站离线基础课程 (极其重要)  + 1.2.03
+node.js b站离线基础课程 (极其重要)  + 1.2.05
 
 ~~https://www.bilibili.com/video/BV1bs411E7pD  +2~~
 
@@ -43,7 +43,7 @@ https://www.bilibili.com/video/BV1e5411L7VV (RN实战) +0.005
 https://www.bilibili.com/video/BV1e7411j7T5 +1
 
 
-**Web RTC**知识储备(突击练习)
+**WebRTC**知识储备(突击练习)
 
 https://www.bilibili.com/video/BV1bJ411Q78c
 
@@ -57,13 +57,13 @@ webgl https://www.bilibili.com/video/BV1cr4y1n7kA/
 
 JS关键内置对象
 
-- [Object](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object)
-- [Function](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Function)
-- [String](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String)
-- [Array](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array)/ArrayLike
-- [Map](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Map)/[Set](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Set)
-- [Proxy](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Proxy)/[Reflect](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Reflect)
-- [Math](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Math)
+- Object
+- Function
+- String
+- Array/ArrayLike
+- Map/Set
+- Proxy/Reflect
+- Math
 
 JS核心
 

@@ -1,3 +1,5 @@
+## 数据结构与算法
+
 他山之石1：https://segmentfault.com/a/1190000020122791
 
 他山之石2：https://programmercarl.com/
@@ -14,7 +16,6 @@ JS数据结构：https://github.com/datastructures-js
 进阶： https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
 
 动归：https://space.bilibili.com/490734375/channel/seriesdetail?sid=2203296&ctype=0
-
 
 
 每个专题刷两遍，一遍c语言，一遍js+c语言
@@ -55,9 +56,7 @@ JS数据结构：https://github.com/datastructures-js
 - [状态压缩](https://leetcode.cn/tag/bitmask/problemset/) 【高级】
 - (后续高级算法暂不研究)
 
-
-
-常用数据结构（重复应用，直到完全熟练）
+#### 常用数据结构（重复应用，直到完全熟练）
 
 - 数组
 - 链表
@@ -87,15 +86,13 @@ JS数据结构：https://github.com/datastructures-js
   - Set
   - Map
 
-
-
-**并查集**   并查集算法，主要是解决图论中「动态连通性」问题的。
+#### **并查集**   并查集算法，主要是解决图论中「动态连通性」问题的。
 
 - 知识准备：https://leetcode-cn.com/leetbook/read/graph/r3sizg/
 - 知识博客：https://zhuanlan.zhihu.com/p/98406740
 - 知识博客：https://zhuanlan.zhihu.com/p/98409057
 
-**uthash.h**的使用
+#### **uthash.h**的使用
 
 - https://zhuanlan.zhihu.com/p/450926742   C学习：uthash使用小结
 - https://zhuanlan.zhihu.com/p/340692819  C语言哈希表uthash的使用方法详解

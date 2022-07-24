@@ -4,8 +4,6 @@
 
 学习方法：按标记学习，每天复习一个，重复练习
 
-
-
 1. 模拟实现**apply**： Function.prototype.myapply = function (context, arr) {} ♥️♥️ ➕1
 2. 模拟实现**call**:    Function.prototype.mycall = function mycall(context) {} ♥️♥️ ➕1
 3. 模拟实现**bind**:   Function.prototype.mybind = function (context) {} ➕1
