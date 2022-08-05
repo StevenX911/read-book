@@ -22,12 +22,12 @@ JS 数据结构：https://github.com/datastructures-js
 
 **算法与数据结构弱项** (每日练习 2 专题 4 ～ 6 道题，直到完全熟练)
 
-- [栈](https://leetcode.cn/tag/stack/problemset/) +4
-- [队列](https://leetcode.cn/tag/queue/problemset/) +5
-- [链表](https://leetcode.cn/tag/linked-list/problemset/) +4
+- [栈](https://leetcode.cn/tag/stack/problemset/) +5
+- [队列](https://leetcode.cn/tag/queue/problemset/) +6
+- [链表](https://leetcode.cn/tag/linked-list/problemset/) +5
 - [字符串](https://leetcode.cn/tag/string/problemset/) +7
 - [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +4
-- [二叉树](https://leetcode.cn/tag/binary-tree/problemset/) +4
+- [二叉树](https://leetcode.cn/tag/binary-tree/problemset/) +5
   - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
   - AVL
   - RBTree

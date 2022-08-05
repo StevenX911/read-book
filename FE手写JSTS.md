@@ -26,7 +26,7 @@ https://www.bilibili.com/video/BV1Xy4y1v7S2 +1.11
 
 http://nodejs.cn/api/documentation.html
 
-node.js b 站离线基础课程 (极其重要) + 1.35
+node.js b 站离线基础课程 (极其重要) + 1.37
 
 ~~https://www.bilibili.com/video/BV1bs411E7pD +2~~
 
