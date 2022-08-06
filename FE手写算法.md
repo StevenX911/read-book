@@ -26,12 +26,12 @@ JS 数据结构：https://github.com/datastructures-js
 - [队列](https://leetcode.cn/tag/queue/problemset/) +6
 - [链表](https://leetcode.cn/tag/linked-list/problemset/) +5
 - [字符串](https://leetcode.cn/tag/string/problemset/) +7
-- [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +4
+- [堆-优先队列](https://leetcode-cn.com/tag/heap-priority-queue/problemset/) +5
 - [二叉树](https://leetcode.cn/tag/binary-tree/problemset/) +5
   - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
   - AVL
   - RBTree
-- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/) +5
+- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/) +6
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +6
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +5
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +7

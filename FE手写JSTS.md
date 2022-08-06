@@ -36,6 +36,8 @@ https://github.com/7kms/react-illustration-series
 
 https://www.bilibili.com/video/BV1wy4y1D7JT +1
 
+https://pomb.us/build-your-own-react/ +1
+
 https://www.bilibili.com/video/BV1e5411L7VV (RN 实战) +0.005
 
 **Webpack**打包（每月一练）
