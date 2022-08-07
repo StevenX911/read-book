@@ -31,8 +31,8 @@ JS 数据结构：https://github.com/datastructures-js
   - [BST](https://leetcode.cn/tag/binary-search-tree/problemset/)【中级】+13
   - AVL
   - RBTree
-- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/) +6
-- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +6
+- [二分查找](https://leetcode-cn.com/tag/binary-search/problemset/) +8
+- [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +9
 - [DFS](https://leetcode-cn.com/tag/depth-first-search/problemset/) +5
 - [BFS](https://leetcode-cn.com/tag/breadth-first-search/problemset/) +7
 - [数学](https://leetcode.cn/tag/math/problemset/) +6
