@@ -1,0 +1,29 @@
+## 前端工程化
+
+**Node**核心 (重复练习) (极其重要)
+
+node.js b 站离线基础课程 (极其重要) + 1.45
+
+**React**进阶（每周一练）
+
+https://www.bilibili.com/video/BV1wy4y1D7JT +1
+
+https://pomb.us/build-your-own-react/ +1
+
+**Webpack**打包（每月一练）
+
+https://www.bilibili.com/video/BV14T4y1z7sw +1
+
+**WebRTC**知识储备(突击练习)
+
+https://www.bilibili.com/video/BV1bJ411Q78c +1
+
+**WebGL**知识储备(突击练习)
+
+canvas https://www.bilibili.com/video/BV1zv411J7pf
+
+svg https://www.bilibili.com/video/BV1Pt411y7V6
+
+webgl https://www.bilibili.com/video/BV1cr4y1n7kA/
+
+threejs https://www.bilibili.com/video/BV1s4411c7RD +1
