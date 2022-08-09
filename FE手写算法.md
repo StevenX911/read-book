@@ -1,20 +1,10 @@
 ## 数据结构与算法
 
-他山之石 1：https://segmentfault.com/a/1190000020122791
-
-他山之石 2：https://programmercarl.com/
-
-他山之石 3: https://oi-wiki.org/ds/
-
-JS 数据结构：https://github.com/datastructures-js
-
 数据结构与算法（每日练习）
 
-基础： https://www.bilibili.com/video/BV1b7411N798
-
-进阶： https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
-
-动归：https://space.bilibili.com/490734375/channel/seriesdetail?sid=2203296&ctype=0
+- 基础： https://www.bilibili.com/video/BV1b7411N798
+- 进阶： https://space.bilibili.com/420364285/favlist?fid=1461642285&ftype=create
+- 动归：https://space.bilibili.com/490734375/channel/seriesdetail?sid=2203296&ctype=0
 
 每个专题刷两遍，一遍 c 语言，一遍 js+c 语言
 
@@ -30,7 +20,7 @@ JS 数据结构：https://github.com/datastructures-js
 - [二叉树](https://leetcode.cn/tag/binary-tree/problemset/) +5
 - [二分查找](https://leetcode.cn/tag/binary-search/problemset/) +8
 - [双指针](https://leetcode.cn/tag/two-pointers/problemset/) +9
-- [DFS](https://leetcode.cn/tag/depth-first-search/problemset/) +5
+- [DFS](https://leetcode.cn/tag/depth-first-search/problemset/) +6
 - [BFS](https://leetcode.cn/tag/breadth-first-search/problemset/) +7
 - [数学](https://leetcode.cn/tag/math/problemset/) +6
 - [前缀和](https://leetcode.cn/tag/prefix-sum/problemset/) +6
@@ -93,3 +83,10 @@ JS 数据结构：https://github.com/datastructures-js
 - https://zhuanlan.zhihu.com/p/340692819 C 语言哈希表 uthash 的使用方法详解
 - https://leetcode.cn/circle/article/z5s9vU/ leetcode uthash 使用方法
 - https://www.nowcoder.com/discuss/678800 比较详细
+
+#### 其他参考
+
+- 他山之石 1：https://segmentfault.com/a/1190000020122791
+- 他山之石 2：https://programmercarl.com/
+- 他山之石 3: https://oi-wiki.org/ds/
+- JS 数据结构：https://github.com/datastructures-js
