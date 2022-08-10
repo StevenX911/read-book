@@ -44,7 +44,7 @@
 
 > 装饰器、迭代器、原型在部分语言设计层面已支持，如 JS/TS 等
 
-#### 基础教程
+#### 参考教程
 
 - 参考 1: http://c.biancheng.net/design_pattern/ ❤️❤️❤️
 - 参考 1: https://juejin.cn/post/6844904032826294286 ES6 ❤️❤️❤️

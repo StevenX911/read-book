@@ -2,7 +2,7 @@
 
 **Node**核心 (重复练习) (极其重要)
 
-node.js b 站离线基础课程 (极其重要) + 1.50
+node.js b 站离线基础课程 (极其重要) + 1.53
 
 **React**进阶（每周一练）
 
@@ -12,7 +12,9 @@ https://pomb.us/build-your-own-react/ +1
 
 **Webpack**打包（每月一练）
 
-https://www.bilibili.com/video/BV14T4y1z7sw +1
+开发使用：https://www.bilibili.com/video/BV14T4y1z7sw +1
+
+源码阅读：https://www.bilibili.com/video/BV12L411t7Pr
 
 **WebRTC**知识储备(突击练习)
 
