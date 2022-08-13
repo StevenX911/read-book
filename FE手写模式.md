@@ -1,9 +1,9 @@
 ## 设计模式重塑计划（23 种，每周一练）
 
 - 学习目的：**看懂别人的源码设计，提交 commit，并运用在自己的项目中**
-- 学习方法：按标记学习，每次学完一个标记，重复 100+次
+- 学习方法：按标记学习，每次学完一个标记，重复 10+次
 - https://www.bilibili.com/video/BV1WK411G7QH +2 +0.4+0.5
-- https://www.bilibili.com/video/BV11K4y1H79F +0
+- https://www.bilibili.com/video/BV1G4411c7N4 +0.006
 
 #### 设计模式之 SOLID 原则
 
