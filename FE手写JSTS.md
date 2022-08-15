@@ -2,19 +2,18 @@ JS 与 TS(每日一练)
 
 **ES5 核心**： (重复练习) （极其重要）
 
-https://www.bilibili.com/video/BV14s411E7qf （高级进阶） +2
-
-https://www.bilibili.com/video/BV1GA411x7z1 (Promise) +1
+- https://www.bilibili.com/video/BV14s411E7qf （高级进阶） +2
+- https://www.bilibili.com/video/BV1GA411x7z1 (Promise) +1
 
 **ES6 新语法** (重复练习) （极其重要）
 
-https://www.bilibili.com/video/BV1uK411H7on +2
+- https://www.bilibili.com/video/BV1uK411H7on +2
+- https://www.bilibili.com/video/BV12J41147fC 正则表达式 +0.1
 
-https://www.bilibili.com/video/BV12J41147fC 正则表达式 +0.1
+**TS 语法**(每周一练)
 
-**TS**语法(每周一练)
-
-https://www.bilibili.com/video/BV1Xy4y1v7S2 +1.11
+- 初级: https://www.bilibili.com/video/BV1Xy4y1v7S2 (1h) +1.11
+- 高级: https://www.bilibili.com/video/BV1RF411T7zu (1h) +0.03
 
 **JS 关键内置对象**
 
