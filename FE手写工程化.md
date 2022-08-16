@@ -1,26 +1,26 @@
 ## 前端工程化
 
-**Node**核心 (重复练习) (极其重要)
+#### Node 核心 (重复练习) (极其重要)
 
-node.js b 站离线基础课程 (极其重要) + 1.80
+node.js b 站离线基础课程 (极其重要) + 2
 
-**React**进阶（每周一练）
+#### React 进阶（每周一练）
 
 https://www.bilibili.com/video/BV1wy4y1D7JT +1 (15 ～ 16，27 ～ 31，124 ～ 126)
 
 https://pomb.us/build-your-own-react/ +1
 
-**Webpack**打包（每月一练）
+#### Webpack 打包（每月一练）
 
 开发使用：https://www.bilibili.com/video/BV14T4y1z7sw +1
 
 源码阅读：https://www.bilibili.com/video/BV12L411t7Pr
 
-**WebRTC**知识储备(突击练习)
+#### WebRTC 知识储备(突击练习)
 
 https://www.bilibili.com/video/BV1bJ411Q78c +1
 
-**WebGL**知识储备(突击练习)
+#### WebGL 知识储备(突击练习)
 
 canvas https://www.bilibili.com/video/BV1zv411J7pf
 
