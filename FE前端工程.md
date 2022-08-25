@@ -6,7 +6,9 @@ node.js b 站离线基础课程 (极其重要) + 2
 
 #### React 进阶（每周一练）
 
-https://www.bilibili.com/video/BV1wy4y1D7JT +1 (15 ～ 16，27 ～ 31(refs)，37 ~ 47(生命周期), 116 ～ 126(Hooks))
+https://www.bilibili.com/video/BV1wy4y1D7JT +1
+
+(15 ～ 16(this)，27 ～ 31(refs)，37 ~ 47(生命周期), 116 ～ 126(Hooks+Extesions), 127 ~ 141(RouterV6))
 
 https://pomb.us/build-your-own-react/ +1
 
@@ -18,7 +20,9 @@ https://pomb.us/build-your-own-react/ +1
 
 #### WebRTC 知识储备(突击练习)
 
-https://www.bilibili.com/video/BV1bJ411Q78c +1.13
+https://www.bilibili.com/video/BV1VK4y1N7EN +0
+
+https://www.bilibili.com/video/BV1bJ411Q78c +1.13(只看前半部分)
 
 #### WebGL 知识储备(突击练习)
 
