@@ -18,6 +18,12 @@ https://pomb.us/build-your-own-react/ +1
 
 源码阅读：https://www.bilibili.com/video/BV12L411t7Pr
 
+#### WebSocket
+
+介绍：https://www.bilibili.com/video/BV1uP4y1b7Tn
+
+实战：https://www.bilibili.com/video/BV1r54y1D72U
+
 #### WebRTC 知识储备(突击练习)
 
 https://www.bilibili.com/video/BV1VK4y1N7EN +0
