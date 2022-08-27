@@ -2,15 +2,17 @@
 
 #### Node 核心 (重复练习) (极其重要)
 
-node.js b 站离线基础课程 (极其重要) + 2
+node.js b 站 拉勾教育 离线基础课程 (极其重要) + 2
 
 #### React 进阶（每周一练）
 
-https://www.bilibili.com/video/BV1wy4y1D7JT +1
+React： https://www.bilibili.com/video/BV1wy4y1D7JT +1
 
 (15 ～ 16(this)，27 ～ 31(refs)，37 ~ 47(生命周期), 116 ～ 126(Hooks+Extesions), 127 ~ 141(RouterV6))
 
-https://pomb.us/build-your-own-react/ +1
+React-redux：https://www.bilibili.com/video/BV1oE411V7RW +0
+
+Redux-saga: https://www.bilibili.com/video/BV1aK411L7Ya +0
 
 #### Webpack 打包（每月一练）
 
@@ -18,19 +20,21 @@ https://pomb.us/build-your-own-react/ +1
 
 源码阅读：https://www.bilibili.com/video/BV12L411t7Pr
 
-#### WebSocket
+#### WebSocket（每周一练）
 
 介绍：https://www.bilibili.com/video/BV1uP4y1b7Tn
 
 实战：https://www.bilibili.com/video/BV1r54y1D72U
 
-#### WebRTC 知识储备(突击练习)
-
-https://www.bilibili.com/video/BV1VK4y1N7EN +0
+#### WebRTC 知识储备(突击练习, 掌握大概即可)
 
 https://www.bilibili.com/video/BV1bJ411Q78c +1.13(只看前半部分)
 
-#### WebGL 知识储备(突击练习)
+https://www.bilibili.com/video/BV1VK4y1N7EN +0.8
+
+https://www.bilibili.com/video/BV1fb4y1d7JU +0.5
+
+#### WebGL 知识储备(突击练习，掌握大概即可)
 
 canvas https://www.bilibili.com/video/BV1zv411J7pf
 

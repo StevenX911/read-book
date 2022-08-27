@@ -12,7 +12,7 @@
 
 - https://study.163.com/course/courseMain.htm?courseId=1003205055
 
-### 操作系统
+## 操作系统
 
 #### 系统基础 （2017）(重复练习) （极其重要）+ 2.06
 
@@ -30,14 +30,14 @@
 
 - https://www.bilibili.com/video/BV1iJ411S7UA
 
-### 项目实践
+## 项目实践
 
 #### 项目练习（C/C++）
 
 - https://github.com/progschj/ThreadPool
 - https://github.com/mayerui/sudoku
 
-### 深度挖掘
+## 深度挖掘
 
 #### C 语言深度解析（兴趣选学）+ 0.14
 
