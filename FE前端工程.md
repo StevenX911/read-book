@@ -22,9 +22,11 @@ Redux-saga: https://www.bilibili.com/video/BV1aK411L7Ya +0
 
 #### WebSocket（每周一练）
 
-介绍：https://www.bilibili.com/video/BV1uP4y1b7Tn
+MDN：https://developer.mozilla.org/zh-CN/docs/Web/API/WebSocket
 
-实战：https://www.bilibili.com/video/BV1r54y1D72U
+介绍：https://www.bilibili.com/video/BV1uP4y1b7Tn (讲的不错，由浅入深) +1
+
+实战：https://www.bilibili.com/video/BV1r54y1D72U (后端 JAVA)+0.1
 
 #### WebRTC 知识储备(突击练习, 掌握大概即可)
 

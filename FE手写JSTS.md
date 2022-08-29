@@ -15,6 +15,11 @@
 - 初级: https://www.bilibili.com/video/BV1Xy4y1v7S2 (1h) +1.11
 - 高级: https://www.bilibili.com/video/BV1RF411T7zu (1h) +0.03
 
+**Clean Code Javascript**
+
+- CN: https://github.com/beginor/clean-code-javascript +1
+- EN: https://github.com/ryanmcdermott/clean-code-javascript
+
 **JS 关键内置对象**
 
 - Object
@@ -54,3 +59,5 @@
 - IPC
 - I/O-fs
 - I/O-net
+- events
+- hooks
