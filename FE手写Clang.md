@@ -22,10 +22,6 @@
 
 - https://study.163.com/course/courseMain.htm?courseId=1004653005
 
-#### 系统编程（2018）(以 2017 版学习为主)
-
-- https://www.bilibili.com/video/BV1KE411q7ee
-
 #### 网络编程（2018） （重复练习）（极其重要）+1（多路 I/O： 53 epoll: 72 ～ 86）
 
 - https://www.bilibili.com/video/BV1iJ411S7UA
@@ -36,9 +32,3 @@
 
 - https://github.com/progschj/ThreadPool
 - https://github.com/mayerui/sudoku
-
-## 深度挖掘
-
-#### C 语言深度解析（兴趣选学）+ 0.14
-
-- https://www.bilibili.com/video/BV1UZ4y1o7Nm

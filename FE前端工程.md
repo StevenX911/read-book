@@ -14,12 +14,6 @@ React-redux：https://www.bilibili.com/video/BV1oE411V7RW +0
 
 Redux-saga: https://www.bilibili.com/video/BV1aK411L7Ya +0
 
-#### Webpack 打包（每月一练）
-
-开发使用：https://www.bilibili.com/video/BV14T4y1z7sw +1
-
-源码阅读：https://www.bilibili.com/video/BV12L411t7Pr
-
 #### WebSocket（每周一练）
 
 MDN：https://developer.mozilla.org/zh-CN/docs/Web/API/WebSocket
@@ -27,6 +21,17 @@ MDN：https://developer.mozilla.org/zh-CN/docs/Web/API/WebSocket
 介绍：https://www.bilibili.com/video/BV1uP4y1b7Tn (讲的不错，由浅入深) +1
 
 实战：https://www.bilibili.com/video/BV1r54y1D72U (后端 JAVA)+0.1
+
+#### Webpack 打包（每月一练）
+
+开发使用：https://www.bilibili.com/video/BV14T4y1z7sw +1
+
+源码阅读：https://www.bilibili.com/video/BV12L411t7Pr
+
+#### GraphQL 知识储备
+
+- 入门1: https://www.bilibili.com/video/BV1fb4y117ya
+- 入门2: https://www.bilibili.com/video/BV1EE411e7zB +0.3
 
 #### WebRTC 知识储备(突击练习, 掌握大概即可)
 

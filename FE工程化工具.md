@@ -18,7 +18,12 @@ https://study.163.com/course/courseMain.htm?courseId=1004178077 +1.12 (重点: 1
 
 #### VS-Code + editorconfig + eslint + prettier (用熟)
 
-- vs-code
 - editorconfig: https://editorconfig.org/
-- eslint:
-- prettier:
+- eslint: https://eslint.org/
+- prettier: https://prettier.io/
+- 三者配合不容易，需要多炼
+
+#### VS-Code Debug
+
+- node-debug: https://code.visualstudio.com/docs/nodejs/nodejs-debugging
+- js-debug: https://code.visualstudio.com/docs/nodejs/browser-debugging
