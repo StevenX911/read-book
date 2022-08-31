@@ -1,13 +1,5 @@
 # 工程化工具
 
-#### Shell
-
-https://www.bilibili.com/video/BV1hW41167NW +1.12
-
-#### Python
-
-https://www.bilibili.com/video/BV1hW41197sB + 0.18
-
 #### Charles
 
 https://study.163.com/course/courseMain.htm?courseId=1210073037 +2
@@ -21,9 +13,17 @@ https://study.163.com/course/courseMain.htm?courseId=1004178077 +1.12 (重点: 1
 - editorconfig: https://editorconfig.org/
 - eslint: https://eslint.org/
 - prettier: https://prettier.io/
-- 三者配合不容易，需要多炼
+- 三者配合需要磨合，需要多炼
 
 #### VS-Code Debug
 
 - node-debug: https://code.visualstudio.com/docs/nodejs/nodejs-debugging
-- js-debug: https://code.visualstudio.com/docs/nodejs/browser-debugging
+- browser-debug: https://code.visualstudio.com/docs/nodejs/browser-debugging
+- node-addon-debug: https://www.tripfe.cn/node-js-four-postures-of-source-code-debugging/
+#### Shell
+
+https://www.bilibili.com/video/BV1hW41167NW +1.12
+
+#### Python
+
+https://www.bilibili.com/video/BV1hW41197sB + 0.18
