@@ -9,6 +9,7 @@
 
 - https://www.bilibili.com/video/BV1uK411H7on 基本语法 +2
 - https://www.bilibili.com/video/BV12J41147fC 正则表达式 +0.1
+- https://es6.ruanyifeng.com/ +1
 
 **TS 语法**(每周一练)
 

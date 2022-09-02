@@ -4,7 +4,7 @@
   "description": "**长期主义者的胜利**",
   "main": "index.js",
   "scripts": {
-    "test": "echo 123",
+    "test": "echo 'good job ^_^'",
     "release": "standard-version"
   },
   "repository": {
