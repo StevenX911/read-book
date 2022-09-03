@@ -3,11 +3,13 @@
 **ES5 核心**： (重复练习) （极其重要）
 
 - https://www.bilibili.com/video/BV14s411E7qf （高级进阶） +2
-- https://www.bilibili.com/video/BV1GA411x7z1 (Promise) +1
+- call/apply/bind/curry/this/debounce/throttle
+
 
 **ES6 新语法** (重复练习) （极其重要）
 
 - https://www.bilibili.com/video/BV1uK411H7on 基本语法 +2
+- https://www.bilibili.com/video/BV1GA411x7z1 (Promise) +1
 - https://www.bilibili.com/video/BV12J41147fC 正则表达式 +0.1
 - https://es6.ruanyifeng.com/ +1
 

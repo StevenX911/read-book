@@ -4,10 +4,6 @@
 
 - node.js b 站 拉勾教育 离线基础课程 (极其重要) + 2
 
-- 字节Node： https://tech.bytedance.net/videos/set/7000198003323568165
-
-- Node调试： https://tech.bytedance.net/videos/set/6897928717734477831/
-
 - 这部分要操作系统/网络通信的基础能力(极其重要， 参见Clang > 操作系统)
 
 #### React 进阶（核心，每周一练）
