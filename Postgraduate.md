@@ -114,7 +114,6 @@ Because I like to solve problems with computer technology. I hope to receive sys
 https://yjszs.ecnu.edu.cn/system/sszszy_detail.asp?zydm=085400&zsnd=2022&yxdm=135
 
 - [贺樑](https://faculty.ecnu.edu.cn/_s16/hl2/main.psp)
-- [全红艳](https://faculty.ecnu.edu.cn/_s16/qhy/main.psp)
 - [徐飞](https://faculty.ecnu.edu.cn/_s16/xf2/main.psp)
 - [张伟](https://faculty.ecnu.edu.cn/_s16/zw2_6443/main.psp)
 - [石亮](https://faculty.ecnu.edu.cn/_s16/sl2_13905/main.psp)

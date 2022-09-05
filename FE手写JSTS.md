@@ -2,8 +2,9 @@
 
 **ES5 核心**： (重复练习) （极其重要）
 
+- https://www.muyiy.cn/blog/ (高级进阶) +1
 - https://www.bilibili.com/video/BV14s411E7qf （高级进阶） +2
-- call/apply/bind/curry/this/debounce/throttle
+- call/apply/bind/this/deepcopy/curry/debounce/throttle + 0.3
 
 
 **ES6 新语法** (重复练习) （极其重要）
