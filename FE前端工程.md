@@ -8,18 +8,14 @@
 
 #### React 进阶（核心，每周一练）
 
-- React： https://www.bilibili.com/video/BV1wy4y1D7JT +1
-
-- (stat(), this(15 ～ 16), props，refs(27 ～ 31)，lifecycle(37 ~ 47), routerV5(), hooks(116 ～ 126), routerV6(127 ~ 141))
-
+- React基础： https://www.bilibili.com/video/BV1wy4y1D7JT +1
+- React源码：https://www.bilibili.com/video/BV1wF411e7Do +1
 - React-redux：https://www.bilibili.com/video/BV1oE411V7RW +0
-
 - Redux-saga: https://www.bilibili.com/video/BV1aK411L7Ya +0
 
 #### Webpack 打包（核心，每周一练）
 
 - 开发使用：https://www.bilibili.com/video/BV14T4y1z7sw +1
-
 - 源码阅读：https://www.bilibili.com/video/BV12L411t7Pr +0
 
 #### WebSocket（每周一练）
