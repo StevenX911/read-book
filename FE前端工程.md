@@ -4,12 +4,13 @@
 
 - node.js b 站 拉勾教育 离线基础课程 (极其重要) + 2
 
-- 这部分要操作系统/网络通信的基础能力(极其重要， 参见Clang > 操作系统)
+- 这部分要操作系统/网络通信的基础能力(极其重要， 参见Clang > Linux系统编程 + 网络编程)
 
 #### React 进阶（核心，每周一练）
 
 - React基础： https://www.bilibili.com/video/BV1wy4y1D7JT +1
 - React源码：https://www.bilibili.com/video/BV1wF411e7Do +1
+- React揭秘：https://zhuanlan.zhihu.com/p/352407206 文字
 - React-redux：https://www.bilibili.com/video/BV1oE411V7RW +0
 - Redux-saga: https://www.bilibili.com/video/BV1aK411L7Ya +0
 
