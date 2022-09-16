@@ -3,3 +3,4 @@
 - Node进阶： https://tech.bytedance.net/videos/set/7000198003323568165
 - Node调试： https://tech.bytedance.net/videos/set/6897928717734477831/
 - RTC网络进阶 https://tech.bytedance.net/videos/set/7072914241447002120
+- 如何开发一个优秀的前端 SDK:https://tech.bytedance.net/articles/7096749735414857742

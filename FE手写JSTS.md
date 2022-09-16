@@ -4,7 +4,8 @@
 
 - https://www.muyiy.cn/blog/ (高级进阶) +1
 - https://www.bilibili.com/video/BV14s411E7qf （高级进阶） +2
-- this/new/create/作用域/闭包/prototype     +0.2
+- this/new/create/原型/原型链/instanceof/typeof     +0.2
+- 变量提升/函数提升/执行上下文/作用域/作用域链/闭包/对象继承 +1
 - call/apply/bind/deepcopy/curry/debounce/throttle + 0.5
 
 **ES6 新语法** (重复练习) （极其重要）
@@ -40,7 +41,7 @@
 - 执行上下文及其栈
 - 作用域与作用域链
 - 闭包
-- this
+- 对象继承
 
 **JS 应用**
 
