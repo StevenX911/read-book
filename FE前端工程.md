@@ -9,7 +9,8 @@
 #### React 进阶（核心，每周一练）
 
 - React基础： https://www.bilibili.com/video/BV1wy4y1D7JT +1
-- React17手写：https://www.bilibili.com/video/BV1UX4y1V78x/ +2
+- React17手写：https://www.bilibili.com/video/BV1UX4y1V78x/ 阅读+2  手写+1
+- React17手写2: https://www.bilibili.com/video/BV1FZ4y1U7uS/ 阅读+1
 - React源码：https://www.bilibili.com/video/BV1wF411e7Do +1
 - React揭秘：https://zhuanlan.zhihu.com/p/352407206 文字(开始)
 - React-redux：https://www.bilibili.com/video/BV1oE411V7RW +0
