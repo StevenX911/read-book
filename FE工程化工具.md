@@ -18,7 +18,7 @@ https://www.bilibili.com/video/BV1gr4y1U7CY
 - editorconfig: https://editorconfig.org/
 - eslint: https://eslint.org/
 - prettier: https://prettier.io/
-- 三者配合需要磨合，需要多炼
+- 三者配合需要磨合，需要多练习
 
 #### VS-Code Debug
 
