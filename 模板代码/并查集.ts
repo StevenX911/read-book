@@ -1,7 +1,7 @@
 class UnionFind {
     total: number; // 数据规模，根据题意设定
     parent: number[]; // 保存并查集
-    size: number[]; // 并查集分量的大小
+    size: number[]; // 并查集分量的大小（秩）
     count: number; // 非连通分量的个数
     constructor(total) {
         this.total = total;
@@ -13,8 +13,8 @@ class UnionFind {
     init() {
         this.count = this.total;
         for (let i = 0; i < this.total; i++) {
-            this.parent[i] = i;
-            this.size[i] = 1;
+            this.parent[i] = i; // 初始时根节点都是自己
+            this.size[i] = 1; // 初始时大小为1
         }
     }
 
