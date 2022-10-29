@@ -19,7 +19,7 @@ class SegNode {
     }
 }
 
-// 建树
+// 建树 O(n)
 function build(left: number, right: number): SegNode {
     const node = new SegNode(left, right);
     if (left == right) return node;
