@@ -78,6 +78,7 @@ https://blog.csdn.net/Tyro_java/article/details/105220858
 #### Node源码安装步骤
 
 ```sh
+# 不折腾了，直接用nvm吧
 1. 下载指定版本源代码
 2. 编译
 3. 安装 (需要sudo)
