@@ -33,3 +33,24 @@ https://2020.stateofjs.com/en-us/
 ##### mac-windows最快传送文件
 
 https://www.zhihu.com/question/383408918
+
+#### 翻个墙
+
+```json
+// ss-local.config
+{
+  "server_port" : 80,
+  "method" : "aes-256-cfb",
+  "password" : "********",
+  "local_address" : "127.0.0.1",
+  "timeout" : 60,
+  "plugin" : "/Users/admin/Library/Application Support/ShadowsocksX-NG/simple-obfs/obfs-local",
+  "plugin_opts" : "obfs=http;obfs-host=www.2bsite.com",
+  "local_port" : 1086,
+  "server" : "www.2bsite.com"
+}
+
+```
+```shell
+cd ~/Library/Application\ Support/ShadowsocksX-NG/ && sudo ./ss-local/ss-local -c ss-local-config.bak.json
+```
