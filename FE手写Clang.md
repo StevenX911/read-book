@@ -25,10 +25,3 @@
 #### 网络编程（2018） （重复练习）（极其重要）+1（多路 I/O： 53 epoll: 72 ～ 86）
 
 - https://www.bilibili.com/video/BV1iJ411S7UA
-
-## 项目实践
-
-#### 项目练习（C/C++）
-
-- https://github.com/progschj/ThreadPool
-- https://github.com/mayerui/sudoku
