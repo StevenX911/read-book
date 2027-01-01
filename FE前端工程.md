@@ -20,6 +20,7 @@
 
 - 开发使用：https://www.bilibili.com/video/BV14T4y1z7sw +1
 - 源码阅读：https://www.bilibili.com/video/BV12L411t7Pr +0
+- 常见面试题：https://cloud.tencent.com/developer/article/1923491
 
 #### WebSocket（每周一练）
 

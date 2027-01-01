@@ -219,8 +219,8 @@ AttributeError: /usr/lib/x86_64-Linux-gnu/libcrypto.so.1.1: undefined symbol: EV
 * 用vim打开文件：vim /usr/local/lib/python2.7/dist-packages/shadowsocks/crypto/openssl.py (该路径请根据自己的系统情况自行修改，如果不知道该文件在哪里的话，可以使用find命令查找文件位置)
 * 跳转到52行（shadowsocks2.8.2版本，其他版本搜索一下cleanup）
 * 进入编辑模式
-* 将第52行libcrypto.EVP_CIPHER_CTX_cleanup.argtypes = (c_void_p,)  改为libcrypto.EVP_CIPHER_CTX_reset.argtypes = (c_void_p,)
-* 再次搜索cleanup（全文件共2处，此处位于111行），将libcrypto.EVP_CIPHER_CTX_cleanup(self._ctx)  改为libcrypto.EVP_CIPHER_CTX_reset(self._ctx)
+* 将第52行libcrypto.EVP_CIPHER_CTX_cleanup.argtypes = (c_void_p,) 改为libcrypto.EVP_CIPHER_CTX_reset.argtypes = (c_void_p,)
+* 再次搜索cleanup（全文件共2处，此处位于111行），将libcrypto.EVP_CIPHER_CTX_cleanup(self._ctx) 改为libcrypto.EVP_CIPHER_CTX_reset(self._ctx)
 * 保存并退出
 * 启动shadowsocks服务：`service shadowsocks start` 或 `sslocal -c ss`配置文件目录
 * 问题解决
@@ -287,7 +287,7 @@ chmod +x shadowsocks-all.sh
 #### nginx安装
 访问 https://nginx.org/en/linux_packages.html#RHEL-CentOS 加repo之后，直接yum安装即可。为什么要安装nginx呢？这是因为ss-local通过simple-obfs伪装，ss-server 再拿掉这层伪装进行数据交换，这样可靠性就得到提升，我们的目的是让ss-local的流量更像正常的http流量。
 ```shell
-vi /etc/nginx/conf.d/default.conf
+vi /etc/nginx/conf.d/default.conf # /etc/nginx/sites-enabled/default #我的香港配置
 server {
     listen       80;
     server_name  localhost;
@@ -409,3 +409,7 @@ https://imgki.com/archives/28.html
   "server" : "www.2bsite.com"
 }
 ```
+
+
+## 其他参考
+- https://shadowsockshelp.github.io/Shadowsocks/ios.html
